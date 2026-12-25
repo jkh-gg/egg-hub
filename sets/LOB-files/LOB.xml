@@ -1,0 +1,2151 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>LOB</name>
+			<longname>Legend of Blue-Eyes</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-24</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Dragon Capture Jar</name>
+			<text>When this artifact enters or is turned face-up, exile target Dragon until this artifact leaves the battlefield. 
+Morph {2} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/0.jpg" num="104">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>6</manacost>
+				<cmc>6</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Trap Hole</name>
+			<text>If a creature with power 2 or less entered the battlefield under an opponent&apos;s control this turn, you may pay {B} rather than this spell&apos;s mana cost.
+Target creature gets -3/-3.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/1.jpg" num="53">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant — Trap</type>
+				<maintype>Instant</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Two-Pronged Attack</name>
+			<text>Two target creatures you control, each deal damage equal to their power to target creature you don&apos;t control.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/2.jpg" num="89">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2GG</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Beast Fangs</name>
+			<text>Equipped creature has trample.
+Whenever equipped creature attacks put a +1/+1 counter on it.
+Equip non-Human {3}</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/3.jpg" num="75">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Book of Secret Arts</name>
+			<text>{5}, {T}: Draw a card. This ability costs {2} less to activate if you control a wizard.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/4.jpg" num="103">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Dark Energy</name>
+			<text>Draw two cards. You lose 2 life.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/5.jpg" num="41">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>BB</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Dark Hole</name>
+			<text>Destroy all creatures.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/6.jpg" num="42">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Dragon Treasure</name>
+			<text>{T}, Sacrifice this artifact: Target creature gets +1/+0 until end of turn.
+{T}, Sacrifice this artifact: Add one mana of any color.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/7.jpg" num="105">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Treasure</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Electro-Whip</name>
+			<text>Equipped creature has vigilance.
+Whenever equipped creature attacks, tap target creature and put a stun counter on it.
+Equip {2}</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/8.jpg" num="92">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>WU</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Final Flame</name>
+			<text>Each player loses 3 life.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/9.jpg" num="58">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Fissure</name>
+			<text>Destroy target creature with the least power or tied for the least power.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/10.jpg" num="78">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Follow Wind</name>
+			<text>Enchant creature
+Enchanted creature loses all abilities and is a blue bird creature with flying and base power and toughness 1/1. (It loses all other colors, card types, and creature types.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/11.jpg" num="24">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Mori</name>
+			<text>This land enters tapped. When it does, choose a basic land type other than Forest. This land becomes that type in addition to its other types.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/12.jpg" num="113">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Goblin&apos;s Secret Remedy</name>
+			<text>Target creature gets -2/-0 until end of turn.
+Draw a card.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/13.jpg" num="26">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Gravedigger Ghoul</name>
+			<text>Return target creature from your graveyard to your hand.
+Exile target card from a graveyard.
+Spellmorph {1}{B} (You may cast this card face down as a 2/2 creature for {3}. Cast it any time for its spellmorph cost.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/14.jpg" num="47">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Hinotama</name>
+			<text>Deal 3 damage to each creature.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/15.jpg" num="62">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1RR</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Laser Cannon Armor</name>
+			<text>Equipped creature has &quot;{T}: This creature deals 2 damage to any target.&quot;
+Equip {4}</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/16.jpg" num="106">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Legendary Sword</name>
+			<text>Equipped creature gets +3/+3.
+Equip {3}
+Equip Warrior {2}</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/17.jpg" num="107">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Monster Reborn</name>
+			<text>Put target creature card from a graveyard onto the battlefield under your control.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/18.jpg" num="48">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Yama</name>
+			<text>This land enters tapped. When it does, choose a basic land type other than Mountain. This land becomes that type in addition to its other types.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/19.jpg" num="117">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Polymerization</name>
+			<text>Add {W}{U}{B}{R}{G}. Use this mana only to cast Fusions or activate the ability of Fusions.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/20.jpg" num="1">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+				<coloridentity>WUBRG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Pot of Greed</name>
+			<text>(You may cast a legendary instant only if you control a legendary creature or planeswalker.)
+Draw 2 Cards.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/21.jpg" num="33">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Power of Kaishin</name>
+			<text>White creatures get +1/+1.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/22.jpg" num="14">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1WW</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Raigeki</name>
+			<text>Destroy all creatures target player controls.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/23.jpg" num="15">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4WWW</manacost>
+				<cmc>7</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Raise Body Heat</name>
+			<text>Target creature gets +2/+0 and gains haste until end of turn.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/24.jpg" num="65">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Red Medicine</name>
+			<text>Choose one — 
+• Counter target blue spell.
+• Return target Island to its owner&apos;s hand.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/25.jpg" num="66">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Remove Trap</name>
+			<text>Choose one — 
+• Destroy target artifact.
+• Destroy target face-down creature.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/26.jpg" num="68">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Silver Bow and Arrow</name>
+			<text>Equipped creature gets +1/+1 and has reach.
+Equip {2}</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/27.jpg" num="110">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Sogen</name>
+			<text>This land enters tapped. When it does, choose a basic land type other than Plains. This land becomes that type in addition to its other types.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/28.jpg" num="114">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Sparks</name>
+			<text>This spell deals 2 damage to any target.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/29.jpg" num="70">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Stop Defense</name>
+			<text>Tap target creature and goad it. (Until your next turn, that creature attacks each combat if able and attacks a player other than you if able.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/30.jpg" num="36">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Swords of Revealing Light</name>
+			<text></text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/31.jpg" num="18">LOB</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Umi</name>
+			<text>This land enters tapped. When it does, choose a basic land type other than Island. This land becomes that type in addition to its other types.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/32.jpg" num="115">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Vile Germs</name>
+			<text>Enchant land
+Enchanted land has &quot;{2}{G}{U}, {T}: Create two 1/1 black Germ tokens.&quot;</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/33.jpg" num="101">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1GU</manacost>
+				<cmc>3</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Wasteland</name>
+			<text>{T}: Add {C}.
+{T}, Sacrifice this land: Destroy target nonbasic land.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/34.jpg" num="116">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Yami</name>
+			<text>This land enters tapped. When it does, choose a basic land type other than Swamp. This land becomes that type in addition to its other types.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/35.jpg" num="118">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Mammoth Graveyard</name>
+			<text>{T}, Exile a creature card from your graveyard: Scry 2.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/36.jpg" num="99">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1UB</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Nemuriko</name>
+			<text>Counter target spell unless its controller pays {2}.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/37.jpg" num="32">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>UU</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Silver Fang</name>
+			<text>Target creature gets +2/+2 until end of turn.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/38.jpg" num="87">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Trial of Nightmare</name>
+			<text>Destroy target nonblack creature.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/39.jpg" num="54">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Armail</name>
+			<text>Equipped creature gets +2/+2.
+Equip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/40.jpg" num="102">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Monster Egg</name>
+			<text>When this artifact is put into a graveyard from the battlefield you may put a creature from your hand onto the battlefield.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/41.jpg" num="109">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>5</manacost>
+				<cmc>5</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>The 13th Grave</name>
+			<text>Sacrifice this enchantment: Return to the battlefield target creature card in your graveyard that was put there from the battlefield this turn.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/42.jpg" num="38">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Steel Ogre Grotto N1</name>
+			<text>{4}, {T}: Create a 4/4 Ogre artifact creature token.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/43.jpg" num="111">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>7</manacost>
+				<cmc>7</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Flower Wolf</name>
+			<text>You may cast this card using its fusion ability as though it had flash.
+Fusion of two non-Humans — {2}{G} (As an alternative cost to cast this spell, pay {2}{G} and exile two non-Humans you control.)</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/44.jpg" num="79">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Plant Wolf Fusion</type>
+				<maintype>Creature</maintype>
+				<manacost>3GG</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Uraby</name>
+			<text>When this creature enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/45.jpg" num="91">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tripwire Beast</name>
+			<text>When this creature enters or is turned face up, it deals 2 damage to target creature.
+Morph {1}{R} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/46.jpg" num="72">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Elemental Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fireyarou</name>
+			<text>{R}, Discard a card: Target creature can&apos;t block this turn. Activate only if this creature is attacking.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/47.jpg" num="59">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Drooling Lizard</name>
+			<text>Haste</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/48.jpg" num="57">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Snake</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Darkworld Thorns</name>
+			<text>When this creature enters each player sacrifices a creature or discards a card.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/49.jpg" num="45">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dissolverock</name>
+			<text>Morph {B} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/50.jpg" num="46">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Armed Ninja</name>
+			<text>When this creature is turned face up, target player reveals their hand. Choose a card, that player discards that card. 
+Morph {1}{B} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/51.jpg" num="39">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dark Gray</name>
+			<text>Morph {G} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/52.jpg" num="76">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Chimera</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dark King of the Abyss</name>
+			<text>When this creature attacks, sacrifice a creature.
+Fear (This creature can&apos;t be blocked except by artifact creatures and/or black creatures.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/53.jpg" num="43">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>3BBB</manacost>
+				<cmc>6</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>7/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Turtle Tiger</name>
+			<text></text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/54.jpg" num="19">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Turtle Tiger</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Blue-Eyes White Dragon</name>
+			<text>Flying
+Plainscycling {1} ({1}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/55.jpg" num="3">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>5WW</manacost>
+				<cmc>7</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mystical Sheep N2</name>
+			<text>{W}, {T}: Tap target creature</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/56.jpg" num="11">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Red-Eyes Black Dragon</name>
+			<text>Flying
+Mountaincycling {1} ({1}, Discard this card: Search your library for a Mountain card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/57.jpg" num="67">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>3RR</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Celtic Guardian</name>
+			<text></text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/58.jpg" num="4">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Man Eater</name>
+			<text>{T}: Add {G}.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/59.jpg" num="85">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Plant</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Basic Insect</name>
+			<text></text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/60.jpg" num="74">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Armored Starfish</name>
+			<text>{T}: Scry 1. (Look at the top card of your library. You may put that card on the bottom of your library.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/61.jpg" num="21">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Starfish</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>0/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kurama</name>
+			<text>Flying
+When this creature dies, draw a card.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/62.jpg" num="29">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unshacke the Forbidden One</name>
+			<text>Conjure a copy of each of the four limbs of Exodia and shuffle them into your library.
+(Then exile this card. You may cast the creature later from exile.)</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/63.jpg" num="55">LOB</set>
+			<prop>
+				<layout>flip</layout>
+				<side>front</side>
+				<type>Sorcery — Adventure</type>
+				<maintype>Sorcery</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+			<related attach="transform">Exodia the Forbidden One</related>
+		</card>
+		<card>
+			<name>Exodia the Forbidden One</name>
+			<text>When you cast this spell reveal your hand. If it contains each of the four limbs of Exodia, you win the game.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/63.jpg" num="55">LOB</set>
+			<prop>
+				<layout>flip</layout>
+				<side>back</side>
+				<type>Legendary Creature — God</type>
+				<maintype>Creature</maintype>
+				<manacost>BBB</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<upsidedown>1</upsidedown>
+			<related attach="transform">Unshacke the Forbidden One</related>
+		</card>
+		<card>
+			<name>Terra the Terrible</name>
+			<text>Grandeur — Discard another card named Terra the Terrible: Create two 1/1 red devil creature tokens, with &quot;When this creature dies, it deals 1 damage to any target.&quot;</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/64.jpg" num="88">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>4G</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Succubus Knight</name>
+			<text></text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/65.jpg" num="51">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Demon Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Spirit of the Harp</name>
+			<text>When this creature enters, draw a card.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/66.jpg" num="17">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Angel</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Aqua Madoor</name>
+			<text>Whenever you cast an instant or sorcery spell, if you don&apos;t control a wall, create a 2/4 blue Illusion wall creature token with defender sacrifice it at the beginning at the next turn&apos;s upkeep.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/67.jpg" num="20">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Spike Seadra</name>
+			<text>This creature can&apos;t attack unless defending player controls an Island.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/68.jpg" num="35">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Serpent</type>
+				<maintype>Creature</maintype>
+				<manacost>4UU</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Flame Manipulator</name>
+			<text>Haste
+When this creature is exiled while you&apos;re activating the fusion ability of a creature, that creature gains haste until end of turn.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/69.jpg" num="60">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Flame Swordsman</name>
+			<text>Fusion of two Humans — {RW}{RW} (As an alternative cost to cast this spell, pay {RW}{RW} and exile two Humans you control.)
+Vigilance, menace</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/70.jpg" num="95">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warrior Fusion</type>
+				<maintype>Creature</maintype>
+				<manacost>3RW</manacost>
+				<cmc>5</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Frenzied Panda</name>
+			<text>This creature can&apos;t block.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/71.jpg" num="61">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bear</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tyhone</name>
+			<text>Reach</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/72.jpg" num="90">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hitotsu-Me Giant</name>
+			<text></text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/73.jpg" num="82">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Giant</type>
+				<maintype>Creature</maintype>
+				<manacost>4G</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Gaia the Dragon Champion</name>
+			<text>Fusion of a Dragon and a Warrior— {1}{W}{B}
+Flying, vigilance</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/74.jpg" num="97">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Knight Dragon Fusion</type>
+				<maintype>Creature</maintype>
+				<manacost>3WB</manacost>
+				<cmc>5</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Giant Soldier of Stone</name>
+			<text></text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/75.jpg" num="80">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Golem</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hane-Hane</name>
+			<text>When this creature is turned face up, return target creature to its owners hand.
+Morph {1}{U} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/76.jpg" num="27">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>0/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Petit Angel</name>
+			<text>Flying</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/77.jpg" num="12">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Green Phantom King</name>
+			<text>When this creature enters, look at the top three cards of your library. You may reveal an Elf or land card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/78.jpg" num="81">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Skull Servant</name>
+			<text></text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/79.jpg" num="50">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Skeleton</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Summoned Skull</name>
+			<text>Menace
+Swampcycling {1} ({1}, Discard this card: Search your library for a Swamp card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/80.jpg" num="52">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Demon</type>
+				<maintype>Creature</maintype>
+				<manacost>3BB</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kagemusha of the Blue Flame</name>
+			<text>Unblockable</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/81.jpg" num="28">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Karbonala Warrior</name>
+			<text>Fusion of a creature — {W} (As an alternative cost to cast this spell, pay {W} and exile a creature you control.)
+First strike</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/82.jpg" num="7">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Knight Fusion</type>
+				<maintype>Creature</maintype>
+				<manacost>WW</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kumootoko</name>
+			<text>Reach
+Morph {1}{G} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/83.jpg" num="83">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spider</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>M-Warrior N2</name>
+			<text>Haste</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/84.jpg" num="64">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Skull Red Bird</name>
+			<text>Flying</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/85.jpg" num="69">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Larvas</name>
+			<text>Flash
+Haste</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/86.jpg" num="98">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>RG</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tri-Horned Dragon</name>
+			<text>Trample
+{R}: This creature gets +1/+0.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/87.jpg" num="71">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>3RR</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lesser Dragon</name>
+			<text>When this creature enters, target creature gets +1/+1 until end of turn.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/88.jpg" num="84">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>M-Warrior N1</name>
+			<text>First strike</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/89.jpg" num="8">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Meda Bat</name>
+			<text>Flying</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/90.jpg" num="30">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bat</type>
+				<maintype>Creature</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Petit Dragon</name>
+			<text>Flying</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/91.jpg" num="13">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Two-Mouth Darkruler</name>
+			<text>Enrage — Whenever this creature is dealt damage, it deals 2 damage to target player.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/92.jpg" num="73">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>4R</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>5/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Masaki the Legendary Swordsman</name>
+			<text>Protection from red and from black (This creature can&apos;t be blocked, targeted, dealt damage, enchanted, or equipped by anything red or black.)
+Bushido 2 (Whenever this creature blocks or becomes blocked, it gets +2/+2 until end of turn.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/93.jpg" num="9">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Samurai</type>
+				<maintype>Creature</maintype>
+				<manacost>WW</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Misairuzame</name>
+			<text>Islandwalk (This creature can&apos;t be blocked as long as defending player controls an Island.)
+Morph {U} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/94.jpg" num="31">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Furious Sea King</name>
+			<text>Other Merfolk you control get +1/+1.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/95.jpg" num="25">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Metal Dragon</name>
+			<text>Fusion of two artifacts — {3} (As an alternative cost to cast this spell, pay {3} and exile two artifacts you control.)
+Flying</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/96.jpg" num="108">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Dragon Fusion</type>
+				<maintype>Creature</maintype>
+				<manacost>6</manacost>
+				<cmc>6</cmc>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dragoness the Wicked Knight</name>
+			<text>Fusion of a Dragon and a Knight— {1}{G} (As an alternative cost to cast this spell, pay {1}{G} and exile a Dragon and a Knight you control.)
+Flying, first strike</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/97.jpg" num="77">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon Knight Fusion</type>
+				<maintype>Creature</maintype>
+				<manacost>4GG</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Man-Eater Bug</name>
+			<text>When this creature is turned face up, destroy target creature.
+Morph {B}{G} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/98.jpg" num="100">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>BG</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>One-Eyed Shield Dragon</name>
+			<text>Flying, defender
+As long as you control a creature with mana value 6 or greater, this creature can attack as though it didn&apos;t have defender.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/99.jpg" num="86">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mystical Elf</name>
+			<text>Defender (This creature can&apos;t attack.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/100.jpg" num="10">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>0/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Witty Phantom</name>
+			<text>Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/101.jpg" num="37">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dark Magician</name>
+			<text>Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
+Islandcycling {1} ({1}, Discard this card: Search your library for an Island card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/102.jpg" num="22">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>5U</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Enchanting Mermaid</name>
+			<text></text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/103.jpg" num="23">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Darkfire Dragon</name>
+			<text>Fusion of two permanents — {1}{B} (As an alternative cost to cast this spell, pay {1}{B} and exile two permanents you control.)
+Menace
+When this creature enters, you lose 1 life and draw a card.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/104.jpg" num="44">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental Dragon Fusion</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Root Water</name>
+			<text>Echo {1}{U} (At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/105.jpg" num="34">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Curse of Dragon</name>
+			<text>Flying
+{1}{B}{B}: Regenerate this creature (The next time this creature would be destroyed this turn, it isn&apos;t. Instead tap it, remove all damage from it, and remove it from combat.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/106.jpg" num="40">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>3BB</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Charubin the Fire Knight</name>
+			<text>Fusion of two creatures — {R}{R}
+Menace
+When this creature is attacking, all attacking creatures get +1/+1.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/107.jpg" num="56">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Knight Fusion</type>
+				<maintype>Creature</maintype>
+				<manacost>3RR</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Reaper of the Cards</name>
+			<text>Flying
+When this creature deals combat damage to a player, that player discards a card.
+Morph {1}{B} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/108.jpg" num="49">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>4B</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Beaver Warrior</name>
+			<text>Vigilance</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/109.jpg" num="2">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Beaver Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fiend Reflection N2</name>
+			<text>Whenever you are dealt damage by one or more creatures prevent 1 of that damage.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/110.jpg" num="5">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Firegrass</name>
+			<text>Target creature gains vigilance and protection from the color of your choice until end of turn. Draw a card. (It can&apos;t be blocked, targeted, dealt damage, enchanted, or equipped by anything of that color until end of turn.)</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/111.jpg" num="93">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Kindred Sorcery — Plant</type>
+				<maintype>Sorcery</maintype>
+				<manacost>GW</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Flame Ghost</name>
+			<text>Fusion of a red and/or black creature — {BR}. (As an alternative cost to cast this spell, pay {BR} and exile a red and/or black creature you control.)
+Destroy target creature.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/112.jpg" num="94">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Kindred Instant — Fusion</type>
+				<maintype>Instant</maintype>
+				<manacost>1BR</manacost>
+				<cmc>3</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Fusionist</name>
+			<text>Fusion spells you cast cost {1} less to cast.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/113.jpg" num="96">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Kindred Enchantment — Fusion</type>
+				<maintype>Enchantment</maintype>
+				<manacost>UR</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Hard Armor</name>
+			<text>Target creature gains indestructible until end of turn.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/114.jpg" num="6">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Hinotama Soul</name>
+			<text>At the beginning of each player&apos;s upkeep, that player takes 2 damage.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/115.jpg" num="63">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1RR</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>King Fog</name>
+			<text>{T}: Add {C}.
+{3}, {T}: Until end of turn, this land becomes a 2/1 Elemental creature with shadow. (That creature can block or be blocked by only creatures with shadow.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/116.jpg" num="112">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Sand Stone</name>
+			<text>Destroy target blocking or blocked creature. 
+You gain 2 life.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/117.jpg" num="16">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Left Arm of the Forbidden One</name>
+			<text></text>
+			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/118.jpg" num="119">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Legendary Creature — God</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Right Arm of the Forbidden One</name>
+			<text></text>
+			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/119.jpg" num="121">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Legendary Creature — God</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Right Leg of the Forbidden One</name>
+			<text></text>
+			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/120.jpg" num="122">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Legendary Creature — God</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Left Leg of the Forbidden One</name>
+			<text></text>
+			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/121.jpg" num="120">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Legendary Creature — God</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wall Illusion LOB</name>
+			<text>Defender</text>
+			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/122.jpg" num="1">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Wall Illusion</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Ogre LOB</name>
+			<text></text>
+			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/123.jpg" num="4">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact Creature — Ogre</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Germ LOB</name>
+			<text></text>
+			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/124.jpg" num="2">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Germ</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Devil LOB</name>
+			<text>When this creature dies, it deals 1 damage to any target.</text>
+			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/125.jpg" num="3">LOB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Devil</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+	</cards>
+</cockatrice_carddatabase>
