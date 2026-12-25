@@ -1,4 +1,75 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+Exodia the Forbidden One added.
+
+Unshacke the Forbidden One removed.
+
+Dark Hole
+
+Fissure
+
+Follow Wind
+rules_text: Enchant creature
+Enchanted creature loses all abilities and is a blue bird creature with flying and base power and toughness 1/1. [i](It loses all other colors, card types, and creature types.)[/i] => Enchant creature
+Enchanted creature loses all abilities and is a blue Bird creature with flying and base power and toughness 1/1. [i](It loses all other colors, card types, and creature types.)[/i]
+
+Mori
+
+Goblin's Secret Remedy
+
+Monster Reborn
+
+Pot of Greed
+
+Stop Defense
+
+Nemuriko
+cost: {U}{U} => {1}{U}
+
+Red-Eyes Black Dragon
+
+Celtic Guardian
+
+Armored Starfish
+
+Kurama
+
+Spirit of the Harp
+
+Aqua Madoor
+
+Spike Seadra
+
+Flame Swordsman
+
+Hane-Hane
+
+Kagemusha of the Blue Flame
+type: Legendary Creature => Legendary Creature — Human Warrior
+rules_text: Unblockable => This creature can't be blocked.
+
+Meda Bat
+
+Misairuzame
+
+The Furious Sea King
+rules_text: Other Merfolk you control get +1/+1. => Other Merfolk you control get +1/+1 and gain Islandwalk. [i](This creature can't be blocked as long as defending player controls an Other Merfolk you control get +1/+1 and gain Island.)[/i]
+
+Mystical Elf
+
+Witty Phantom
+
+Dark Magician
+
+Enchanting Mermaid
+
+Root Water
+
+Wall Illusion
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.

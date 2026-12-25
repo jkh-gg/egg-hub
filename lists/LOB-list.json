@@ -56,8 +56,8 @@
         "position": "21"
     },
     {
-        "card_name": "Unshacke the Forbidden One",
-        "number": 55,
+        "card_name": "Exodia the Forbidden One",
+        "number": 47,
         "shape": "flip",
         "set": "LOB",
         "rotated": false,
@@ -337,7 +337,7 @@
     },
     {
         "card_name": "Reaper of the Cards",
-        "number": 49,
+        "number": 50,
         "shape": "normal",
         "set": "LOB",
         "rotated": false,
@@ -457,7 +457,7 @@
     },
     {
         "card_name": "Gravedigger Ghoul",
-        "number": 47,
+        "number": 48,
         "shape": "normal",
         "set": "LOB",
         "rotated": false,
@@ -497,7 +497,7 @@
     },
     {
         "card_name": "Monster Reborn",
-        "number": 48,
+        "number": 49,
         "shape": "normal",
         "set": "LOB",
         "rotated": false,
@@ -537,7 +537,7 @@
     },
     {
         "card_name": "Skull Servant",
-        "number": 50,
+        "number": 51,
         "shape": "normal",
         "set": "LOB",
         "rotated": false,
@@ -577,7 +577,7 @@
     },
     {
         "card_name": "Succubus Knight",
-        "number": 51,
+        "number": 52,
         "shape": "normal",
         "set": "LOB",
         "rotated": false,
@@ -617,7 +617,7 @@
     },
     {
         "card_name": "Summoned Skull",
-        "number": 52,
+        "number": 53,
         "shape": "normal",
         "set": "LOB",
         "rotated": false,
@@ -657,7 +657,7 @@
     },
     {
         "card_name": "Trap Hole",
-        "number": 53,
+        "number": 54,
         "shape": "normal",
         "set": "LOB",
         "rotated": false,
@@ -697,7 +697,7 @@
     },
     {
         "card_name": "Trial of Nightmare",
-        "number": 54,
+        "number": 55,
         "shape": "normal",
         "set": "LOB",
         "rotated": false,

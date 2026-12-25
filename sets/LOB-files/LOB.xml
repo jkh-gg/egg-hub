@@ -3,9 +3,9 @@
 	<sets>
 		<set>
 			<name>LOB</name>
-			<longname>Legend of Blue-Eyes</longname>
+			<longname>Legend of Blue-Eyes White Dragon</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-24</releasedate>
+			<releasedate>2026-12-25</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -28,7 +28,7 @@ Morph {2} (You may cast this card face down as a 2/2 creature for {3}. Turn it f
 			<name>Trap Hole</name>
 			<text>If a creature with power 2 or less entered the battlefield under an opponent&apos;s control this turn, you may pay {B} rather than this spell&apos;s mana cost.
 Target creature gets -3/-3.</text>
-			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/1.jpg" num="53">LOB</set>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/1.jpg" num="54">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -189,7 +189,7 @@ Equip {2}</text>
 		<card>
 			<name>Follow Wind</name>
 			<text>Enchant creature
-Enchanted creature loses all abilities and is a blue bird creature with flying and base power and toughness 1/1. (It loses all other colors, card types, and creature types.)</text>
+Enchanted creature loses all abilities and is a blue Bird creature with flying and base power and toughness 1/1. (It loses all other colors, card types, and creature types.)</text>
 			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/11.jpg" num="24">LOB</set>
 			<prop>
 				<layout>normal</layout>
@@ -240,7 +240,7 @@ Draw a card.</text>
 			<text>Return target creature from your graveyard to your hand.
 Exile target card from a graveyard.
 Spellmorph {1}{B} (You may cast this card face down as a 2/2 creature for {3}. Cast it any time for its spellmorph cost.)</text>
-			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/14.jpg" num="47">LOB</set>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/14.jpg" num="48">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -303,7 +303,7 @@ Equip Warrior {2}</text>
 		<card>
 			<name>Monster Reborn</name>
 			<text>Put target creature card from a graveyard onto the battlefield under your control.</text>
-			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/18.jpg" num="48">LOB</set>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/18.jpg" num="49">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -612,7 +612,7 @@ Enchanted land has &quot;{2}{G}{U}, {T}: Create two 1/1 black Germ tokens.&quot;
 				<side>front</side>
 				<type>Instant</type>
 				<maintype>Instant</maintype>
-				<manacost>UU</manacost>
+				<manacost>1U</manacost>
 				<cmc>2</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
@@ -638,7 +638,7 @@ Enchanted land has &quot;{2}{G}{U}, {T}: Create two 1/1 black Germ tokens.&quot;
 		<card>
 			<name>Trial of Nightmare</name>
 			<text>Destroy target nonblack creature.</text>
-			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/39.jpg" num="54">LOB</set>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/39.jpg" num="55">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1041,41 +1041,41 @@ When this creature dies, draw a card.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Unshacke the Forbidden One</name>
-			<text>Conjure a copy of each of the four limbs of Exodia and shuffle them into your library.
-(Then exile this card. You may cast the creature later from exile.)</text>
-			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/63.jpg" num="55">LOB</set>
+			<name>Exodia the Forbidden One</name>
+			<text>When you cast this spell, reveal your hand. If it contains each of the four limbs of Exodia, you win the game.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/63.jpg" num="47">LOB</set>
 			<prop>
 				<layout>flip</layout>
 				<side>front</side>
-				<type>Sorcery — Adventure</type>
-				<maintype>Sorcery</maintype>
-				<manacost>B</manacost>
-				<cmc>1</cmc>
-				<colors>B</colors>
-				<coloridentity>B</coloridentity>
-			</prop>
-			<tablerow>3</tablerow>
-			<related attach="transform">Exodia the Forbidden One</related>
-		</card>
-		<card>
-			<name>Exodia the Forbidden One</name>
-			<text>When you cast this spell reveal your hand. If it contains each of the four limbs of Exodia, you win the game.</text>
-			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/63.jpg" num="55">LOB</set>
-			<prop>
-				<layout>flip</layout>
-				<side>back</side>
 				<type>Legendary Creature — God</type>
 				<maintype>Creature</maintype>
 				<manacost>BBB</manacost>
 				<cmc>3</cmc>
 				<colors>B</colors>
 				<coloridentity>B</coloridentity>
-				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
-			<upsidedown>1</upsidedown>
 			<related attach="transform">Unshacke the Forbidden One</related>
+		</card>
+		<card>
+			<name>Unshacke the Forbidden One</name>
+			<text>Conjure a copy of each of the four limbs of Exodia and shuffle them into your library.
+(Then exile this card. You may cast the creature later from exile.)</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/63.jpg" num="47">LOB</set>
+			<prop>
+				<layout>flip</layout>
+				<side>back</side>
+				<type>Sorcery — Adventure</type>
+				<maintype>Sorcery</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>3</tablerow>
+			<upsidedown>1</upsidedown>
+			<related attach="transform">Exodia the Forbidden One</related>
 		</card>
 		<card>
 			<name>Terra the Terrible</name>
@@ -1097,7 +1097,7 @@ When this creature dies, draw a card.</text>
 		<card>
 			<name>Succubus Knight</name>
 			<text></text>
-			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/65.jpg" num="51">LOB</set>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/65.jpg" num="52">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1339,7 +1339,7 @@ Morph {1}{U} (You may cast this card face down as a 2/2 creature for {3}. Turn i
 		<card>
 			<name>Skull Servant</name>
 			<text></text>
-			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/79.jpg" num="50">LOB</set>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/79.jpg" num="51">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1357,7 +1357,7 @@ Morph {1}{U} (You may cast this card face down as a 2/2 creature for {3}. Turn i
 			<name>Summoned Skull</name>
 			<text>Menace
 Swampcycling {1} ({1}, Discard this card: Search your library for a Swamp card, reveal it, put it into your hand, then shuffle.)</text>
-			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/80.jpg" num="52">LOB</set>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/80.jpg" num="53">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1373,12 +1373,12 @@ Swampcycling {1} ({1}, Discard this card: Search your library for a Swamp card, 
 		</card>
 		<card>
 			<name>Kagemusha of the Blue Flame</name>
-			<text>Unblockable</text>
+			<text>This creature can&apos;t be blocked.</text>
 			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/81.jpg" num="28">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Legendary Creature</type>
+				<type>Legendary Creature — Human Warrior</type>
 				<maintype>Creature</maintype>
 				<manacost>1U</manacost>
 				<cmc>2</cmc>
@@ -1617,7 +1617,7 @@ Morph {U} (You may cast this card face down as a 2/2 creature for {3}. Turn it f
 		</card>
 		<card>
 			<name>The Furious Sea King</name>
-			<text>Other Merfolk you control get +1/+1.</text>
+			<text>Other Merfolk you control get +1/+1 and gain Islandwalk. (This creature can&apos;t be blocked as long as defending player controls an Other Merfolk you control get +1/+1 and gain Island.)</text>
 			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/95.jpg" num="25">LOB</set>
 			<prop>
 				<layout>normal</layout>
@@ -1849,7 +1849,7 @@ When this creature is attacking, all attacking creatures get +1/+1.</text>
 			<text>Flying
 When this creature deals combat damage to a player, that player discards a card.
 Morph {1}{B} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
-			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/108.jpg" num="49">LOB</set>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/108.jpg" num="50">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>

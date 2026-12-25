@@ -15,7 +15,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{B}",
 			"type": "Instant — Trap",
-			"collector_number": "53",
+			"collector_number": "54",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/1.jpg"
 			}
@@ -145,7 +145,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{B}",
 			"type": "Sorcery",
-			"collector_number": "47",
+			"collector_number": "48",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/14.jpg"
 			}
@@ -185,7 +185,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{B}",
 			"type": "Sorcery",
-			"collector_number": "48",
+			"collector_number": "49",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/18.jpg"
 			}
@@ -373,7 +373,7 @@
 		{
 			"name": "Nemuriko",
 			"rarity": "common",
-			"mana_cost": "{U}{U}",
+			"mana_cost": "{1}{U}",
 			"type": "Instant",
 			"collector_number": "32",
 			"image_uris": {
@@ -395,7 +395,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{B}",
 			"type": "Sorcery",
-			"collector_number": "54",
+			"collector_number": "55",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/39.jpg"
 			}
@@ -631,11 +631,11 @@
 			}
 		},
 		{
-			"name": "Unshacke the Forbidden One",
+			"name": "Exodia the Forbidden One",
 			"rarity": "rare",
-			"mana_cost": "{B}",
-			"type": "Sorcery — Adventure",
-			"collector_number": "55",
+			"mana_cost": "{B}{B}{B}",
+			"type": "Legendary Creature — God",
+			"collector_number": "47",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/63.jpg"
 			}
@@ -655,7 +655,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{B}{B}",
 			"type": "Creature — Demon Wizard",
-			"collector_number": "51",
+			"collector_number": "52",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/65.jpg"
 			}
@@ -795,7 +795,7 @@
 			"rarity": "common",
 			"mana_cost": "{B}",
 			"type": "Creature — Skeleton",
-			"collector_number": "50",
+			"collector_number": "51",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/79.jpg"
 			}
@@ -805,7 +805,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{B}{B}",
 			"type": "Creature — Demon",
-			"collector_number": "52",
+			"collector_number": "53",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/80.jpg"
 			}
@@ -814,7 +814,7 @@
 			"name": "Kagemusha of the Blue Flame",
 			"rarity": "uncommon",
 			"mana_cost": "{1}{U}",
-			"type": "Legendary Creature",
+			"type": "Legendary Creature — Human Warrior",
 			"collector_number": "28",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/81.jpg"
@@ -1085,7 +1085,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{B}",
 			"type": "Creature",
-			"collector_number": "49",
+			"collector_number": "50",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/108.jpg"
 			}
@@ -1280,7 +1280,7 @@
 	5 Mammoth Graveyard
 	5 Steel Ogre Grotto N1
 	5 Flower Wolf
-	5 Unshacke the Forbidden One
+	5 Exodia the Forbidden One
 	5 Flame Swordsman
 	5 Gaia the Dragon Champion
 	5 Larvas
