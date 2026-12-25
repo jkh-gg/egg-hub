@@ -365,7 +365,7 @@ Draw 2 Cards.</text>
 		</card>
 		<card>
 			<name>Power of Kaishin</name>
-			<text>White creatures get +1/+1.</text>
+			<text>Creatures you control get +1/+1.</text>
 			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/22.jpg" num="14">LOB</set>
 			<prop>
 				<layout>normal</layout>

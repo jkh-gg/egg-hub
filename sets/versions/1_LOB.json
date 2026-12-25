@@ -446,7 +446,7 @@
             "alias": "",
             "position": "20",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag iconic\n!tag ritual\n!tag adds-multiple-mana\n!tag restricted-mana\n"
         },
         {
             "card_name": "Pot of Greed",
@@ -477,7 +477,7 @@
             "number": 14,
             "color_identity": "W",
             "cost": "{1}{W}{W}",
-            "rules_text": "White creatures get +1/+1.",
+            "rules_text": "Creatures you control get +1/+1.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -488,7 +488,7 @@
             "alias": "",
             "position": "22",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag type-change\n!tag anthem\n!tag power-boost-to-all\n!tag toughness-boost-to-all"
         },
         {
             "card_name": "Raigeki",
@@ -509,7 +509,7 @@
             "alias": "",
             "position": "23",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag iconic\n!tag removal-creature\n!tag removal-destroy\n!tag sweeper-one-sided\n!tag hate\n!tag removal\n!tag sweeper"
         },
         {
             "card_name": "Raise Body Heat",
@@ -677,7 +677,7 @@
             "alias": "",
             "position": "31",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<mechanic> face-up-face-down-effects\n!tag iconic\n!tag pillowfort\n!tag prevent attack\n!tag pseudo-fog\n!tag trigger from exile\n!tag triggered ability\n!tag turn-face-up"
         },
         {
             "card_name": "Umi",
@@ -1160,7 +1160,7 @@
             "alias": "",
             "position": "54",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag vanilla"
         },
         {
             "card_name": "Blue-Eyes White Dragon",
@@ -1181,7 +1181,7 @@
             "alias": "",
             "position": "55",
             "rotated": false,
-            "notes": ""
+            "notes": "tag<mechanic> cycling\ntag<mechanic> landcycling\n!tag iconic\n!tag evasion\n!tag activate-from-hand\n!tag cycle-lob-landcycler\n!tag tutor-land-plains\n!tag tutor\n!tag tutor-land\n!tag tutor-land-nonbasic\n!tag cycle"
         },
         {
             "card_name": "Mystical Sheep N2",
@@ -1202,7 +1202,7 @@
             "alias": "",
             "position": "56",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag activated-ability\n!tag repeatable-crime\n!tag tapper-creature\n!tag tapper"
         },
         {
             "card_name": "Red-Eyes Black Dragon",
@@ -1244,7 +1244,7 @@
             "alias": "",
             "position": "58",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag vanilla"
         },
         {
             "card_name": "Man Eater",
@@ -1424,7 +1424,7 @@
             "alias": "",
             "position": "66",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag cantrip\n!tag triggered ability\n!tag card advantage\n!tag draw\n"
         },
         {
             "card_name": "Aqua Madoor",
@@ -1655,7 +1655,7 @@
             "alias": "",
             "position": "77",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag evasion\n!tag french-vanilla"
         },
         {
             "card_name": "Green Phantom King",
@@ -1760,7 +1760,7 @@
             "alias": "",
             "position": "82",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<mechanic> fusion\n!tag alternate-cost-exile\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag discount-self\n"
         },
         {
             "card_name": "Kumootoko",
@@ -1907,7 +1907,7 @@
             "alias": "",
             "position": "89",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag french-vanilla"
         },
         {
             "card_name": "Meda Bat",
@@ -1949,7 +1949,7 @@
             "alias": "",
             "position": "91",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag evasion\n!tag french-vanilla"
         },
         {
             "card_name": "Two-Mouth Darkruler",
@@ -1991,7 +1991,7 @@
             "alias": "",
             "position": "93",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag protects-self\n!tag hate-black\n!tag hate-red\n!tag hate-color\n!tag evasion\n!tag block-trigger\n!tag triggered-ability"
         },
         {
             "card_name": "Misairuzame",
@@ -2138,7 +2138,7 @@
             "alias": "",
             "position": "100",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag drawback\n!tag french-vanilla"
         },
         {
             "card_name": "Witty Phantom",
@@ -2327,7 +2327,7 @@
             "alias": "",
             "position": "109",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag: french-vanilla"
         },
         {
             "card_name": "Fiend Reflection N2",
@@ -2348,7 +2348,7 @@
             "alias": "",
             "position": "110",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag type-change\n!tag absorb\n!tag damage-prevention-you\n!tag damage-prevention"
         },
         {
             "card_name": "Firegrass",
@@ -2432,7 +2432,7 @@
             "alias": "",
             "position": "114",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag type-change\n!tag combat-trick\n!tag gives-indestructible\n!tag protects-creature\n!tag single-target-spell\n!tag protection"
         },
         {
             "card_name": "Hinotama Soul",
@@ -2495,7 +2495,7 @@
             "alias": "",
             "position": "117",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag type-change\n!tag hate-attacker\n!tag hate-blocker\n!tag lifegain\n!tag single-target-spell\n!tag removal\n!tag removal-creature\n!tag removal-destroy\n!tag spot-removal"
         },
         {
             "card_name": "Left Arm of the Forbidden One",
