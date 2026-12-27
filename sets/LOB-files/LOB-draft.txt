@@ -393,7 +393,7 @@
 		{
 			"name": "Trial of Nightmare",
 			"rarity": "common",
-			"mana_cost": "{1}{B}",
+			"mana_cost": "{2}{B}",
 			"type": "Sorcery",
 			"collector_number": "55",
 			"image_uris": {
@@ -494,7 +494,7 @@
 			"name": "Darkworld Thorns",
 			"rarity": "common",
 			"mana_cost": "{1}{B}",
-			"type": "Creature",
+			"type": "Creature — Plant",
 			"collector_number": "45",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/49.jpg"
@@ -514,7 +514,7 @@
 			"name": "Armed Ninja",
 			"rarity": "uncommon",
 			"mana_cost": "{B}",
-			"type": "Creature",
+			"type": "Creature — Human Ninja",
 			"collector_number": "39",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/51.jpg"
@@ -534,7 +534,7 @@
 			"name": "Dark King of the Abyss",
 			"rarity": "uncommon",
 			"mana_cost": "{3}{B}{B}{B}",
-			"type": "Creature",
+			"type": "Creature — Zombie Wizard",
 			"collector_number": "43",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/53.jpg"
@@ -1084,7 +1084,7 @@
 			"name": "Reaper of the Cards",
 			"rarity": "uncommon",
 			"mana_cost": "{4}{B}",
-			"type": "Creature",
+			"type": "Creature — Cleric",
 			"collector_number": "50",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/108.jpg"

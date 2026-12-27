@@ -1,4 +1,106 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+
+
+Trap Hole
+
+Dark Energy
+rules_text: Draw two cards. You lose 2 life. => Target player draws two cards and loses 2 life.
+
+Dark Hole
+
+Final Flame
+rules_text: Each player loses 3 life. => This spell deals 3 damage to each opponent.
+
+Mori
+
+Gravedigger Ghoul
+
+Hinotama
+
+Monster Reborn
+
+Polymerization
+
+Raise Body Heat
+
+Red Medicine
+
+Remove Trap
+
+Sparks
+
+Nemuriko
+
+Trial of Nightmare
+cost: {1}{B} => {2}{B}
+
+The 13th Grave
+
+Tripwire Beast
+
+Fireyarou
+
+Drooling Lizard
+
+Darkworld Thorns
+type: Creature => Creature — Plant
+rules_text: When this creature enters each player sacrifices a creature or discards a card. => When this creature enters each player loses 3 life unless they sacrifice a creature or discard a card.
+
+Dissolverock
+
+Armed Ninja
+type: Creature => Creature — Human Ninja
+
+Dark King of the Abyss
+type: Creature => Creature — Zombie Wizard
+
+Red-Eyes Black Dragon
+
+Exodia the Forbidden One
+
+Succubus Knight
+
+Spirit of the Harp
+
+Flame Manipulator
+
+Frenzied Panda
+
+Skull Servant
+
+Summoned Skull
+
+Karbonala Warrior
+
+M-Warrior N2
+
+Skull Red Bird
+
+Tri-Horned Dragon
+
+Two-Mouth Darkruler
+rules_text: [i]Enrage[/i] — Whenever this creature is dealt damage, it deals 2 damage to target player. => [i]Enrage[/i] — Whenever this creature is dealt damage, it deals 2 damage to target player or planeswalker.
+
+Darkfire Dragon
+
+Curse of Dragon
+
+Charubin the Fire Knight
+rules_text: Fusion of two creatures — {R}{R}
+Menace
+When this creature is attacking, all attacking creatures get +1/+1. => Fusion of two creatures — {R}{R}
+Menace
+As long as this creature is attacking, all attacking creatures get +1/+1.
+
+Reaper of the Cards
+type: Creature => Creature — Cleric
+
+Hinotama Soul
+
+
+VERSION 2 CHANGELOG
 ====================
 
 Exodia the Forbidden One added.

@@ -42,7 +42,7 @@
             "alias": "",
             "position": "1",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag alternative-cost\n!tag cheaper-than-mv\n!tag single-target-spell\n!tag combat-trick\n!tag removal\n!tag removal-toughness\n!tag removal-creature",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -123,7 +123,7 @@
             "number": 41,
             "color_identity": "B",
             "cost": "{B}{B}",
-            "rules_text": "Draw two cards. You lose 2 life.",
+            "rules_text": "Target player draws two cards and loses 2 life.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -134,7 +134,7 @@
             "alias": "",
             "position": "5",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag<reprint> Sign in Blood\n!tag reprint\n!tag force-draw\n!tag life-for-cards\n!tag pure-draw\n!tag single-target-spell\n!tag card-advantage\n!tag draw\n!tag life-payment",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -157,7 +157,7 @@
             "alias": "",
             "position": "6",
             "rotated": false,
-            "notes": "!tag iconic",
+            "notes": "!tag<reprint> Damnation\n!tag effective-reprint\n!tag removal-creature\n!tag removal-destroy\n!tag single-english-word-name\n!tag sweeper\n!tag symmetrical\n!tag removal",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -215,7 +215,7 @@
             "number": 58,
             "color_identity": "R",
             "cost": "{R}",
-            "rules_text": "Each player loses 3 life.",
+            "rules_text": "This spell deals 3 damage to each opponent.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -226,7 +226,7 @@
             "alias": "",
             "position": "9",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag burn-player\n!tag group-slug\n!tag burn",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -295,7 +295,7 @@
             "alias": "",
             "position": "12",
             "rotated": false,
-            "notes": "!tag cycle-lob-basic-selection\n",
+            "notes": "!tag cycle-lob-basic-selection",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -341,7 +341,7 @@
             "alias": "",
             "position": "14",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag<mechanic> face-up-face-down-effects\n!tag alternative-cost\n!tag face-down-self\n!tag face-down\n!tag multiple-targets\n!tag regrowth-creature\n!tag recursion\n!tag recursion-creature\n!tag recursion-planeswalker\n!tag hate-graveyard\n!tag regrowth",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -364,7 +364,7 @@
             "alias": "",
             "position": "15",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag burn-creature\n!tag sweeper\n!tag symmetrical\n!tag burn\n!tag removal\n!tag removal-burn\n!tag removal-creature",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -433,7 +433,7 @@
             "alias": "",
             "position": "18",
             "rotated": false,
-            "notes": "!tag iconic",
+            "notes": "!tag<reprint> Zombify\n!tag effective-reprint\n!tag iconic\n!tag reanimate-creature\n!tag reanimate-from-any\n!tag control-changing-effects\n!tag reanimate\n!tag reanimate-from-opponent\n!tag recursion\n!tag recursion-creature\n!tag theft",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -479,7 +479,7 @@
             "alias": "",
             "position": "20",
             "rotated": false,
-            "notes": "!tag iconic\n!tag ritual\n!tag adds-multiple-mana\n!tag restricted-mana\n",
+            "notes": "!tag iconic\n!tag ritual\n!tag adds-multiple-mana\n!tag restricted-mana",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -571,7 +571,7 @@
             "alias": "",
             "position": "24",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag combat-trick\n!tag gives-haste\n!tag single-target-spell",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -594,7 +594,7 @@
             "alias": "",
             "position": "25",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag counterspell\n!tag hate-blue\n!tag modal\n!tag single-target-spell\n!tag hate-color\n!tag hate-island\n!tag modal\n!tag removal-bounce\n!tag removal-land\n!tag single-minded-color-hate\n!tag spot-removal\n!tag bounce\n!tag hate\n!tag removal\n!tag single-minded-hate",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -617,7 +617,7 @@
             "alias": "",
             "position": "26",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag<mechanic> face-up-face-down-effects\n!tag modal\n!tag removal-destroy\n!tag single-target-spell\n!tag spot-removal\n!tag removal\n!tag removal-artifact\n!tag hate-face-down\n!tag removal-creature\n!tag removal-destroy\n!tag spot-removal\n!tag removal",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -686,7 +686,7 @@
             "alias": "",
             "position": "29",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag<reprint> shock\n!tag reprint\n!tag burn-any\n!tag single-target-spell\n!tag spot-removal\n!tag burn\n!tag burn-battle\n!tag burn-creature\n!tag burn-planeswalker\n!tag burn-player\n!tag removal\n!tag removal-burn\n!tag removal-creature\n!tag removal-planeswalker",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -870,7 +870,7 @@
             "alias": "",
             "position": "37",
             "rotated": false,
-            "notes": "!tag<mechanic> counter\n!tag<reprint> Quench\n!tag reprint\n!tag counterspell-soft\n!tag single-target-spell\n!tag counterspell\n!tag tax\n!tag type-change\n",
+            "notes": "!tag<mechanic> counter\n!tag<reprint> Quench\n!tag reprint\n!tag counterspell-soft\n!tag single-target-spell\n!tag counterspell\n!tag tax\n!tag type-change",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -904,7 +904,7 @@
             "type": "Sorcery",
             "number": 55,
             "color_identity": "B",
-            "cost": "{1}{B}",
+            "cost": "{2}{B}",
             "rules_text": "Destroy target nonblack creature.",
             "flavor_text": "[i][/i]",
             "pt": "",
@@ -916,7 +916,7 @@
             "alias": "",
             "position": "39",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag type-change\n!tag removal-creature\n!tag removal-destroy\n!tag single-target-spell\n!tag spot-removal\n!tag removal",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -985,7 +985,7 @@
             "alias": "",
             "position": "42",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag type-change\n!tag activated-ability\n!tag reanimate-creature\n!tag sacrifice-self\n!tag reanimate\n!tag recursion\n!tag recursion-creature\n!tag cheat-death",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1077,7 +1077,7 @@
             "alias": "",
             "position": "46",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag<mechanic> face-up-face-down-effects\n!tag alternative-cost\n!tag face-down-self\n!tag turn-face-up-trigger-self\n!tag face-down\n!tag triggered-ability\n!tag spot-removal\n!tag burn\n!tag burn-creature\n!tag removal\n!tag removal-burn\n!tag removal-creature\n!tag enters",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1100,7 +1100,7 @@
             "alias": "",
             "position": "47",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag activated-ability\n!tag discard-outlet\n!tag prevent-blocker\n!tag repeatable-crime",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1123,7 +1123,7 @@
             "alias": "",
             "position": "48",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag<reprint> Rampaging Goblin\n!tag effective-reprint\n!tag french-vanilla",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1131,11 +1131,11 @@
             "card_name": "Darkworld Thorns",
             "color": "B",
             "rarity": "common",
-            "type": "Creature",
+            "type": "Creature \u2013 Plant",
             "number": 45,
             "color_identity": "B",
             "cost": "{1}{B}",
-            "rules_text": "When this creature enters each player sacrifices a creature or discards a card.",
+            "rules_text": "When this creature enters each player loses 3 life unless they sacrifice a creature or discard a card.",
             "flavor_text": "[i]A thorny plant found in the darklands that wraps itself around any unwary traveler.[/i]",
             "pt": "1/1",
             "special_text": "",
@@ -1146,7 +1146,7 @@
             "alias": "",
             "position": "49",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag discard\n!tag discard-outlet\n!tag marauder\n!tag triggered-ability\n!tag group-slug\n!tag multi-removal\n!tag opponent-loses-life\n!tag spot-removal\n!tag torment\n!tag dilemma\n!tag hand-disruption\n!tag punisher\n!tag removal\n!tag removal-creature\n!tag sacrifice-outlet-creature\n!tag removal-sacrifice",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1169,7 +1169,7 @@
             "alias": "",
             "position": "50",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag<mechanic> face-up-face-down-effects\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag face-down-self\n!tag face-down",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1177,7 +1177,7 @@
             "card_name": "Armed Ninja",
             "color": "B",
             "rarity": "uncommon",
-            "type": "Creature",
+            "type": "Creature \u2013 Human Ninja",
             "number": 39,
             "color_identity": "B",
             "cost": "{B}",
@@ -1192,7 +1192,7 @@
             "alias": "",
             "position": "51",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag<mechanic> face-up-face-down-effects\n!tag alternative-cost\n!tag face-down-self\n!tag turn-face-up-trigger-self\n!tag face-down\n!tag triggered-ability\n!tag discard\n!tag thoughtseize\n!tag hand-disruption\n!tag peek\n!tag peek-hand",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1223,7 +1223,7 @@
             "card_name": "Dark King of the Abyss",
             "color": "B",
             "rarity": "uncommon",
-            "type": "Creature",
+            "type": "Creature \u2013 Zombie Wizard",
             "number": 43,
             "color_identity": "B",
             "cost": "{3}{B}{B}{B}",
@@ -1238,7 +1238,7 @@
             "alias": "",
             "position": "53",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag attack trigger\n!tag evasion\n!tag sacrifice outlet-creature\n!tag repeatable sacrifice outlet\n!tag sacrifice outlet\n!tag triggered ability",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1330,7 +1330,7 @@
             "alias": "",
             "position": "57",
             "rotated": false,
-            "notes": "!tag iconic",
+            "notes": "tag<mechanic> cycling\ntag<mechanic> landcycling\n!tag iconic\n!tag evasion\n!tag activate-from-hand\n!tag cycle-lob-landcycler\n!tag tutor-land-mountain\n!tag tutor\n!tag tutor-land\n!tag tutor-land-nonbasic\n!tag cycle",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1480,7 +1480,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!tag iconic",
+            "notes": "!tokens Left Arm of the Forbidden One<1>; Right Arm of the Forbidden One<1>; Left Leg of the Forbidden One<1>; Right Leg of the Forbidden One<1>\n!tag<mechanic> two-in-one\n!tag<mechanic> conjure\n!tag cast-trigger\n!tag alternate-win-condition\n!tag reveal-hand\n!tag iconic",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1526,7 +1526,7 @@
             "alias": "",
             "position": "65",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag vanilla",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1549,7 +1549,7 @@
             "alias": "",
             "position": "66",
             "rotated": false,
-            "notes": "!tag cantrip\n!tag enters-trigger\n!tag triggered ability\n!tag card advantage\n!tag draw\n",
+            "notes": "!tag cantrip\n!tag enters-trigger\n!tag triggered ability\n!tag card advantage\n!tag draw",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1618,7 +1618,7 @@
             "alias": "",
             "position": "69",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag synergy-fusion\n!tag exile-trigger",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1664,7 +1664,7 @@
             "alias": "",
             "position": "71",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag<reprint> Goblin Raider\n!tag effective-drawback\n!tag drawback\n",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1848,7 +1848,7 @@
             "alias": "",
             "position": "79",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag<reprint> Muck Rats\n!tag effective-reprint\n!tag iconic\n!tag vanilla",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1871,7 +1871,7 @@
             "alias": "",
             "position": "80",
             "rotated": false,
-            "notes": "",
+            "notes": "tag<mechanic> cycling\ntag<mechanic> landcycling\n!tag evasion\n!tag activate-from-hand\n!tag cycle-lob-landcycler\n!tag tutor-land-swamp\n!tag tutor\n!tag tutor-land\n!tag tutor-land-nonbasic\n!tag cycle",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1917,7 +1917,7 @@
             "alias": "",
             "position": "82",
             "rotated": false,
-            "notes": "!tag<mechanic> fusion\n!tag alternate-cost-exile\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag discount-self\n",
+            "notes": "!tag<mechanic> fusion\n!tag alternate-cost-exile\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag discount-self",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1963,7 +1963,7 @@
             "alias": "",
             "position": "84",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag<reprint> Goblin Chariot\n!tag effective-reprint\n!tag french-vanilla",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1986,7 +1986,7 @@
             "alias": "",
             "position": "85",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag<reprint> Desert Drake\n!tag effective-reprint\n!tag evasion\n!tag french-vanilla",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2032,7 +2032,7 @@
             "alias": "",
             "position": "87",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag activated-ability\n!tag bottomless-mana-sink\n!tag evasion\n!tag firebreathing\n!tag mana-sink",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2136,7 +2136,7 @@
             "number": 73,
             "color_identity": "R",
             "cost": "{4}{R}",
-            "rules_text": "[i]Enrage[/i] \u2013 Whenever this creature is dealt damage, it deals 2 damage to target player.",
+            "rules_text": "[i]Enrage[/i] \u2013 Whenever this creature is dealt damage, it deals 2 damage to target player or planeswalker.",
             "flavor_text": "[i]A dinosaur with two deadly jaws, it stores electricity in its horn and releases high voltage bolts from the mouth on its back.[/i]",
             "pt": "5/3",
             "special_text": "",
@@ -2147,7 +2147,7 @@
             "alias": "",
             "position": "92",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag burn-planeswalker\n!tag burn-player\n!tag enrage\n!tag pinger\n!tag burn\n!tag removal\n!tag removal-burn\n!tag removal-planeswalker",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2423,7 +2423,7 @@
             "alias": "",
             "position": "104",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag<mechanic> fusion\n!tag alternate-cost-exile\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag discount-self\n!tag evasion\n!tag cantrip\n!tag draw\n!tag triggered-ability\n!tag card-advantage\n!tag draw\n!tag life-payment\n!tag pure-draw",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2469,7 +2469,7 @@
             "alias": "",
             "position": "106",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag activated-ability\n!tag evasion\n!tag regenerates-self\n!tag protects-self",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2481,7 +2481,7 @@
             "number": 56,
             "color_identity": "R",
             "cost": "{3}{R}{R}",
-            "rules_text": "Fusion of two creatures \u2013 {R}{R}\nMenace\nWhen this creature is attacking, all attacking creatures get +1/+1.",
+            "rules_text": "Fusion of two creatures \u2013 {R}{R}\nMenace\nAs long as this creature is attacking, all attacking creatures get +1/+1.",
             "flavor_text": "[i][/i]",
             "pt": "3/3",
             "special_text": "",
@@ -2492,7 +2492,7 @@
             "alias": "",
             "position": "107",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag<mechanic> fusion\n!tag alternate-cost-exile\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag discount-self\n!tag evasion\n!tag anthem\n!tag power-boost-to-all\n!tag toughness-boost-to-all",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2500,7 +2500,7 @@
             "card_name": "Reaper of the Cards",
             "color": "B",
             "rarity": "uncommon",
-            "type": "Creature",
+            "type": "Creature \u2013 Cleric",
             "number": 50,
             "color_identity": "B",
             "cost": "{4}{B}",
@@ -2515,7 +2515,7 @@
             "alias": "",
             "position": "108",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag<mechanic> face-up-face-down-effects\n!tag alternative-cost\n!tag face-down-self\n!tag face-down\n!tag cheaper than mv\n!tag discard\n!tag evasion\n!tag specter ability\n!tag triggered ability\n!tag hand disruption\n!tag saboteur\n",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2676,7 +2676,7 @@
             "alias": "",
             "position": "115",
             "rotated": false,
-            "notes": "",
+            "notes": "!tag type-change\n!tag burn-player\n!tag group-slug\n!tag pinger\n!tag symmetrical\n!tag triggered-ability\n!tag burn",
             "image_type": "jpg",
             "v_mana": ""
         },

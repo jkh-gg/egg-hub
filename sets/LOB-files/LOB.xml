@@ -5,7 +5,7 @@
 			<name>LOB</name>
 			<longname>Legend of Blue-Eyes White Dragon</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-25</releasedate>
+			<releasedate>2026-12-26</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -91,7 +91,7 @@ Equip non-Human {3}</text>
 		</card>
 		<card>
 			<name>Dark Energy</name>
-			<text>Draw two cards. You lose 2 life.</text>
+			<text>Target player draws two cards and loses 2 life.</text>
 			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/5.jpg" num="41">LOB</set>
 			<prop>
 				<layout>normal</layout>
@@ -156,7 +156,7 @@ Equip {2}</text>
 		</card>
 		<card>
 			<name>Final Flame</name>
-			<text>Each player loses 3 life.</text>
+			<text>This spell deals 3 damage to each opponent.</text>
 			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/9.jpg" num="58">LOB</set>
 			<prop>
 				<layout>normal</layout>
@@ -644,8 +644,8 @@ Enchanted land has &quot;{2}{G}{U}, {T}: Create two 1/1 black Germ tokens.&quot;
 				<side>front</side>
 				<type>Sorcery</type>
 				<maintype>Sorcery</maintype>
-				<manacost>1B</manacost>
-				<cmc>2</cmc>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
 				<colors>B</colors>
 				<coloridentity>B</coloridentity>
 			</prop>
@@ -799,12 +799,12 @@ Morph {1}{R} (You may cast this card face down as a 2/2 creature for {3}. Turn i
 		</card>
 		<card>
 			<name>Darkworld Thorns</name>
-			<text>When this creature enters each player sacrifices a creature or discards a card.</text>
+			<text>When this creature enters each player loses 3 life unless they sacrifice a creature or discard a card.</text>
 			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/49.jpg" num="45">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature</type>
+				<type>Creature — Plant</type>
 				<maintype>Creature</maintype>
 				<manacost>1B</manacost>
 				<cmc>2</cmc>
@@ -839,7 +839,7 @@ Morph {1}{B} (You may cast this card face down as a 2/2 creature for {3}. Turn i
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature</type>
+				<type>Creature — Human Ninja</type>
 				<maintype>Creature</maintype>
 				<manacost>B</manacost>
 				<cmc>1</cmc>
@@ -874,7 +874,7 @@ Fear (This creature can&apos;t be blocked except by artifact creatures and/or bl
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature</type>
+				<type>Creature — Zombie Wizard</type>
 				<maintype>Creature</maintype>
 				<manacost>3BBB</manacost>
 				<cmc>6</cmc>
@@ -1055,6 +1055,10 @@ When this creature dies, draw a card.</text>
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Left Arm of the Forbidden One</related>
+			<related count="1"> Right Arm of the Forbidden One</related>
+			<related count="1"> Left Leg of the Forbidden One</related>
+			<related count="1"> Right Leg of the Forbidden One</related>
 			<related attach="transform">Unshacke the Forbidden One</related>
 		</card>
 		<card>
@@ -1075,6 +1079,10 @@ When this creature dies, draw a card.</text>
 			</prop>
 			<tablerow>3</tablerow>
 			<upsidedown>1</upsidedown>
+			<related count="1">Left Arm of the Forbidden One</related>
+			<related count="1"> Right Arm of the Forbidden One</related>
+			<related count="1"> Left Leg of the Forbidden One</related>
+			<related count="1"> Right Leg of the Forbidden One</related>
 			<related attach="transform">Exodia the Forbidden One</related>
 		</card>
 		<card>
@@ -1564,7 +1572,7 @@ Haste</text>
 		</card>
 		<card>
 			<name>Two-Mouth Darkruler</name>
-			<text>Enrage — Whenever this creature is dealt damage, it deals 2 damage to target player.</text>
+			<text>Enrage — Whenever this creature is dealt damage, it deals 2 damage to target player or planeswalker.</text>
 			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/92.jpg" num="73">LOB</set>
 			<prop>
 				<layout>normal</layout>
@@ -1829,7 +1837,7 @@ When this creature enters, you lose 1 life and draw a card.</text>
 			<name>Charubin the Fire Knight</name>
 			<text>Fusion of two creatures — {R}{R}
 Menace
-When this creature is attacking, all attacking creatures get +1/+1.</text>
+As long as this creature is attacking, all attacking creatures get +1/+1.</text>
 			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/107.jpg" num="56">LOB</set>
 			<prop>
 				<layout>normal</layout>
@@ -1853,7 +1861,7 @@ Morph {1}{B} (You may cast this card face down as a 2/2 creature for {3}. Turn i
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature</type>
+				<type>Creature — Cleric</type>
 				<maintype>Creature</maintype>
 				<manacost>4B</manacost>
 				<cmc>5</cmc>
