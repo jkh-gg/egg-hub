@@ -1185,7 +1185,7 @@
 			"rarity": "special",
 			"mana_cost": "{B}",
 			"type": "Token Legendary Creature — God",
-			"collector_number": "119",
+			"collector_number": "1",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/118.jpg"
 			}
@@ -1195,7 +1195,7 @@
 			"rarity": "special",
 			"mana_cost": "{B}",
 			"type": "Token Legendary Creature — God",
-			"collector_number": "121",
+			"collector_number": "3",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/119.jpg"
 			}
@@ -1205,7 +1205,7 @@
 			"rarity": "special",
 			"mana_cost": "{B}",
 			"type": "Token Legendary Creature — God",
-			"collector_number": "122",
+			"collector_number": "4",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/120.jpg"
 			}
@@ -1215,7 +1215,7 @@
 			"rarity": "special",
 			"mana_cost": "{B}",
 			"type": "Token Legendary Creature — God",
-			"collector_number": "120",
+			"collector_number": "2",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/121.jpg"
 			}

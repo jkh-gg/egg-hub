@@ -2021,7 +2021,7 @@ You gain 2 life.</text>
 		<card>
 			<name>Left Arm of the Forbidden One</name>
 			<text></text>
-			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/118.jpg" num="119">LOB</set>
+			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/118.jpg" num="1">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2038,7 +2038,7 @@ You gain 2 life.</text>
 		<card>
 			<name>Right Arm of the Forbidden One</name>
 			<text></text>
-			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/119.jpg" num="121">LOB</set>
+			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/119.jpg" num="3">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2055,7 +2055,7 @@ You gain 2 life.</text>
 		<card>
 			<name>Right Leg of the Forbidden One</name>
 			<text></text>
-			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/120.jpg" num="122">LOB</set>
+			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/120.jpg" num="4">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2072,7 +2072,7 @@ You gain 2 life.</text>
 		<card>
 			<name>Left Leg of the Forbidden One</name>
 			<text></text>
-			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/121.jpg" num="120">LOB</set>
+			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/121.jpg" num="2">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>

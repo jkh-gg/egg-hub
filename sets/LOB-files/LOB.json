@@ -2502,7 +2502,7 @@
             "color": "B",
             "rarity": "special",
             "type": "Token Legendary Creature \u2014 God",
-            "number": 119,
+            "number": 1,
             "color_identity": "B",
             "cost": "{B}",
             "rules_text": "",
@@ -2523,7 +2523,7 @@
             "color": "B",
             "rarity": "special",
             "type": "Token Legendary Creature \u2014 God",
-            "number": 121,
+            "number": 3,
             "color_identity": "B",
             "cost": "{B}",
             "rules_text": "",
@@ -2544,7 +2544,7 @@
             "color": "B",
             "rarity": "special",
             "type": "Token Legendary Creature \u2014 God",
-            "number": 122,
+            "number": 4,
             "color_identity": "B",
             "cost": "{B}",
             "rules_text": "",
@@ -2565,7 +2565,7 @@
             "color": "B",
             "rarity": "special",
             "type": "Token Legendary Creature \u2014 God",
-            "number": 120,
+            "number": 2,
             "color_identity": "B",
             "cost": "{B}",
             "rules_text": "",
@@ -2666,5 +2666,5 @@
             "notes": "!tag burn-any\n!tag death-trigger-self\n!tag spot-removal\n!tag burn\n!tag burn-creature\n!tag burn-planeswalker\n!tag burn-player\n!tag death-trigger\n!tag removal\n!tag removal-burn\n!tag removal-creature\n!tag removal-planeswalker\n!tag triggered-ability"
         }
     ],
-    "version": 4
+    "version": 5
 }

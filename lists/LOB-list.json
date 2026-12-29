@@ -727,7 +727,7 @@
     },
     {
         "card_name": "Left Arm of the Forbidden One",
-        "number": 119,
+        "number": 1,
         "shape": "normal",
         "set": "LOB",
         "rotated": false,
@@ -747,7 +747,7 @@
     },
     {
         "card_name": "Left Leg of the Forbidden One",
-        "number": 120,
+        "number": 2,
         "shape": "normal",
         "set": "LOB",
         "rotated": false,
@@ -767,7 +767,7 @@
     },
     {
         "card_name": "Right Arm of the Forbidden One",
-        "number": 121,
+        "number": 3,
         "shape": "normal",
         "set": "LOB",
         "rotated": false,
@@ -787,7 +787,7 @@
     },
     {
         "card_name": "Right Leg of the Forbidden One",
-        "number": 122,
+        "number": 4,
         "shape": "normal",
         "set": "LOB",
         "rotated": false,
