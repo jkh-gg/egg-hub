@@ -44,7 +44,7 @@
 			"name": "Book of Secret Arts",
 			"rarity": "uncommon",
 			"mana_cost": "{4}",
-			"type": "Artifact",
+			"type": "Artifact — Book",
 			"collector_number": "103",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/4.jpg"
@@ -984,7 +984,7 @@
 			"name": "Man-Eater Bug",
 			"rarity": "rare",
 			"mana_cost": "{B}{G}",
-			"type": "Creature",
+			"type": "Creature — Insect",
 			"collector_number": "100",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/98.jpg"
@@ -1224,7 +1224,7 @@
 			"name": "Wall Illusion",
 			"rarity": "special",
 			"mana_cost": "",
-			"type": "Creature — Wall Illusion",
+			"type": "Token Creature — Wall Illusion",
 			"collector_number": "1",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/122.jpg"
@@ -1244,7 +1244,7 @@
 			"name": "Germ",
 			"rarity": "special",
 			"mana_cost": "",
-			"type": "Creature — Germ",
+			"type": "Token Creature — Germ",
 			"collector_number": "2",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/124.jpg"

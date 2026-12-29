@@ -5,7 +5,7 @@
 			<name>LOB</name>
 			<longname>Legend of Blue-Eyes White Dragon</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-26</releasedate>
+			<releasedate>2026-12-29</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -43,7 +43,7 @@ Target creature gets -3/-3.</text>
 		</card>
 		<card>
 			<name>Two-Pronged Attack</name>
-			<text>Two target creatures you control, each deal damage equal to their power to target creature you don&apos;t control.</text>
+			<text>Up to two target creatures you control each deal damage equal to their power to another target creature.</text>
 			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/2.jpg" num="89">LOB</set>
 			<prop>
 				<layout>normal</layout>
@@ -82,7 +82,7 @@ Equip non-Human {3}</text>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Artifact</type>
+				<type>Artifact — Book</type>
 				<maintype>Artifact</maintype>
 				<manacost>4</manacost>
 				<cmc>4</cmc>
@@ -123,7 +123,7 @@ Equip non-Human {3}</text>
 		</card>
 		<card>
 			<name>Dragon Treasure</name>
-			<text>{T}, Sacrifice this artifact: Target creature gets +1/+0 until end of turn.
+			<text>{T}, Sacrifice this artifact: Target creature gets +2/+0 until end of turn.
 {T}, Sacrifice this artifact: Add one mana of any color.</text>
 			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/7.jpg" num="105">LOB</set>
 			<prop>
@@ -589,7 +589,7 @@ Enchanted land has &quot;{2}{G}{U}, {T}: Create two 1/1 black Germ tokens.&quot;
 		</card>
 		<card>
 			<name>Mammoth Graveyard</name>
-			<text>{T}, Exile a creature card from your graveyard: Scry 2.</text>
+			<text>{T}, Exile a creature card from your graveyard: Surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</text>
 			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/36.jpg" num="99">LOB</set>
 			<prop>
 				<layout>normal</layout>
@@ -621,7 +621,7 @@ Enchanted land has &quot;{2}{G}{U}, {T}: Create two 1/1 black Germ tokens.&quot;
 		</card>
 		<card>
 			<name>Silver Fang</name>
-			<text>Target creature gets +2/+2 until end of turn.</text>
+			<text>Target creature gets +3/+3 until end of turn.</text>
 			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/38.jpg" num="87">LOB</set>
 			<prop>
 				<layout>normal</layout>
@@ -1260,7 +1260,7 @@ Vigilance, menace</text>
 		<card>
 			<name>Gaia the Dragon Champion</name>
 			<text>Fusion of a Dragon and a Warrior— {1}{W}{B}
-Flying, vigilance</text>
+Flying, first strike</text>
 			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/74.jpg" num="97">LOB</set>
 			<prop>
 				<layout>normal</layout>
@@ -1329,7 +1329,7 @@ Morph {1}{U} (You may cast this card face down as a 2/2 creature for {3}. Turn i
 		</card>
 		<card>
 			<name>Green Phantom King</name>
-			<text>When this creature enters, look at the top three cards of your library. You may reveal an Elf or land card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.</text>
+			<text>When this creature enters, look at the top three cards of your library. You may reveal an Elf or Forest card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.</text>
 			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/78.jpg" num="81">LOB</set>
 			<prop>
 				<layout>normal</layout>
@@ -1659,7 +1659,7 @@ Flying</text>
 		<card>
 			<name>Dragoness the Wicked Knight</name>
 			<text>Fusion of a Dragon and a Knight— {1}{G} (As an alternative cost to cast this spell, pay {1}{G} and exile a Dragon and a Knight you control.)
-Flying, first strike</text>
+Flying, vigilance</text>
 			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/97.jpg" num="77">LOB</set>
 			<prop>
 				<layout>normal</layout>
@@ -1682,7 +1682,7 @@ Morph {B}{G} (You may cast this card face down as a 2/2 creature for {3}. Turn i
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature</type>
+				<type>Creature — Insect</type>
 				<maintype>Creature</maintype>
 				<manacost>BG</manacost>
 				<cmc>2</cmc>
@@ -1906,7 +1906,8 @@ Morph {1}{B} (You may cast this card face down as a 2/2 creature for {3}. Turn i
 		</card>
 		<card>
 			<name>Firegrass</name>
-			<text>Target creature gains vigilance and protection from the color of your choice until end of turn. Draw a card. (It can&apos;t be blocked, targeted, dealt damage, enchanted, or equipped by anything of that color until end of turn.)</text>
+			<text>Target creature gains vigilance and protection from the color of your choice until end of turn. (It can&apos;t be blocked, targeted, dealt damage, enchanted, or equipped by anything of that color until end of turn.)
+Draw a card.</text>
 			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/111.jpg" num="93">LOB</set>
 			<prop>
 				<layout>normal</layout>
@@ -2092,7 +2093,7 @@ You gain 2 life.</text>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Wall Illusion</type>
+				<type>Token Creature — Wall Illusion</type>
 				<maintype>Creature</maintype>
 				<manacost></manacost>
 				<cmc>0</cmc>
@@ -2126,7 +2127,7 @@ You gain 2 life.</text>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Germ</type>
+				<type>Token Creature — Germ</type>
 				<maintype>Creature</maintype>
 				<manacost></manacost>
 				<cmc>0</cmc>

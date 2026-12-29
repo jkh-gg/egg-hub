@@ -1,4 +1,143 @@
-﻿VERSION 3 CHANGELOG
+﻿VERSION 4 CHANGELOG
+====================
+
+
+
+Dragon Capture Jar
+
+Trap Hole
+
+Two-Pronged Attack
+rules_text: Two target creatures you control, each deal damage equal to their power to target creature you don't control. => Up to two target creatures you control each deal damage equal to their power to another target creature.
+
+Beast Fangs
+
+Book of Secret Arts
+type: Artifact => Artifact — Book
+
+Dragon Treasure
+rules_text: {T}, Sacrifice this artifact: Target creature gets +1/+0 until end of turn.
+{T}, Sacrifice this artifact: Add one mana of any color. => {T}, Sacrifice this artifact: Target creature gets +2/+0 until end of turn.
+{T}, Sacrifice this artifact: Add one mana of any color.
+
+Electro-Whip
+
+Fissure
+
+Mori
+
+Laser Cannon Armor
+
+Legendary Sword
+
+Yama
+
+Power of Kaishin
+
+Raise Body Heat
+
+Silver Bow and Arrow
+
+Sogen
+
+Umi
+
+Vile Germs
+
+Wasteland
+
+Yami
+
+Mammoth Graveyard
+rules_text: {T}, Exile a creature card from your graveyard: Scry 2. => {T}, Exile a creature card from your graveyard: Surveil 2. [i](Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)[/i]
+
+Nemuriko
+
+Silver Fang
+rules_text: Target creature gets +2/+2 until end of turn. => Target creature gets +3/+3 until end of turn.
+
+Armail
+
+Monster Egg
+
+Steel Ogre Grotto N1
+
+Flower Wolf
+
+Uraby
+
+Dark Gray
+
+Man Eater
+
+Basic Insect
+
+Terra the Terrible
+
+Flame Swordsman
+
+Frenzied Panda
+
+Tyhone
+
+Hitotsu-Me Giant
+
+Gaia the Dragon Champion
+rules_text: Fusion of a Dragon and a Warrior— {1}{W}{B}
+Flying, vigilance => Fusion of a Dragon and a Warrior— {1}{W}{B}
+Flying, first strike
+
+Giant Soldier of Stone
+
+Hane-Hane
+
+Green Phantom King
+rules_text: When this creature enters, look at the top three cards of your library. You may reveal an Elf or land card from among them and put it into your hand. Put the rest on the bottom of your library in a random order. => When this creature enters, look at the top three cards of your library. You may reveal an Elf or Forest card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
+
+Kumootoko
+
+Larvas
+
+Lesser Dragon
+
+The Furious Sea King
+
+Metal Dragon
+
+Dragoness the Wicked Knight
+rules_text: Fusion of a Dragon and a Knight— {1}{G} [i](As an alternative cost to cast this spell, pay {1}{G} and exile a Dragon and a Knight you control.)[/i]
+Flying, first strike => Fusion of a Dragon and a Knight— {1}{G} [i](As an alternative cost to cast this spell, pay {1}{G} and exile a Dragon and a Knight you control.)[/i]
+Flying, vigilance
+
+Man-Eater Bug
+type: Creature => Creature — Insect
+
+One-Eyed Shield Dragon
+
+Charubin the Fire Knight
+
+Reaper of the Cards
+
+Firegrass
+rules_text: Target creature gains vigilance and protection from the color of your choice until end of turn. Draw a card. [i](It can't be blocked, targeted, dealt damage, enchanted, or equipped by anything of that color until end of turn.)[/i] => Target creature gains vigilance and protection from the color of your choice until end of turn. [i](It can't be blocked, targeted, dealt damage, enchanted, or equipped by anything of that color until end of turn.)[/i]
+Draw a card.
+
+Flame Ghost
+
+Fusionist
+
+King Fog
+
+Wall Illusion
+type: Creature — Wall Illusion => Token Creature — Wall Illusion
+
+Germ
+type: Creature — Germ => Token Creature — Germ
+
+Devil
+
+
+VERSION 3 CHANGELOG
 ====================
 
 

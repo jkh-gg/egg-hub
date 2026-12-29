@@ -26,7 +26,7 @@
             "alias": "",
             "position": "0",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<mechanic> face-up-face-down-effects\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag face-down-self\n!tag face-down\n!tag enters\n!tag triggerd-ability\n!tag hate-dragon\n!tag hate-typal-dragon\n!tag removal\n!tag removal-exile\n!tag removal-creature"
         },
         {
             "card_name": "Trap Hole",
@@ -47,7 +47,7 @@
             "alias": "",
             "position": "1",
             "rotated": false,
-            "notes": "!tag alternative-cost\n!tag cheaper-than-mv\n!tag single-target-spell\n!tag combat-trick\n!tag removal\n!tag removal-toughness\n!tag removal-creature"
+            "notes": "!tag alternative-cost\n!tag cheaper-than-mv\n!tag single-target-spell\n!tag combat-trick\n!tag removal\n!tag removal-toughness\n!tag removal-creature\n!tag shrink"
         },
         {
             "card_name": "Two-Pronged Attack",
@@ -57,7 +57,7 @@
             "number": 89,
             "color_identity": "G",
             "cost": "{2}{G}{G}",
-            "rules_text": "Two target creatures you control, each deal damage equal to their power to target creature you don't control.",
+            "rules_text": "Up to two target creatures you control each deal damage equal to their power to another target creature.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -68,7 +68,7 @@
             "alias": "",
             "position": "2",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<reprint> Band Together\n!tag reprint\n!tag multiple-targets\n!tag bite\n!tag single-target-spell\n!tag spot-removal\n!tag burn\n!tag burn-creature\n!tag power-matters\n!tag removal\n!tag removal-burn\n!tag removal-creature\n!tag scales-with-power"
         },
         {
             "card_name": "Beast Fangs",
@@ -89,13 +89,13 @@
             "alias": "",
             "position": "3",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag activated-ability\n!tag gives-p1p1-counters\n!tag gives-trample\n!tag triggered-ability\n!tag repeatable-p1p1-counters\n!tag alternate-equip-cost\n!tag attack-trigger\n!tag attacking-matters\n!tag synergy-nonhuman\n!tag buff"
         },
         {
             "card_name": "Book of Secret Arts",
             "color": "",
             "rarity": "uncommon",
-            "type": "Artifact",
+            "type": "Artifact \u2014 Book",
             "number": 103,
             "color_identity": "C",
             "cost": "{4}",
@@ -110,7 +110,7 @@
             "alias": "",
             "position": "4",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag synergy-wizard\n!tag activated-ability\n!tag draw-engine\n!tag repeatable-pure-draw\n!tag card-advantage\n!tag draw\n!tag pure-draw\n!tag repeatable-card-advantage\n!tag repeatable-draw\n!tag tome"
         },
         {
             "card_name": "Dark Energy",
@@ -162,7 +162,7 @@
             "number": 105,
             "color_identity": "C",
             "cost": "{2}",
-            "rules_text": "{T}, Sacrifice this artifact: Target creature gets +1/+0 until end of turn.\n{T}, Sacrifice this artifact: Add one mana of any color.",
+            "rules_text": "{T}, Sacrifice this artifact: Target creature gets +2/+0 until end of turn.\n{T}, Sacrifice this artifact: Add one mana of any color.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -173,7 +173,7 @@
             "alias": "",
             "position": "7",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag activated-ability\n!tag mana-egg\n!tag egg\n!tag sacrifice-self\n!tag buff"
         },
         {
             "card_name": "Electro-Whip",
@@ -194,7 +194,7 @@
             "alias": "",
             "position": "8",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag activated-ability\n!tag attack-trigger\n!tag attacking-matters\n!tag freeze-creature\n!tag tapper-creature\n!tag triggered-ability\n!tag freeze\n!tag tapper\n!tag gives-vigilance"
         },
         {
             "card_name": "Final Flame",
@@ -236,7 +236,7 @@
             "alias": "",
             "position": "10",
             "rotated": false,
-            "notes": "!tag iconic"
+            "notes": "!tag iconic\n!tag power-matters\n!tag removal-creature\n!tag removal-destroy\n!tag spot-removal\n!tag removal\n!tag single-target-spell"
         },
         {
             "card_name": "Follow Wind",
@@ -278,7 +278,7 @@
             "alias": "",
             "position": "12",
             "rotated": false,
-            "notes": "!tag cycle-lob-basic-selection"
+            "notes": "!tag cycle-lob-basic-selection\n!tag activated-ability\n!tag color-choose-land\n!tag type-choose-land\n!tag cycle\n!tag cycle-dual-land\n!tag cycle-land\n!tag dual-land\n!tag tapland\n!tag triggered-ability\n!tag nonbasic-basic-land-type"
         },
         {
             "card_name": "Goblin's Secret Remedy",
@@ -362,7 +362,7 @@
             "alias": "",
             "position": "16",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag activated-ability\n!tag burn-any\n!tag gives-tap-ability\n!tag pinger\n!tag ping\n!tag repeatable-crime\n!tag repeatable-removal\n!tag spot-removal\n!tag burn\n!tag burn-creature\n!tag burn-planeswalker\n!tag burn-player\n!tag removal\n!tag removal-burn\n!tag removal-creature\n!tag removal-planeswalker\n!tag tap-outlet"
         },
         {
             "card_name": "Legendary Sword",
@@ -383,7 +383,7 @@
             "alias": "",
             "position": "17",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag activated-ability\n!tag vanilla\n!tag triggered-ability\n!tag alternate-equip-cost\n!tag synergy-warrior\n!tag buff"
         },
         {
             "card_name": "Monster Reborn",
@@ -425,7 +425,7 @@
             "alias": "",
             "position": "19",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag cycle-lob-basic-selection\n!tag activated-ability\n!tag color-choose-land\n!tag type-choose-land\n!tag cycle\n!tag cycle-dual-land\n!tag cycle-land\n!tag dual-land\n!tag tapland\n!tag triggered-ability\n!tag nonbasic-basic-land-type"
         },
         {
             "card_name": "Polymerization",
@@ -488,7 +488,7 @@
             "alias": "",
             "position": "22",
             "rotated": false,
-            "notes": "!tag type-change\n!tag anthem\n!tag power-boost-to-all\n!tag toughness-boost-to-all"
+            "notes": "!tag type-change\n!tag anthem\n!tag power-boost-to-all\n!tag toughness-boost-to-all\n!tag buff"
         },
         {
             "card_name": "Raigeki",
@@ -530,7 +530,7 @@
             "alias": "",
             "position": "24",
             "rotated": false,
-            "notes": "!tag combat-trick\n!tag gives-haste\n!tag single-target-spell"
+            "notes": "!tag combat-trick\n!tag gives-haste\n!tag buff\n!tag single-target-spell"
         },
         {
             "card_name": "Red Medicine",
@@ -593,7 +593,7 @@
             "alias": "",
             "position": "27",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag activated-ability\n!tag french-vanilla\n!tag gives-reach"
         },
         {
             "card_name": "Sogen",
@@ -614,7 +614,7 @@
             "alias": "",
             "position": "28",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag cycle-lob-basic-selection\n!tag activated-ability\n!tag color-choose-land\n!tag type-choose-land\n!tag cycle\n!tag cycle-dual-land\n!tag cycle-land\n!tag dual-land\n!tag tapland\n!tag triggered-ability\n!tag nonbasic-basic-land-type"
         },
         {
             "card_name": "Sparks",
@@ -698,7 +698,7 @@
             "alias": "",
             "position": "32",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag cycle-lob-basic-selection\n!tag activated-ability\n!tag color-choose-land\n!tag type-choose-land\n!tag cycle\n!tag cycle-dual-land\n!tag cycle-land\n!tag dual-land\n!tag tapland\n!tag triggered-ability\n!tag nonbasic-basic-land-type"
         },
         {
             "card_name": "Vile Germs",
@@ -719,7 +719,7 @@
             "alias": "",
             "position": "33",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag activated-ability\n!tag gives-tap-ability\n!tag tap-outlet"
         },
         {
             "card_name": "Wasteland",
@@ -740,7 +740,7 @@
             "alias": "",
             "position": "34",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<reprint> Wasteland\n!tag reprint\n!tag activated-ability\n!tag hate-nonbasic-land\n!tag removal-destroy\n!tag removal-land\n!tag sacrifice-self\n!tag spot-removal\n!tag utility-land\n!tag removal"
         },
         {
             "card_name": "Yami",
@@ -761,7 +761,7 @@
             "alias": "",
             "position": "35",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag cycle-lob-basic-selection\n!tag activated-ability\n!tag color-choose-land\n!tag type-choose-land\n!tag cycle\n!tag cycle-dual-land\n!tag cycle-land\n!tag dual-land\n!tag tapland\n!tag triggered-ability\n!tag nonbasic-basic-land-type"
         },
         {
             "card_name": "Mammoth Graveyard",
@@ -771,7 +771,7 @@
             "number": 99,
             "color_identity": "UB",
             "cost": "{1}{U}{B}",
-            "rules_text": "{T}, Exile a creature card from your graveyard: Scry 2.",
+            "rules_text": "{T}, Exile a creature card from your graveyard: Surveil 2. [i](Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -782,7 +782,7 @@
             "alias": "",
             "position": "36",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<mechanic> top-deck-manipulation\n!tag type-change\n!tag surveil\n!tag library manipulation\n!tag mill\n!tag mill-self\n!tag peek\n!tag peek-library\n!tag top deck manipulation\n!tag activated-ability\n!tag repeatable-surveil"
         },
         {
             "card_name": "Nemuriko",
@@ -803,7 +803,7 @@
             "alias": "",
             "position": "37",
             "rotated": false,
-            "notes": "!tag<mechanic> counter\n!tag<reprint> Quench\n!tag reprint\n!tag counterspell-soft\n!tag single-target-spell\n!tag counterspell\n!tag tax\n!tag type-change"
+            "notes": "!tag<reprint> Quench\n!tag reprint\n!tag counterspell-soft\n!tag single-target-spell\n!tag counterspell\n!tag tax\n!tag type-change\n!tag counter"
         },
         {
             "card_name": "Silver Fang",
@@ -813,7 +813,7 @@
             "number": 87,
             "color_identity": "G",
             "cost": "{G}",
-            "rules_text": "Target creature gets +2/+2 until end of turn.",
+            "rules_text": "Target creature gets +3/+3 until end of turn.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -824,7 +824,7 @@
             "alias": "",
             "position": "38",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<reprint> Giant Growth\n!tag reprint\n!tag type-change\n!tag single-target-spell\n!tag combat-trick\n!tag enlarge\n!tag buff"
         },
         {
             "card_name": "Trial of Nightmare",
@@ -866,7 +866,7 @@
             "alias": "",
             "position": "40",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag activated-ability\n!tag vanilla"
         },
         {
             "card_name": "Monster Egg",
@@ -887,7 +887,7 @@
             "alias": "",
             "position": "41",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag death-trigger-self\n!tag sneak-creature\n!tag cost-ignorer\n!tag death-trigger\n!tag sneak\n!tag triggered-ability"
         },
         {
             "card_name": "The 13th Grave",
@@ -929,7 +929,7 @@
             "alias": "",
             "position": "43",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag activated-ability\n!tag mana-sink\n!tag repeatable-creature-tokens\n!tag repeatable-token-generator"
         },
         {
             "card_name": "Flower Wolf",
@@ -950,7 +950,7 @@
             "alias": "",
             "position": "44",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<mechanic> fusion\n!tag alternate-cost-exile\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag discount-self\n!tag evasion\n!tag gains-flash\n!tag synergy-nonhuman\n!tag flash"
         },
         {
             "card_name": "Uraby",
@@ -971,7 +971,7 @@
             "alias": "",
             "position": "45",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<mechanic> top-deck-manipulation\n!tag surveil\n!tag library manipulation\n!tag mill\n!tag mill-self\n!tag peek\n!tag peek-library\n!tag top deck manipulation\n!tag triggered ability\n!tag enters"
         },
         {
             "card_name": "Tripwire Beast",
@@ -1118,7 +1118,7 @@
             "alias": "",
             "position": "52",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<mechanic> face-up-face-down-effects\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag face-down-self\n!tag face-down"
         },
         {
             "card_name": "Dark King of the Abyss",
@@ -1265,7 +1265,7 @@
             "alias": "",
             "position": "59",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<reprint> Woodland Mystic\n!tag effective-reprint\n!tag ted-ability\n!tag mana-dork\n!tag mana-producer\n!tag ramp"
         },
         {
             "card_name": "Basic Insect",
@@ -1286,7 +1286,7 @@
             "alias": "",
             "position": "60",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<reprint> Norwood Ranger\n!tag effective-reprint\n!tag vanilla"
         },
         {
             "card_name": "Armored Starfish",
@@ -1382,7 +1382,7 @@
             "alias": "",
             "position": "64",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag activated-ability\n!tag discard-outlet\n!tag scales-with-multiple\n!tag triggered-ability\n!tag repeatable-creature-tokens\n!tag repeatable-token-generator"
         },
         {
             "card_name": "Succubus Knight",
@@ -1508,7 +1508,7 @@
             "alias": "",
             "position": "70",
             "rotated": false,
-            "notes": "!tag iconic"
+            "notes": "!tag<mechanic> fusion\n!tag alternate-cost-exile\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag discount-self\n!tag iconic\n!tag evasion\n!tag synergy-hum"
         },
         {
             "card_name": "Frenzied Panda",
@@ -1529,7 +1529,7 @@
             "alias": "",
             "position": "71",
             "rotated": false,
-            "notes": "!tag<reprint> Goblin Raider\n!tag effective-drawback\n!tag drawback\n"
+            "notes": "!tag<reprint> Goblin Raider\n!tag effective-drawback\n!tag drawback"
         },
         {
             "card_name": "Tyhone",
@@ -1550,7 +1550,7 @@
             "alias": "",
             "position": "72",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag french-vanilla"
         },
         {
             "card_name": "Hitotsu-Me Giant",
@@ -1571,7 +1571,7 @@
             "alias": "",
             "position": "73",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<reprint> Colossapede\n!tag effective-reprint\n!tag vanilla"
         },
         {
             "card_name": "Gaia the Dragon Champion",
@@ -1581,7 +1581,7 @@
             "number": 97,
             "color_identity": "WB",
             "cost": "{3}{W}{B}",
-            "rules_text": "Fusion of a Dragon and a Warrior\u2014 {1}{W}{B}\nFlying, vigilance",
+            "rules_text": "Fusion of a Dragon and a Warrior\u2014 {1}{W}{B}\nFlying, first strike",
             "flavor_text": "[i][/i]",
             "pt": "4/4",
             "special_text": "",
@@ -1592,7 +1592,7 @@
             "alias": "",
             "position": "74",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<mechanic> fusion\n!tag alternate-cost-exile\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag discount-self\n!tag evasion\n!tag synergy-dragon\n!tag synergy-warrior"
         },
         {
             "card_name": "Giant Soldier of Stone",
@@ -1613,7 +1613,7 @@
             "alias": "",
             "position": "75",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag iconic\n!tag vanilla"
         },
         {
             "card_name": "Hane-Hane",
@@ -1634,7 +1634,7 @@
             "alias": "",
             "position": "76",
             "rotated": false,
-            "notes": "!tag<mechanic> bounce\n!tag<mechanic> face-up-face-down-effects\n!tag spot-removal\n!tag triggered-ability\n!tag removal\n!tag removal-bounce\n!tag removal-creature\n!tag face-down-self"
+            "notes": "!tag bounce\n!tag<mechanic> face-up-face-down-effects\n!tag spot-removal\n!tag triggered-ability\n!tag removal\n!tag removal-bounce\n!tag removal-creature\n!tag face-down-self"
         },
         {
             "card_name": "Petit Angel",
@@ -1665,7 +1665,7 @@
             "number": 81,
             "color_identity": "G",
             "cost": "{2}{G}",
-            "rules_text": "When this creature enters, look at the top three cards of your library. You may reveal an Elf or land card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
+            "rules_text": "When this creature enters, look at the top three cards of your library. You may reveal an Elf or Forest card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
             "flavor_text": "[i][/i]",
             "pt": "2/2",
             "special_text": "",
@@ -1676,7 +1676,7 @@
             "alias": "",
             "position": "78",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag impulse-creature\n!tag impulse-land\n!tag synergy-forest\n!tag triggered-ability\n!tag enters\n!tag synergy-elf\n!tag card-advantage\n!tag impulse"
         },
         {
             "card_name": "Skull Servant",
@@ -1781,7 +1781,7 @@
             "alias": "",
             "position": "83",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<mechanic> face-up-face-down-effects\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag face-down-self\n!tag face-down"
         },
         {
             "card_name": "M-Warrior N2",
@@ -1844,7 +1844,7 @@
             "alias": "",
             "position": "86",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag french-vanilla"
         },
         {
             "card_name": "Tri-Horned Dragon",
@@ -1886,7 +1886,7 @@
             "alias": "",
             "position": "88",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<reprint> Kujar Seedsculptor\n!tag effective-reprint\n!tag gives-p1p1-counters\n!tag triggered-ability\n!tag enters\n!tag buff"
         },
         {
             "card_name": "M-Warrior N1",
@@ -2033,7 +2033,7 @@
             "alias": "",
             "position": "95",
             "rotated": false,
-            "notes": "!tag anthem\n!tag gives-islandwalk\n!tag hate-island\n!tag keyword-anthem\n!tag power-boost-to-all\n!tag toughness-boost-to-all\n!tag synergy-merfolk\n!tag gives-evasion\n!tag gives-landwalk"
+            "notes": "!tag anthem\n!tag gives-islandwalk\n!tag hate-island\n!tag keyword-anthem\n!tag power-boost-to-all\n!tag toughness-boost-to-all\n!tag synergy-merfolk\n!tag gives-evasion\n!tag gives-landwalk\n!tag buff"
         },
         {
             "card_name": "Metal Dragon",
@@ -2054,7 +2054,7 @@
             "alias": "",
             "position": "96",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<mechanic> fusion\n!tag alternate-cost-exile\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag discount-self\n!tag synergy-artifact\n!tag evasion"
         },
         {
             "card_name": "Dragoness the Wicked Knight",
@@ -2064,7 +2064,7 @@
             "number": 77,
             "color_identity": "G",
             "cost": "{4}{G}{G}",
-            "rules_text": "Fusion of a Dragon and a Knight\u2014 {1}{G} [i](As an alternative cost to cast this spell, pay {1}{G} and exile a Dragon and a Knight you control.)[/i]\nFlying, first strike",
+            "rules_text": "Fusion of a Dragon and a Knight\u2014 {1}{G} [i](As an alternative cost to cast this spell, pay {1}{G} and exile a Dragon and a Knight you control.)[/i]\nFlying, vigilance",
             "flavor_text": "[i][/i]",
             "pt": "4/3",
             "special_text": "",
@@ -2075,13 +2075,13 @@
             "alias": "",
             "position": "97",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<mechanic> fusion\n!tag alternate-cost-exile\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag discount-self\n!tag evasion\n!tag synergy-dragon\n!tag synergy-knight"
         },
         {
             "card_name": "Man-Eater Bug",
             "color": "BG",
             "rarity": "rare",
-            "type": "Creature",
+            "type": "Creature \u2014 Insect",
             "number": 100,
             "color_identity": "BG",
             "cost": "{B}{G}",
@@ -2096,7 +2096,7 @@
             "alias": "",
             "position": "98",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<mechanic> face-up-face-down-effects\n!tag spot-removal\n!tag triggered-ability\n!tag removal\n!tag removal-destroy\n!tag removal-creature\n!tag face-down-self"
         },
         {
             "card_name": "One-Eyed Shield Dragon",
@@ -2117,7 +2117,7 @@
             "alias": "",
             "position": "99",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag drawback\n!tag evasion\n!tag turns-off-defender-self\n!tag high-mana-value-matters\n!tag mana-value-matters"
         },
         {
             "card_name": "Mystical Elf",
@@ -2285,7 +2285,7 @@
             "alias": "",
             "position": "107",
             "rotated": false,
-            "notes": "!tag<mechanic> fusion\n!tag alternate-cost-exile\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag discount-self\n!tag evasion\n!tag anthem\n!tag power-boost-to-all\n!tag toughness-boost-to-all"
+            "notes": "!tag<mechanic> fusion\n!tag alternate-cost-exile\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag discount-self\n!tag evasion\n!tag anthem\n!tag power-boost-to-all\n!tag toughness-boost-to-all\n!tag buff"
         },
         {
             "card_name": "Reaper of the Cards",
@@ -2306,7 +2306,7 @@
             "alias": "",
             "position": "108",
             "rotated": false,
-            "notes": "!tag<mechanic> face-up-face-down-effects\n!tag alternative-cost\n!tag face-down-self\n!tag face-down\n!tag cheaper than mv\n!tag discard\n!tag evasion\n!tag specter ability\n!tag triggered ability\n!tag hand disruption\n!tag saboteur\n"
+            "notes": "!tag<mechanic> face-up-face-down-effects\n!tag alternative-cost\n!tag face-down-self\n!tag face-down\n!tag cheaper than mv\n!tag discard\n!tag evasion\n!tag specter ability\n!tag triggered ability\n!tag hand disruption\n!tag saboteur"
         },
         {
             "card_name": "Beaver Warrior",
@@ -2358,7 +2358,7 @@
             "number": 93,
             "color_identity": "WG",
             "cost": "{G}{W}",
-            "rules_text": "Target creature gains vigilance and protection from the color of your choice until end of turn. Draw a card. [i](It can't be blocked, targeted, dealt damage, enchanted, or equipped by anything of that color until end of turn.)[/i]",
+            "rules_text": "Target creature gains vigilance and protection from the color of your choice until end of turn. [i](It can't be blocked, targeted, dealt damage, enchanted, or equipped by anything of that color until end of turn.)[/i]\nDraw a card.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -2369,7 +2369,7 @@
             "alias": "",
             "position": "111",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag type-change\n!tag combat trick\n!tag cantrip\n!tag gives protection\n!tag hate-color-choose\n!tag protects-creature\n!tag single target spell\n!tag draw\n!tag gives evasion\n!tag hate-color\n!tag protection\n!tag gives-vigilance"
         },
         {
             "card_name": "Flame Ghost",
@@ -2390,7 +2390,7 @@
             "alias": "",
             "position": "112",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<mechanic> fusion\n!tag alternate-cost-exile\n!tag alternative-cost\n!tag cheaper-than-mv\n!tag discount-self\n!tag type-change\n!tag removal-creature\n!tag removal-destroy\n!tag single-target-spell\n!tag spot-removal\n!tag removal"
         },
         {
             "card_name": "Fusionist",
@@ -2411,7 +2411,7 @@
             "alias": "",
             "position": "113",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag<mechanic> fusion\n!tag cost-reducer-fusion\n!tag cost-reducer\n!tag synergy-fusion"
         },
         {
             "card_name": "Hard Armor",
@@ -2474,7 +2474,7 @@
             "alias": "",
             "position": "116",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag activated-ability\n!tag creatureland\n!tag manland\n!tag animate\n!tag animate-self\n!tag type-change\n!tag utility-land"
         },
         {
             "card_name": "Sand Stone",
@@ -2585,7 +2585,7 @@
             "card_name": "Wall Illusion",
             "color": "U",
             "rarity": "special",
-            "type": "Creature \u2014 Wall Illusion",
+            "type": "Token Creature \u2014 Wall Illusion",
             "number": 1,
             "color_identity": "U",
             "cost": "",
@@ -2600,7 +2600,7 @@
             "alias": "",
             "position": "122",
             "rotated": false,
-            "notes": "!tag french-vanilla\n!tag drawback"
+            "notes": "!tag drawback"
         },
         {
             "card_name": "Ogre",
@@ -2627,7 +2627,7 @@
             "card_name": "Germ",
             "color": "B",
             "rarity": "special",
-            "type": "Creature \u2014 Germ",
+            "type": "Token Creature \u2014 Germ",
             "number": 2,
             "color_identity": "B",
             "cost": "",
@@ -2663,8 +2663,8 @@
             "alias": "",
             "position": "125",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag burn-any\n!tag death-trigger-self\n!tag spot-removal\n!tag burn\n!tag burn-creature\n!tag burn-planeswalker\n!tag burn-player\n!tag death-trigger\n!tag removal\n!tag removal-burn\n!tag removal-creature\n!tag removal-planeswalker\n!tag triggered-ability"
         }
     ],
-    "version": 3
+    "version": 4
 }
