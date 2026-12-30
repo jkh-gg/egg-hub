@@ -401,7 +401,7 @@
 			}
 		},
 		{
-			"name": "Armail",
+			"name": "Armaill",
 			"rarity": "common",
 			"mana_cost": "{2}",
 			"type": "Artifact — Equipment",
@@ -595,7 +595,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{G}",
 			"type": "Creature — Plant",
-			"collector_number": "85",
+			"collector_number": "86",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/59.jpg"
 			}
@@ -733,9 +733,9 @@
 		{
 			"name": "Hitotsu-Me Giant",
 			"rarity": "common",
-			"mana_cost": "{4}{G}",
+			"mana_cost": "{2}{G}",
 			"type": "Creature — Giant",
-			"collector_number": "82",
+			"collector_number": "83",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/73.jpg"
 			}
@@ -755,7 +755,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{G}",
 			"type": "Creature — Golem",
-			"collector_number": "80",
+			"collector_number": "81",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/75.jpg"
 			}
@@ -785,7 +785,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Elf Noble",
-			"collector_number": "81",
+			"collector_number": "82",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/78.jpg"
 			}
@@ -835,7 +835,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{G}",
 			"type": "Creature — Spider",
-			"collector_number": "83",
+			"collector_number": "84",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/83.jpg"
 			}
@@ -885,7 +885,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{G}",
 			"type": "Creature — Dragon",
-			"collector_number": "84",
+			"collector_number": "85",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/88.jpg"
 			}
@@ -991,11 +991,11 @@
 			}
 		},
 		{
-			"name": "One-Eyed Shield Dragon",
+			"name": "Gaia the Fierce Knight",
 			"rarity": "common",
-			"mana_cost": "{2}{G}",
-			"type": "Creature — Dragon",
-			"collector_number": "86",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Creature — Knight",
+			"collector_number": "80",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/99.jpg"
 			}
@@ -1181,41 +1181,41 @@
 			}
 		},
 		{
-			"name": "Left Arm of the Forbidden One",
+			"name": "Limb of the Forbidden One",
 			"rarity": "special",
 			"mana_cost": "{B}",
-			"type": "Token Legendary Creature — God",
+			"type": "Legendary Creature — God",
 			"collector_number": "1",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/118.jpg"
 			}
 		},
 		{
-			"name": "Right Arm of the Forbidden One",
+			"name": "Limb of the Forbidden One",
 			"rarity": "special",
 			"mana_cost": "{B}",
-			"type": "Token Legendary Creature — God",
-			"collector_number": "3",
+			"type": "Legendary Creature — God",
+			"collector_number": "2",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/119.jpg"
 			}
 		},
 		{
-			"name": "Right Leg of the Forbidden One",
+			"name": "Limb of the Forbidden One",
 			"rarity": "special",
 			"mana_cost": "{B}",
-			"type": "Token Legendary Creature — God",
-			"collector_number": "4",
+			"type": "Legendary Creature — God",
+			"collector_number": "3",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/120.jpg"
 			}
 		},
 		{
-			"name": "Left Leg of the Forbidden One",
+			"name": "Limb of the Forbidden One",
 			"rarity": "special",
 			"mana_cost": "{B}",
-			"type": "Token Legendary Creature — God",
-			"collector_number": "2",
+			"type": "Legendary Creature — God",
+			"collector_number": "4",
 			"image_uris": {
 				"en": "https://egg-hub/sets/LOB-files/img/121.jpg"
 			}
@@ -1348,7 +1348,7 @@
 	5 Nemuriko
 	5 Silver Fang
 	5 Trial of Nightmare
-	5 Armail
+	5 Armaill
 	5 Uraby
 	5 Drooling Lizard
 	5 Darkworld Thorns
@@ -1374,7 +1374,7 @@
 	5 M-Warrior N1
 	5 Meda Bat
 	5 Misairuzame
-	5 One-Eyed Shield Dragon
+	5 Gaia the Fierce Knight
 	5 Mystical Elf
 	5 Witty Phantom
 	5 Dark Magician

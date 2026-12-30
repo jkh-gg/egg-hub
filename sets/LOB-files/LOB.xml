@@ -5,7 +5,7 @@
 			<name>LOB</name>
 			<longname>Legend of Blue-Eyes White Dragon</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-29</releasedate>
+			<releasedate>2026-12-30</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -652,7 +652,7 @@ Enchanted land has &quot;{2}{G}{U}, {T}: Create two 1/1 black Germ tokens.&quot;
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>Armail</name>
+			<name>Armaill</name>
 			<text>Equipped creature gets +2/+2.
 Equip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)</text>
 			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/40.jpg" num="102">LOB</set>
@@ -974,7 +974,7 @@ Mountaincycling {1} ({1}, Discard this card: Search your library for a Mountain 
 		<card>
 			<name>Man Eater</name>
 			<text>{T}: Add {G}.</text>
-			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/59.jpg" num="85">LOB</set>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/59.jpg" num="86">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1042,7 +1042,7 @@ When this creature dies, draw a card.</text>
 		</card>
 		<card>
 			<name>Exodia the Forbidden One</name>
-			<text>When you cast this spell, reveal your hand. If it contains each of the four limbs of Exodia, you win the game.</text>
+			<text>When you cast this spell, reveal your hand. If it contains four limbs of Exodia, you win the game.</text>
 			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/63.jpg" num="47">LOB</set>
 			<prop>
 				<layout>flip</layout>
@@ -1063,7 +1063,7 @@ When this creature dies, draw a card.</text>
 		</card>
 		<card>
 			<name>Unshacke the Forbidden One</name>
-			<text>Conjure a copy of each of the four limbs of Exodia and shuffle them into your library.
+			<text>Conjure four &quot;Limbs of Exodia&quot; and shuffle them into your library.
 (Then exile this card. You may cast the creature later from exile.)</text>
 			<set rarity="rare" picurl="https://egg-hub/sets/LOB-files/img/63.jpg" num="47">LOB</set>
 			<prop>
@@ -1243,17 +1243,17 @@ Vigilance, menace</text>
 		<card>
 			<name>Hitotsu-Me Giant</name>
 			<text></text>
-			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/73.jpg" num="82">LOB</set>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/73.jpg" num="83">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Creature — Giant</type>
 				<maintype>Creature</maintype>
-				<manacost>4G</manacost>
-				<cmc>5</cmc>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
-				<pt>5/5</pt>
+				<pt>4/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1278,7 +1278,7 @@ Flying, first strike</text>
 		<card>
 			<name>Giant Soldier of Stone</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/75.jpg" num="80">LOB</set>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/75.jpg" num="81">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1330,7 +1330,7 @@ Morph {1}{U} (You may cast this card face down as a 2/2 creature for {3}. Turn i
 		<card>
 			<name>Green Phantom King</name>
 			<text>When this creature enters, look at the top three cards of your library. You may reveal an Elf or Forest card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.</text>
-			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/78.jpg" num="81">LOB</set>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/LOB-files/img/78.jpg" num="82">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1418,7 +1418,7 @@ First strike</text>
 			<name>Kumootoko</name>
 			<text>Reach
 Morph {1}{G} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
-			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/83.jpg" num="83">LOB</set>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/83.jpg" num="84">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1505,7 +1505,7 @@ Haste</text>
 		<card>
 			<name>Lesser Dragon</name>
 			<text>When this creature enters, target creature gets +1/+1 until end of turn.</text>
-			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/88.jpg" num="84">LOB</set>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/88.jpg" num="85">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1693,20 +1693,20 @@ Morph {B}{G} (You may cast this card face down as a 2/2 creature for {3}. Turn i
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>One-Eyed Shield Dragon</name>
-			<text>Flying, defender
-As long as you control a creature with mana value 6 or greater, this creature can attack as though it didn&apos;t have defender.</text>
-			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/99.jpg" num="86">LOB</set>
+			<name>Gaia the Fierce Knight</name>
+			<text>Trample
+Forestcycling {1} ({1}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/LOB-files/img/99.jpg" num="80">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Dragon</type>
+				<type>Creature — Knight</type>
 				<maintype>Creature</maintype>
-				<manacost>2G</manacost>
-				<cmc>3</cmc>
+				<manacost>4GG</manacost>
+				<cmc>6</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
-				<pt>2/2</pt>
+				<pt>5/5</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -2019,13 +2019,13 @@ You gain 2 life.</text>
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>Left Arm of the Forbidden One</name>
+			<name>Limb of the Forbidden One</name>
 			<text></text>
 			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/118.jpg" num="1">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Token Legendary Creature — God</type>
+				<type>Legendary Creature — God</type>
 				<maintype>Creature</maintype>
 				<manacost>B</manacost>
 				<cmc>1</cmc>
@@ -2036,13 +2036,13 @@ You gain 2 life.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Right Arm of the Forbidden One</name>
+			<name>Limb of the Forbidden One</name>
 			<text></text>
-			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/119.jpg" num="3">LOB</set>
+			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/119.jpg" num="2">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Token Legendary Creature — God</type>
+				<type>Legendary Creature — God</type>
 				<maintype>Creature</maintype>
 				<manacost>B</manacost>
 				<cmc>1</cmc>
@@ -2053,13 +2053,13 @@ You gain 2 life.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Right Leg of the Forbidden One</name>
+			<name>Limb of the Forbidden One</name>
 			<text></text>
-			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/120.jpg" num="4">LOB</set>
+			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/120.jpg" num="3">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Token Legendary Creature — God</type>
+				<type>Legendary Creature — God</type>
 				<maintype>Creature</maintype>
 				<manacost>B</manacost>
 				<cmc>1</cmc>
@@ -2070,13 +2070,13 @@ You gain 2 life.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Left Leg of the Forbidden One</name>
+			<name>Limb of the Forbidden One</name>
 			<text></text>
-			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/121.jpg" num="2">LOB</set>
+			<set rarity="special" picurl="https://egg-hub/sets/LOB-files/img/121.jpg" num="4">LOB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Token Legendary Creature — God</type>
+				<type>Legendary Creature — God</type>
 				<maintype>Creature</maintype>
 				<manacost>B</manacost>
 				<cmc>1</cmc>

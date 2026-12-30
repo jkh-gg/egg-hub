@@ -1,4 +1,77 @@
-﻿VERSION 5 CHANGELOG
+﻿VERSION 9 CHANGELOG
+====================
+
+Limb of the Forbidden One added.
+Limb of the Forbidden One added.
+Limb of the Forbidden One added.
+Limb of the Forbidden One added.
+
+Left Arm of the Forbidden One removed.
+Right Arm of the Forbidden One removed.
+Right Leg of the Forbidden One removed.
+Left Leg of the Forbidden One removed.
+
+Exodia the Forbidden One
+rules_text: When you cast this spell, reveal your hand. If it contains each of the four limbs of Exodia, you win the game. => When you cast this spell, reveal your hand. If it contains four limbs of Exodia, you win the game.
+
+
+VERSION 8 CHANGELOG
+====================
+
+
+
+Hitotsu-Me Giant
+
+Giant Soldier of Stone
+
+
+VERSION 7 CHANGELOG
+====================
+
+Armaill added.
+Gaia the Fierce Knight added.
+
+Armail removed.
+One-Eyed Shield Dragon removed.
+
+Blue-Eyes White Dragon
+
+Giant Soldier of Stone
+cost: {4}{G} => {1}{G}
+rules_text: Trample
+Forestcycling {1} [i]({1}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)[/i] => 
+pt: 4/5 => 2/3
+
+Summoned Skull
+
+Dark Magician
+
+
+VERSION 6 CHANGELOG
+====================
+
+
+
+Blue-Eyes White Dragon
+
+Red-Eyes Black Dragon
+
+Hitotsu-Me Giant
+cost: {4}{G} => {2}{G}
+pt: 5/5 => 4/3
+
+Giant Soldier of Stone
+cost: {1}{G} => {4}{G}
+rules_text:  => Trample
+Forestcycling {1} [i]({1}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)[/i]
+pt: 2/3 => 4/5
+
+Summoned Skull
+
+Dark Magician
+
+
+VERSION 5 CHANGELOG
 ====================
 
 No changes.

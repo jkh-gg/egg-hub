@@ -848,7 +848,7 @@
             "notes": "!tag type-change\n!tag removal-creature\n!tag removal-destroy\n!tag single-target-spell\n!tag spot-removal\n!tag removal"
         },
         {
-            "card_name": "Armail",
+            "card_name": "Armaill",
             "color": "",
             "rarity": "common",
             "type": "Artifact \u2014 Equipment",
@@ -1181,7 +1181,7 @@
             "alias": "",
             "position": "55",
             "rotated": false,
-            "notes": "tag<mechanic> cycling\ntag<mechanic> landcycling\n!tag iconic\n!tag evasion\n!tag activate-from-hand\n!tag cycle-lob-landcycler\n!tag tutor-land-plains\n!tag tutor\n!tag tutor-land\n!tag tutor-land-nonbasic\n!tag cycle"
+            "notes": "!tag<mechanic> cycling\n!tag<mechanic> landcycling\n!tag<slot> big-white-cycler\n!tag iconic\n!tag evasion\n!tag activate-from-hand\n!tag cycle-lob-landcycler\n!tag tutor-land-plains\n!tag tutor\n!tag tutor-land\n!tag tutor-land-nonbasic\n!tag cycle"
         },
         {
             "card_name": "Mystical Sheep N2",
@@ -1223,7 +1223,7 @@
             "alias": "",
             "position": "57",
             "rotated": false,
-            "notes": "tag<mechanic> cycling\ntag<mechanic> landcycling\n!tag iconic\n!tag evasion\n!tag activate-from-hand\n!tag cycle-lob-landcycler\n!tag tutor-land-mountain\n!tag tutor\n!tag tutor-land\n!tag tutor-land-nonbasic\n!tag cycle"
+            "notes": "!tag<mechanic> cycling\n!tag<mechanic> landcycling\n!tag iconic\n!tag evasion\n!tag activate-from-hand\n!tag cycle-lob-landcycler\n!tag tutor-land-mountain\n!tag tutor\n!tag tutor-land\n!tag tutor-land-nonbasic\n!tag cycle"
         },
         {
             "card_name": "Celtic Guardian",
@@ -1251,7 +1251,7 @@
             "color": "G",
             "rarity": "common",
             "type": "Creature \u2014 Plant",
-            "number": 85,
+            "number": 86,
             "color_identity": "G",
             "cost": "{1}{G}",
             "rules_text": "{T}: Add {G}.",
@@ -1338,7 +1338,7 @@
             "number": 47,
             "color_identity": "B",
             "cost": "{B}{B}{B}",
-            "rules_text": "When you cast this spell, reveal your hand. If it contains each of the four limbs of Exodia, you win the game.",
+            "rules_text": "When you cast this spell, reveal your hand. If it contains four limbs of Exodia, you win the game.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -1352,7 +1352,7 @@
             "color2": "B",
             "type2": "Sorcery \u2014 Adventure",
             "cost2": "{B}",
-            "rules_text2": "Conjure a copy of each of the four limbs of Exodia and shuffle them into your library.\n[i](Then exile this card. You may cast the creature later from exile.)[/i]",
+            "rules_text2": "Conjure four \u201cLimbs of Exodia\u201d and shuffle them into your library.\n[i](Then exile this card. You may cast the creature later from exile.)[/i]",
             "flavor_text2": "[i][/i]",
             "pt2": "1/1",
             "special_text2": "",
@@ -1557,12 +1557,12 @@
             "color": "G",
             "rarity": "common",
             "type": "Creature \u2014 Giant",
-            "number": 82,
+            "number": 83,
             "color_identity": "G",
-            "cost": "{4}{G}",
+            "cost": "{2}{G}",
             "rules_text": "",
             "flavor_text": "[i]A one-eyed behemoth with thick, powerful arms made for delivering punishing blows.[/i]",
-            "pt": "5/5",
+            "pt": "4/3",
             "special_text": "",
             "shape": "normal",
             "set": "LOB",
@@ -1571,7 +1571,7 @@
             "alias": "",
             "position": "73",
             "rotated": false,
-            "notes": "!tag<reprint> Colossapede\n!tag effective-reprint\n!tag vanilla"
+            "notes": "!tag vanilla"
         },
         {
             "card_name": "Gaia the Dragon Champion",
@@ -1599,7 +1599,7 @@
             "color": "G",
             "rarity": "uncommon",
             "type": "Creature \u2014 Golem",
-            "number": 80,
+            "number": 81,
             "color_identity": "G",
             "cost": "{1}{G}",
             "rules_text": "",
@@ -1613,7 +1613,7 @@
             "alias": "",
             "position": "75",
             "rotated": false,
-            "notes": "!tag iconic\n!tag vanilla"
+            "notes": "!tag vanilla\n!tag iconic"
         },
         {
             "card_name": "Hane-Hane",
@@ -1662,7 +1662,7 @@
             "color": "G",
             "rarity": "uncommon",
             "type": "Creature \u2014 Elf Noble",
-            "number": 81,
+            "number": 82,
             "color_identity": "G",
             "cost": "{2}{G}",
             "rules_text": "When this creature enters, look at the top three cards of your library. You may reveal an Elf or Forest card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
@@ -1718,7 +1718,7 @@
             "alias": "",
             "position": "80",
             "rotated": false,
-            "notes": "tag<mechanic> cycling\ntag<mechanic> landcycling\n!tag evasion\n!tag activate-from-hand\n!tag cycle-lob-landcycler\n!tag tutor-land-swamp\n!tag tutor\n!tag tutor-land\n!tag tutor-land-nonbasic\n!tag cycle"
+            "notes": "!tag<mechanic> cycling\n!tag<mechanic> landcycling\n!tag<slot> big-black-cycler\n!tag evasion\n!tag activate-from-hand\n!tag cycle-lob-landcycler\n!tag tutor-land-swamp\n!tag tutor\n!tag tutor-land\n!tag tutor-land-nonbasic\n!tag cycle"
         },
         {
             "card_name": "Kagemusha of the Blue Flame",
@@ -1767,7 +1767,7 @@
             "color": "G",
             "rarity": "common",
             "type": "Creature \u2014 Spider",
-            "number": 83,
+            "number": 84,
             "color_identity": "G",
             "cost": "{3}{G}",
             "rules_text": "Reach\nMorph {1}{G} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
@@ -1872,7 +1872,7 @@
             "color": "G",
             "rarity": "common",
             "type": "Creature \u2014 Dragon",
-            "number": 84,
+            "number": 85,
             "color_identity": "G",
             "cost": "{1}{G}",
             "rules_text": "When this creature enters, target creature gets +1/+1 until end of turn.",
@@ -2099,16 +2099,16 @@
             "notes": "!tag<mechanic> face-up-face-down-effects\n!tag spot-removal\n!tag triggered-ability\n!tag removal\n!tag removal-destroy\n!tag removal-creature\n!tag face-down-self"
         },
         {
-            "card_name": "One-Eyed Shield Dragon",
+            "card_name": "Gaia the Fierce Knight",
             "color": "G",
             "rarity": "common",
-            "type": "Creature \u2014 Dragon",
-            "number": 86,
+            "type": "Creature \u2014 Knight",
+            "number": 80,
             "color_identity": "G",
-            "cost": "{2}{G}",
-            "rules_text": "Flying, defender\nAs long as you control a creature with mana value 6 or greater, this creature can attack as though it didn't have defender.",
-            "flavor_text": "[i][/i]",
-            "pt": "2/2",
+            "cost": "{4}{G}{G}",
+            "rules_text": "Trample\nForestcycling {1} [i]({1}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)[/i]",
+            "flavor_text": "[i]\u2018\u2018A knight whose horse travels faster than the wind. His battle-charge is a force to be reckoned with.''[/i]",
+            "pt": "5/5",
             "special_text": "",
             "shape": "normal",
             "set": "LOB",
@@ -2117,7 +2117,7 @@
             "alias": "",
             "position": "99",
             "rotated": false,
-            "notes": "!tag drawback\n!tag evasion\n!tag turns-off-defender-self\n!tag high-mana-value-matters\n!tag mana-value-matters"
+            "notes": "!tag<mechanic> cycling\n!tag<mechanic> landcycling\n!tag iconic\n!tag evasion\n!tag activate-from-hand\n!tag cycle-lob-landcycler\n!tag tutor-land-forest\n!tag tutor\n!tag tutor-land\n!tag tutor-land-nonbasic\n!tag cycle"
         },
         {
             "card_name": "Mystical Elf",
@@ -2180,7 +2180,7 @@
             "alias": "",
             "position": "102",
             "rotated": false,
-            "notes": "tag<mechanic> cycling\ntag<mechanic> landcycling\n!tag iconic\n!tag activate-from-hand\n!tag cycle-lob-landcycler\n!tag tutor-land-island\n!tag tutor\n!tag tutor-land\n!tag tutor-land-nonbasic\n!tag cycle\n!tag cast-trigger-you\n!tag synergy-noncreature\n!tag cast-trigger\n!tag triggered-ability"
+            "notes": "!tag<mechanic> cycling\n!tag<mechanic> landcycling\n!tag<slot> big-blue-cycler\n!tag iconic\n!tag activate-from-hand\n!tag cycle-lob-landcycler\n!tag tutor-land-island\n!tag tutor\n!tag tutor-land\n!tag tutor-land-nonbasic\n!tag cycle\n!tag cast-trigger-you\n!tag synergy-noncreature\n!tag cast-trigger\n!tag triggered-ability"
         },
         {
             "card_name": "Enchanting Mermaid",
@@ -2498,10 +2498,10 @@
             "notes": "!tag type-change\n!tag hate-attacker\n!tag hate-blocker\n!tag lifegain\n!tag single-target-spell\n!tag removal\n!tag removal-creature\n!tag removal-destroy\n!tag spot-removal"
         },
         {
-            "card_name": "Left Arm of the Forbidden One",
+            "card_name": "Limb of the Forbidden One",
             "color": "B",
             "rarity": "special",
-            "type": "Token Legendary Creature \u2014 God",
+            "type": "Legendary Creature \u2014 God",
             "number": 1,
             "color_identity": "B",
             "cost": "{B}",
@@ -2519,11 +2519,11 @@
             "notes": ""
         },
         {
-            "card_name": "Right Arm of the Forbidden One",
+            "card_name": "Limb of the Forbidden One",
             "color": "B",
             "rarity": "special",
-            "type": "Token Legendary Creature \u2014 God",
-            "number": 3,
+            "type": "Legendary Creature \u2014 God",
+            "number": 2,
             "color_identity": "B",
             "cost": "{B}",
             "rules_text": "",
@@ -2540,11 +2540,11 @@
             "notes": ""
         },
         {
-            "card_name": "Right Leg of the Forbidden One",
+            "card_name": "Limb of the Forbidden One",
             "color": "B",
             "rarity": "special",
-            "type": "Token Legendary Creature \u2014 God",
-            "number": 4,
+            "type": "Legendary Creature \u2014 God",
+            "number": 3,
             "color_identity": "B",
             "cost": "{B}",
             "rules_text": "",
@@ -2561,11 +2561,11 @@
             "notes": ""
         },
         {
-            "card_name": "Left Leg of the Forbidden One",
+            "card_name": "Limb of the Forbidden One",
             "color": "B",
             "rarity": "special",
-            "type": "Token Legendary Creature \u2014 God",
-            "number": 2,
+            "type": "Legendary Creature \u2014 God",
+            "number": 4,
             "color_identity": "B",
             "cost": "{B}",
             "rules_text": "",
