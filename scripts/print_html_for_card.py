@@ -253,6 +253,18 @@ def generateHTML():
 				const [superType = "", subType = ""] = normalized.split("—", 2);
 				return { super_type: superType.trim(), sub_type: subType.trim() };
 			}
+            
+			function formatMseNotes(card) {
+				if (card.notes) {
+					return String(card.notes).trim();
+				}
+				if (card.designer_notes) {
+					const tmp = document.createElement("div");
+					tmp.innerHTML = card.designer_notes;
+					return (tmp.textContent || tmp.innerText || "").trim();
+				}
+				return "";
+			}
 
 			function buildMseClipboardPayload(c, { stylesheet = "m15-altered", setCode = "" } = {}) {
 				const { super_type, sub_type } = splitTypeLine(c.type || "");
