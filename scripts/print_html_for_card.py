@@ -254,18 +254,47 @@ def generateHTML():
 				return { super_type: superType.trim(), sub_type: subType.trim() };
 			}
             
-			function formatMseNotes(card) {
-				if (card.notes) {
-					return String(card.notes).trim();
+		function formatMseNotes(card) {
+			const lines = [];
+
+			if (Array.isArray(card.tags)) {
+				for (const rawTag of card.tags) {
+					const clean = String(rawTag).replace(/^!tag[\u0001\s]+/i, "").trim();
+					if (clean) {
+						lines.push(`!tag\u0001${clean}`);
+					}
 				}
-				if (card.designer_notes) {
-					const tmp = document.createElement("div");
-					tmp.innerHTML = card.designer_notes;
-					return (tmp.textContent || tmp.innerText || "").trim();
-				}
-				return "";
 			}
 
+			let rawNotes = "";
+			if (card.notes) {
+				rawNotes = String(card.notes);
+			} else if (card.designer_notes) {
+				const tmp = document.createElement("div");
+				tmp.innerHTML = card.designer_notes;
+				rawNotes = tmp.textContent || tmp.innerText || "";
+			}
+
+			if (rawNotes) {
+				for (const line of rawNotes.replace(/\r\n?/g, "\n").split("\n")) {
+					const trimmed = line.trim();
+					if (!trimmed) continue;
+
+					const tagMatch = trimmed.match(/^!tag[\u0001\s]+(.+)$/i);
+					if (tagMatch) {
+						const formatted = `!tag\u0001${tagMatch[1].trim()}`;
+						if (!lines.includes(formatted)) {
+							lines.push(formatted);
+						}
+					} else {
+						lines.push(trimmed);
+					}
+				}
+			}
+
+			return lines.join("\n");
+		}
+        
 			function buildMseClipboardPayload(c, { stylesheet = "m15-altered", setCode = "" } = {}) {
 				const { super_type, sub_type } = splitTypeLine(c.type || "");
 				const pt = String(c.pt || "");
