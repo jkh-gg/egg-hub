@@ -4,6 +4,11 @@
             "set_code": "LOB",
             "set_name": "Legend of Blue-Eyes White Dragon",
             "formats": ""
+        },
+        {
+            "set_code": "SDK",
+            "set_name": "Starter Deck Kaiba",
+            "formats": ""
         }
     ]
 }

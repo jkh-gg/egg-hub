@@ -3681,6 +3681,530 @@
           "toughness": "1"
         }
       ]
+    },
+    "SDK": {
+      "code": "SDK",
+      "name": "Starter Deck Kaiba",
+      "releaseDate": "2027-01-01",
+      "type": "custom",
+      "baseSetSize": 18,
+      "totalSetSize": 18,
+      "cards": [
+        {
+          "uuid": "ccafbdcd-faf1-50a8-aed6-054948da06ec",
+          "name": "Just Desserts",
+          "faceName": "Just Desserts",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{R}{R}",
+          "manaValue": 3.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Sorcery",
+          "text": "Target player loses 2 life for each creature they control.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "2",
+          "rarity": "masterpiece",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "3a77c643-cd52-4ad1-928e-d199567f4f35",
+            "eggHubFaceUuid": "53311882-6535-43b8-87f3-c34ac3ab8973",
+            "eggHubPosition": "0",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/0.jpg"
+          }
+        },
+        {
+          "uuid": "b2f2eb29-250f-5c67-8e64-8743d1d9c2de",
+          "name": "Lord of D.",
+          "faceName": "Lord of D.",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{W}",
+          "manaValue": 2.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Creature — Wizard",
+          "text": "Dragon creatures you control gain hexproof.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "1",
+          "rarity": "masterpiece",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "b441bb21-767b-41ee-9fa6-0631d823d94b",
+            "eggHubFaceUuid": "bd4ef88b-039c-46be-97ac-a9c750bd0f14",
+            "eggHubPosition": "1",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/1.jpg"
+          },
+          "power": "2",
+          "toughness": "1"
+        },
+        {
+          "uuid": "a024fc7d-0eb0-53c0-bc99-103ba9e5ae74",
+          "name": "Terra the Terrible",
+          "faceName": "Terra the Terrible",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{4}{G}",
+          "manaValue": 5.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Legendary Creature — Beast",
+          "text": "Grandeur – Discard another card named Terra the Terrible: Create two 1/1 red devil creature tokens, with “When this creature dies, it deals 1 damage to any target.”",
+          "flavorText": "Known as a swamp dweller, this creature is a minion of the dark forces.",
+          "artist": "KONAMI",
+          "number": "11",
+          "rarity": "uncommon",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "d4f26e9f-9c46-462c-924a-c11da4a2b59c",
+            "eggHubFaceUuid": "6009abe9-ae54-4e6d-83f5-5a643e2e4b2d",
+            "eggHubPosition": "2",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/2.jpg"
+          },
+          "power": "3",
+          "toughness": "3"
+        },
+        {
+          "uuid": "10cefda2-dfcf-55f5-b656-6f485f91a7f3",
+          "name": "Ryu-Kishin Powered",
+          "faceName": "Ryu-Kishin Powered",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{4}",
+          "manaValue": 4.0,
+          "colors": [],
+          "colorIdentity": [],
+          "type": "Artifact Creature — Beast",
+          "text": "",
+          "flavorText": "A gargoyle enhanced by the powers of darkness. Very sharp talons make it a worthy opponent.",
+          "artist": "KONAMI",
+          "number": "4",
+          "rarity": "masterpiece",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "730c8e35-1ccc-48d7-b0f5-26071f21b84b",
+            "eggHubFaceUuid": "e71a2aee-0d0b-45a9-93c6-b1a21fe0b56d",
+            "eggHubPosition": "3",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/3.jpg"
+          },
+          "power": "3",
+          "toughness": "3"
+        },
+        {
+          "uuid": "58c9dc53-5c79-5e9e-b183-1618a8d78d94",
+          "name": "De-Spell",
+          "faceName": "De-Spell",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{G}",
+          "manaValue": 2.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Sorcery",
+          "text": "Choose one — \n• Destroy target creature with flying.\n• Destroy target face-down creature.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "3",
+          "rarity": "masterpiece",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "6c82fb72-9b92-4dc1-816d-c16689b2b8dc",
+            "eggHubFaceUuid": "d6192b0d-ccd6-4ac9-a5ed-57d17864935c",
+            "eggHubPosition": "4",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/4.jpg"
+          }
+        },
+        {
+          "uuid": "3a78e8bd-4383-5193-9ea7-105864a3c92e",
+          "name": "Two-Pronged Attack",
+          "faceName": "Two-Pronged Attack",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{G}{G}",
+          "manaValue": 4.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Sorcery",
+          "text": "Up to two target creatures you control each deal damage equal to their power to another target creature.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "12",
+          "rarity": "rare",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "d67bc087-273d-4470-9725-a4a927b1c066",
+            "eggHubFaceUuid": "eb57f86b-a26f-4c2b-af50-09acd8dd269c",
+            "eggHubPosition": "5",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/5.jpg"
+          }
+        },
+        {
+          "uuid": "b31ab758-4599-58fd-b119-1869d544b63d",
+          "name": "Uraby",
+          "faceName": "Uraby",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{G}",
+          "manaValue": 3.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Creature — Dinosaur",
+          "text": "When this creature enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "13",
+          "rarity": "common",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "0912865b-1580-41ac-992d-c14cda7bf118",
+            "eggHubFaceUuid": "6cbe6779-8c0c-4a34-8cbe-3058bb6634e4",
+            "eggHubPosition": "6",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/6.jpg"
+          },
+          "power": "3",
+          "toughness": "1"
+        },
+        {
+          "uuid": "0b8a44a3-c51a-5c6b-a644-97f8fe49e1ba",
+          "name": "Sogen",
+          "faceName": "Sogen",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "",
+          "manaValue": 0.0,
+          "colors": [],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Land — Plains",
+          "text": "This land enters tapped. When it does, choose a basic land type other than Plains. This land becomes that type in addition to its other types.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "14",
+          "rarity": "rare",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "bb39c6bb-7f60-4feb-8e29-c6fd45e07d2c",
+            "eggHubFaceUuid": "52fc08fa-a1d6-4fb4-ae0b-d37628f78449",
+            "eggHubPosition": "7",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/7.jpg"
+          }
+        },
+        {
+          "uuid": "f9c60020-60ec-5a1e-9932-31a82456ae55",
+          "name": "Hitotsu-Me Giant",
+          "faceName": "Hitotsu-Me Giant",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{G}",
+          "manaValue": 3.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Creature — Giant",
+          "text": "",
+          "flavorText": "A one-eyed behemoth with thick, powerful arms made for delivering punishing blows.",
+          "artist": "KONAMI",
+          "number": "10",
+          "rarity": "common",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "fcbbee94-bb51-4f76-b847-e0350da8f458",
+            "eggHubFaceUuid": "bf1b218d-d058-470c-a88d-26e910513620",
+            "eggHubPosition": "8",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/8.jpg"
+          },
+          "power": "4",
+          "toughness": "3"
+        },
+        {
+          "uuid": "1dfedeb7-8640-500d-b0e3-20356003197e",
+          "name": "Fissure",
+          "faceName": "Fissure",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{G}",
+          "manaValue": 2.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Instant",
+          "text": "Destroy target creature with the least power or tied for the least power.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "9",
+          "rarity": "uncommon",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "07cd81b5-d4cd-47bf-85c5-a4b45918bee7",
+            "eggHubFaceUuid": "c60f1a3a-67b3-4ff8-9ac1-af440cea7b09",
+            "eggHubPosition": "9",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/9.jpg"
+          }
+        },
+        {
+          "uuid": "cd0a4af2-4d63-53ac-bc1a-ca04ff121070",
+          "name": "Skull Red Bird",
+          "faceName": "Skull Red Bird",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{R}",
+          "manaValue": 4.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Creature",
+          "text": "Flying",
+          "flavorText": "This monster swoops down and attacks with a rain of knives stored in its wings.",
+          "artist": "KONAMI",
+          "number": "8",
+          "rarity": "common",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "8a271714-c56f-4c16-9a63-b5c16361216c",
+            "eggHubFaceUuid": "8eb9d84d-887c-446c-85c1-6d2ebe22cbf3",
+            "eggHubPosition": "10",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/10.jpg"
+          },
+          "power": "2",
+          "toughness": "2"
+        },
+        {
+          "uuid": "07f6cca6-a499-5eea-9443-abbb5f8e09ac",
+          "name": "Remove Trap",
+          "faceName": "Remove Trap",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{R}",
+          "manaValue": 3.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Sorcery",
+          "text": "Choose one — \n• Destroy target artifact.\n• Destroy target face-down creature.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "7",
+          "rarity": "uncommon",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "831a7943-3da1-435b-8fdf-fa6b12a97faf",
+            "eggHubFaceUuid": "74f5de08-ee2b-40d3-8b8e-8273780160ad",
+            "eggHubPosition": "11",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/11.jpg"
+          }
+        },
+        {
+          "uuid": "1fe8bbe9-3080-541d-820e-a7d3076ef3ff",
+          "name": "Blue-Eyes White Dragon",
+          "faceName": "Blue-Eyes White Dragon",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{5}{W}{W}",
+          "manaValue": 7.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Creature — Dragon",
+          "text": "Flying\nPlainscycling {1} ({1}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)",
+          "flavorText": "This legendary dragon is a powerful engine of destruction. Virtually invincible, very few have faced this awesome creature and lived to tell the tale.",
+          "artist": "KONAMI",
+          "number": "1",
+          "rarity": "common",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "69e73ff6-c968-47f3-9f2f-b5b530787064",
+            "eggHubFaceUuid": "d6b634b4-38cc-4a4a-a7e4-363536df3efe",
+            "eggHubPosition": "12",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/12.jpg"
+          },
+          "power": "5",
+          "toughness": "5"
+        },
+        {
+          "uuid": "da2096d8-b70d-50b9-94f0-47ba82a5820b",
+          "name": "Hane-Hane",
+          "faceName": "Hane-Hane",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{U}",
+          "manaValue": 1.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Creature — Beast",
+          "text": "When this creature is turned face up, return target creature to its owners hand.\nMorph {1}{U} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "2",
+          "rarity": "uncommon",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "40e168ec-2eca-4d67-bb1a-0f8404040e9f",
+            "eggHubFaceUuid": "cc0afd1e-13d2-4dfd-aec1-e9746da6e180",
+            "eggHubPosition": "13",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/13.jpg"
+          },
+          "power": "0",
+          "toughness": "1"
+        },
+        {
+          "uuid": "ddc1cd37-02ad-5717-a72d-9bfbd620a2a3",
+          "name": "Dark Energy",
+          "faceName": "Dark Energy",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{B}{B}",
+          "manaValue": 2.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Sorcery",
+          "text": "Target player draws two cards and loses 2 life.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "3",
+          "rarity": "uncommon",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "d436b933-0fa2-4686-bf21-83d39878a773",
+            "eggHubFaceUuid": "6aa50c6b-f40c-4f18-8789-9ec4029069e8",
+            "eggHubPosition": "14",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/14.jpg"
+          }
+        },
+        {
+          "uuid": "f617d06a-e7fa-5010-aca5-ed40ad7c62c2",
+          "name": "Dark Hole",
+          "faceName": "Dark Hole",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{B}{B}",
+          "manaValue": 4.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Sorcery",
+          "text": "Destroy all creatures.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "4",
+          "rarity": "rare",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "baf99059-fd8e-4262-8d43-7fe24fe781b7",
+            "eggHubFaceUuid": "f0cf91fc-c32f-40c1-975e-a430c676b16d",
+            "eggHubPosition": "15",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/15.jpg"
+          }
+        },
+        {
+          "uuid": "61cc3437-0592-5bb7-9765-a786146ffc15",
+          "name": "Monster Reborn",
+          "faceName": "Monster Reborn",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{B}",
+          "manaValue": 4.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Sorcery",
+          "text": "Put target creature card from a graveyard onto the battlefield under your control.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "5",
+          "rarity": "common",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "ec8abdd4-5342-47d0-b93f-fbe77de68bf0",
+            "eggHubFaceUuid": "c84cb947-a255-4474-b0cf-972809c71e91",
+            "eggHubPosition": "16",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/16.jpg"
+          }
+        },
+        {
+          "uuid": "21699d42-dd56-5fa5-92bf-b901edad182b",
+          "name": "Trap Hole",
+          "faceName": "Trap Hole",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{B}",
+          "manaValue": 4.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Instant — Trap",
+          "text": "If a creature with power 2 or less entered the battlefield under an opponent's control this turn, you may pay {B} rather than this spell's mana cost.\nTarget creature gets -3/-3.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "6",
+          "rarity": "common",
+          "setCode": "SDK",
+          "identifiers": {
+            "eggHubCardUuid": "fcaa4c6f-d2ca-406c-bba5-47be629fdb0a",
+            "eggHubFaceUuid": "024d7e52-b96e-4b15-bfa4-d8edf9a40981",
+            "eggHubPosition": "17",
+            "eggHubImageUrl": "https://egg-hub/sets/SDK-files/img/17.jpg"
+          }
+        }
+      ]
     }
   }
 }

@@ -1,0 +1,201 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Just Desserts",
+			"rarity": "special",
+			"mana_cost": "{1}{R}{R}",
+			"type": "Sorcery",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/0.jpg"
+			}
+		},
+		{
+			"name": "Lord of D.",
+			"rarity": "special",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Wizard",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/1.jpg"
+			}
+		},
+		{
+			"name": "Terra the Terrible",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{G}",
+			"type": "Legendary Creature — Beast",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/2.jpg"
+			}
+		},
+		{
+			"name": "Ryu-Kishin Powered",
+			"rarity": "special",
+			"mana_cost": "{4}",
+			"type": "Artifact Creature — Beast",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/3.jpg"
+			}
+		},
+		{
+			"name": "De-Spell",
+			"rarity": "special",
+			"mana_cost": "{1}{G}",
+			"type": "Sorcery",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/4.jpg"
+			}
+		},
+		{
+			"name": "Two-Pronged Attack",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Sorcery",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/5.jpg"
+			}
+		},
+		{
+			"name": "Uraby",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/6.jpg"
+			}
+		},
+		{
+			"name": "Sogen",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Plains",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/7.jpg"
+			}
+		},
+		{
+			"name": "Hitotsu-Me Giant",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Giant",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/8.jpg"
+			}
+		},
+		{
+			"name": "Fissure",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}",
+			"type": "Instant",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/9.jpg"
+			}
+		},
+		{
+			"name": "Skull Red Bird",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/10.jpg"
+			}
+		},
+		{
+			"name": "Remove Trap",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Sorcery",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/11.jpg"
+			}
+		},
+		{
+			"name": "Blue-Eyes White Dragon",
+			"rarity": "common",
+			"mana_cost": "{5}{W}{W}",
+			"type": "Creature — Dragon",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/12.jpg"
+			}
+		},
+		{
+			"name": "Hane-Hane",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "Creature — Beast",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/13.jpg"
+			}
+		},
+		{
+			"name": "Dark Energy",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/14.jpg"
+			}
+		},
+		{
+			"name": "Dark Hole",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/15.jpg"
+			}
+		},
+		{
+			"name": "Monster Reborn",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Sorcery",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/16.jpg"
+			}
+		},
+		{
+			"name": "Trap Hole",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Instant — Trap",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/17.jpg"
+			}
+		}
+	]
+
+[rare(1)]
+	5 Two-Pronged Attack
+	5 Sogen
+	5 Dark Hole
+[uncommon(3)]
+	5 Terra the Terrible
+	5 Fissure
+	5 Remove Trap
+	5 Hane-Hane
+	5 Dark Energy
+[common(10)]
+	5 Uraby
+	5 Hitotsu-Me Giant
+	5 Skull Red Bird
+	5 Blue-Eyes White Dragon
+	5 Monster Reborn
+	5 Trap Hole

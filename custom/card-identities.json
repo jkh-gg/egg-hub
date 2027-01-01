@@ -62,7 +62,8 @@
             },
             "first_seen_set": "LOB",
             "seen_in_sets": [
-                "LOB"
+                "LOB",
+                "SDK"
             ]
         },
         "d67bc087-273d-4470-9725-a4a927b1c066": {
@@ -94,7 +95,8 @@
             },
             "first_seen_set": "LOB",
             "seen_in_sets": [
-                "LOB"
+                "LOB",
+                "SDK"
             ]
         },
         "e5bc151f-2e28-4624-85a7-1a1561eab458": {
@@ -190,7 +192,8 @@
             },
             "first_seen_set": "LOB",
             "seen_in_sets": [
-                "LOB"
+                "LOB",
+                "SDK"
             ]
         },
         "baf99059-fd8e-4262-8d43-7fe24fe781b7": {
@@ -222,7 +225,8 @@
             },
             "first_seen_set": "LOB",
             "seen_in_sets": [
-                "LOB"
+                "LOB",
+                "SDK"
             ]
         },
         "1ef01875-6cf6-4c9e-9d97-193b3f6dfe5d": {
@@ -350,7 +354,8 @@
             },
             "first_seen_set": "LOB",
             "seen_in_sets": [
-                "LOB"
+                "LOB",
+                "SDK"
             ]
         },
         "4bb4d457-f0e2-4729-bbde-ae9109e2b005": {
@@ -606,7 +611,8 @@
             },
             "first_seen_set": "LOB",
             "seen_in_sets": [
-                "LOB"
+                "LOB",
+                "SDK"
             ]
         },
         "09a274f0-2d19-4522-9db9-5cb93e8a73d5": {
@@ -862,7 +868,8 @@
             },
             "first_seen_set": "LOB",
             "seen_in_sets": [
-                "LOB"
+                "LOB",
+                "SDK"
             ]
         },
         "4513ade4-9019-4c74-a8d5-795d89692e02": {
@@ -926,7 +933,8 @@
             },
             "first_seen_set": "LOB",
             "seen_in_sets": [
-                "LOB"
+                "LOB",
+                "SDK"
             ]
         },
         "b4300c68-b4f0-45fb-bad3-f06f25807f12": {
@@ -1470,7 +1478,8 @@
             },
             "first_seen_set": "LOB",
             "seen_in_sets": [
-                "LOB"
+                "LOB",
+                "SDK"
             ]
         },
         "3204d8e7-7b2b-4ba9-9c28-5a42313c2687": {
@@ -1790,7 +1799,8 @@
             },
             "first_seen_set": "LOB",
             "seen_in_sets": [
-                "LOB"
+                "LOB",
+                "SDK"
             ]
         },
         "e5110858-0a3d-4332-9a1b-8a34f7e82a3b": {
@@ -2090,7 +2100,8 @@
             },
             "first_seen_set": "LOB",
             "seen_in_sets": [
-                "LOB"
+                "LOB",
+                "SDK"
             ]
         },
         "59b0cb37-8167-4d05-9849-89c21df446a8": {
@@ -2378,7 +2389,8 @@
             },
             "first_seen_set": "LOB",
             "seen_in_sets": [
-                "LOB"
+                "LOB",
+                "SDK"
             ]
         },
         "9b1874fc-a993-488e-85c0-79b9edf6ae9e": {
@@ -2474,7 +2486,8 @@
             },
             "first_seen_set": "LOB",
             "seen_in_sets": [
-                "LOB"
+                "LOB",
+                "SDK"
             ]
         },
         "55ce5357-dae9-42ed-8532-6f24e038c542": {
@@ -2762,7 +2775,8 @@
             },
             "first_seen_set": "LOB",
             "seen_in_sets": [
-                "LOB"
+                "LOB",
+                "SDK"
             ]
         },
         "e4a7a31c-cf3a-431d-bd09-87f802288baf": {
@@ -3947,6 +3961,134 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
+            ]
+        },
+        "3a77c643-cd52-4ad1-928e-d199567f4f35": {
+            "uuid": "3a77c643-cd52-4ad1-928e-d199567f4f35",
+            "name": "Just Desserts",
+            "normalized_name": "just desserts",
+            "layout_family": "normal",
+            "identity_key": [
+                "just desserts",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "53311882-6535-43b8-87f3-c34ac3ab8973",
+                    "name": "Just Desserts"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{1}{R}{R}",
+                "type": "Sorcery",
+                "rules_text": "Target player loses 2 life for each creature they control.",
+                "special_text": "",
+                "pt": "",
+                "loyalty": "",
+                "color": "R",
+                "color_identity": "R",
+                "rules_text3": ""
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "b441bb21-767b-41ee-9fa6-0631d823d94b": {
+            "uuid": "b441bb21-767b-41ee-9fa6-0631d823d94b",
+            "name": "Lord of D.",
+            "normalized_name": "lord of d.",
+            "layout_family": "normal",
+            "identity_key": [
+                "lord of d.",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "bd4ef88b-039c-46be-97ac-a9c750bd0f14",
+                    "name": "Lord of D."
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{1}{W}",
+                "type": "Creature — Wizard",
+                "rules_text": "Dragon creatures you control gain hexproof.",
+                "special_text": "",
+                "pt": "2/1",
+                "loyalty": "",
+                "color": "W",
+                "color_identity": "W",
+                "rules_text3": ""
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "730c8e35-1ccc-48d7-b0f5-26071f21b84b": {
+            "uuid": "730c8e35-1ccc-48d7-b0f5-26071f21b84b",
+            "name": "Ryu-Kishin Powered",
+            "normalized_name": "ryu-kishin powered",
+            "layout_family": "normal",
+            "identity_key": [
+                "ryu-kishin powered",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "e71a2aee-0d0b-45a9-93c6-b1a21fe0b56d",
+                    "name": "Ryu-Kishin Powered"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{4}",
+                "type": "Artifact Creature — Beast",
+                "rules_text": "",
+                "special_text": "",
+                "pt": "3/3",
+                "loyalty": "",
+                "color": "",
+                "color_identity": "C",
+                "rules_text3": ""
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "6c82fb72-9b92-4dc1-816d-c16689b2b8dc": {
+            "uuid": "6c82fb72-9b92-4dc1-816d-c16689b2b8dc",
+            "name": "De-Spell",
+            "normalized_name": "de-spell",
+            "layout_family": "normal",
+            "identity_key": [
+                "de-spell",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "d6192b0d-ccd6-4ac9-a5ed-57d17864935c",
+                    "name": "De-Spell"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{1}{G}",
+                "type": "Sorcery",
+                "rules_text": "Choose one — \n• Destroy target creature with flying.\n• Destroy target face-down creature.",
+                "special_text": "",
+                "pt": "",
+                "loyalty": "",
+                "color": "G",
+                "color_identity": "G",
+                "rules_text3": ""
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
             ]
         }
     }

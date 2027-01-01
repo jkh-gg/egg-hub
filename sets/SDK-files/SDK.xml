@@ -1,0 +1,313 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>SDK</name>
+			<longname>Starter Deck Kaiba</longname>
+			<settype>Custom</settype>
+			<releasedate>2027-01-01</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Just Desserts</name>
+			<text>Target player loses 2 life for each creature they control.</text>
+			<set rarity="masterpiece" picurl="https://egg-hub/sets/SDK-files/img/0.jpg" num="2">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1RR</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Lord of D.</name>
+			<text>Dragon creatures you control gain hexproof.</text>
+			<set rarity="masterpiece" picurl="https://egg-hub/sets/SDK-files/img/1.jpg" num="1">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Terra the Terrible</name>
+			<text>Grandeur – Discard another card named Terra the Terrible: Create two 1/1 red devil creature tokens, with &quot;When this creature dies, it deals 1 damage to any target.&quot;</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/2.jpg" num="11">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>4G</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ryu-Kishin Powered</name>
+			<text></text>
+			<set rarity="masterpiece" picurl="https://egg-hub/sets/SDK-files/img/3.jpg" num="4">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>De-Spell</name>
+			<text>Choose one — 
+• Destroy target creature with flying.
+• Destroy target face-down creature.</text>
+			<set rarity="masterpiece" picurl="https://egg-hub/sets/SDK-files/img/4.jpg" num="3">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Two-Pronged Attack</name>
+			<text>Up to two target creatures you control each deal damage equal to their power to another target creature.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/SDK-files/img/5.jpg" num="12">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2GG</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Uraby</name>
+			<text>When this creature enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/6.jpg" num="13">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sogen</name>
+			<text>This land enters tapped. When it does, choose a basic land type other than Plains. This land becomes that type in addition to its other types.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/SDK-files/img/7.jpg" num="14">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Hitotsu-Me Giant</name>
+			<text></text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/8.jpg" num="10">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Giant</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fissure</name>
+			<text>Destroy target creature with the least power or tied for the least power.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/9.jpg" num="9">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Skull Red Bird</name>
+			<text>Flying</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/10.jpg" num="8">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Remove Trap</name>
+			<text>Choose one — 
+• Destroy target artifact.
+• Destroy target face-down creature.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/11.jpg" num="7">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Blue-Eyes White Dragon</name>
+			<text>Flying
+Plainscycling {1} ({1}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/12.jpg" num="1">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>5WW</manacost>
+				<cmc>7</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hane-Hane</name>
+			<text>When this creature is turned face up, return target creature to its owners hand.
+Morph {1}{U} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/13.jpg" num="2">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>0/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dark Energy</name>
+			<text>Target player draws two cards and loses 2 life.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/14.jpg" num="3">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>BB</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Dark Hole</name>
+			<text>Destroy all creatures.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/SDK-files/img/15.jpg" num="4">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Monster Reborn</name>
+			<text>Put target creature card from a graveyard onto the battlefield under your control.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/16.jpg" num="5">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Trap Hole</name>
+			<text>If a creature with power 2 or less entered the battlefield under an opponent&apos;s control this turn, you may pay {B} rather than this spell&apos;s mana cost.
+Target creature gets -3/-3.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/17.jpg" num="6">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant — Trap</type>
+				<maintype>Instant</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+	</cards>
+</cockatrice_carddatabase>
