@@ -386,5 +386,5 @@
             "notes": "!tag alternative-cost\n!tag cheaper-than-mv\n!tag single-target-spell\n!tag combat-trick\n!tag removal\n!tag removal-toughness\n!tag removal-creature\n!tag shrink"
         }
     ],
-    "version": 1
+    "version": 2
 }
