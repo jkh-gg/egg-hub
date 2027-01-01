@@ -275,7 +275,8 @@ def generateHTML():
 						flavor_text: flavorRaw ? `<i-flavor>${flavorRaw}</i-flavor>` : "",
 						rule_text: formatMseSymbols(c.rules_text || ""),
 						card_code_text: c.set || setCode || String(c.number || ""),
-					},
+						notes: formatMseNotes(c),					
+                    },
 					mse_object_type: "card",
 					stylesheet,
 				}];
