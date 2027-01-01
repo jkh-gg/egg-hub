@@ -1,14 +1,15 @@
+import json
 import os
 import sys
-import json
 
-#F = Fungustober's notes
+# F = Fungustober's notes
+
 
 def generateHTML():
-	output_html_file = "card.html"
-	
-	# Start creating the HTML file content
-	html_content = '''<html>
+    output_html_file = "card.html"
+
+    # Start creating the HTML file content
+    html_content = """<html>
 <head>
 	<title>Card</title>
 	<link rel="icon" type="image/x-icon" href="./img/favicon.png">
@@ -159,13 +160,15 @@ def generateHTML():
 	}
 </style>
 <body>
-	'''
+	"""
 
-	with open(os.path.join('scripts', 'snippets', 'header.txt'), encoding='utf-8-sig') as f:
-		snippet = f.read()
-		html_content += snippet
+    with open(
+        os.path.join("scripts", "snippets", "header.txt"), encoding="utf-8-sig"
+    ) as f:
+        snippet = f.read()
+        html_content += snippet
 
-	html_content += '''
+    html_content += """
 
 	<input type="text" id="display" class="hidden" value="cards-and-text"> <!-- here to make img-container-defs snippet work properly -->
 	<div class="banner-container">
@@ -178,18 +181,25 @@ def generateHTML():
 	<div class="grid-container" id="grid">
 	</div>
 
+	<div id="mse-actions" style="max-width: 1000px; margin: 12px auto 32px; display: flex; justify-content: flex-end; gap: 8px;">
+		<button type="button" id="copy-mse-btn">Copy to MSE</button>
+		<span id="copy-mse-status" style="align-self: center; font-size: 13px;"></span>
+	</div>
+
 	<script>
 		let card_list_arrayified = [];
 		let specialchars = "";
 
 		document.addEventListener("DOMContentLoaded", async function () {
-			'''
+			"""
 
-	with open(os.path.join('scripts', 'snippets', 'load-files.txt'), encoding='utf-8-sig') as f:
-		snippet = f.read()
-		html_content += snippet
-	
-	html_content += '''
+    with open(
+        os.path.join("scripts", "snippets", "load-files.txt"), encoding="utf-8-sig"
+    ) as f:
+        snippet = f.read()
+        html_content += snippet
+
+    html_content += """
 			await fetch(rootPath + '/lists/all-sets.json')
 					.then(response => response.json())
 					.then(json => {
@@ -234,6 +244,60 @@ def generateHTML():
 
 			document.getElementById("grid").appendChild(gridifyCard(card, false, card.rotated));
 
+        function formatMseSymbols(text = "") {
+		return String(text).replace(/\[\/?i\]/gi, "").replace(/\{([^}]+)\}/g, (_, sym) => `<sym>${sym.toUpperCase()}</sym>`);
+			}
+
+			function splitTypeLine(typeLine = "") {
+				const normalized = String(typeLine).replace(/[—–]/g, "—");
+				const [superType = "", subType = ""] = normalized.split("—", 2);
+				return { super_type: superType.trim(), sub_type: subType.trim() };
+			}
+
+			function buildMseClipboardPayload(c, { stylesheet = "m15-altered", setCode = "" } = {}) {
+				const { super_type, sub_type } = splitTypeLine(c.type || "");
+				const pt = String(c.pt || "");
+				const [power = "", toughness = ""] = pt.includes("/")
+					? pt.split("/", 2).map((s) => s.trim())
+					: [pt.trim(), ""];
+				const flavorRaw = String(c.flavor_text || "").replace(/\[\/?i\]/gi, "").trim();
+
+				const payload = [{
+					data: {
+						name: c.card_name || c.name || "",
+						casting_cost: String(c.cost || "").replace(/[{}]/g, ""),
+						super_type,
+						sub_type,
+						rarity: String(c.rarity || "common").toLowerCase(),
+						power,
+						toughness,
+						loyalty: String(c.loyalty || ""),
+						flavor_text: flavorRaw ? `<i-flavor>${flavorRaw}</i-flavor>` : "",
+						rule_text: formatMseSymbols(c.rules_text || ""),
+						card_code_text: c.set || setCode || String(c.number || ""),
+					},
+					mse_object_type: "card",
+					stylesheet,
+				}];
+
+				return `<mse-card-data>${JSON.stringify(payload)}</mse-card-data>`;
+			}
+
+			const copyBtn = document.getElementById("copy-mse-btn");
+			const copyStatus = document.getElementById("copy-mse-status");
+			if (copyBtn && typeof card !== "undefined") {
+				copyBtn.addEventListener("click", async () => {
+					const payload = buildMseClipboardPayload(card, { setCode: set });
+					try {
+						await navigator.clipboard.writeText(payload);
+						copyStatus.textContent = "Copied MSE card data!";
+					} catch {
+						copyStatus.textContent = "Clipboard blocked — check browser permissions.";
+					}
+				});
+			}
+            
+            
 			other_printings = [];
 			for (const c of card_list_arrayified)
 			{
@@ -281,25 +345,31 @@ def generateHTML():
 			}
 		});
 
-		'''
-	
-	with open(os.path.join('scripts', 'snippets', 'tokenize-symbolize.txt'), encoding='utf-8-sig') as f:
-		snippet = f.read()
-		html_content += snippet
+		"""
 
-	html_content += '''
+    with open(
+        os.path.join("scripts", "snippets", "tokenize-symbolize.txt"),
+        encoding="utf-8-sig",
+    ) as f:
+        snippet = f.read()
+        html_content += snippet
+
+    html_content += """
 
 		function gridifyCard(card_stats, card_text = false, rotate_card = false, designer_notes = true) {
 			card_stats = card;
 			const card_name = card_stats.card_name;
 
-		'''
-	
-	with open(os.path.join('scripts', 'snippets', 'img-container-defs.txt'), encoding='utf-8-sig') as f:
-		snippet = f.read()
-		html_content += snippet
+		"""
 
-	html_content += '''
+    with open(
+        os.path.join("scripts", "snippets", "img-container-defs.txt"),
+        encoding="utf-8-sig",
+    ) as f:
+        snippet = f.read()
+        html_content += snippet
+
+    html_content += """
 
 		document.getElementById("search").addEventListener("keypress", function(event) {
 			if (event.key === "Enter") {
@@ -314,17 +384,19 @@ def generateHTML():
 			window.location.href = url.pathname + url.search;
 		}
 
-		'''
+		"""
 
-	with open(os.path.join('scripts', 'snippets', 'random-card.txt'), encoding='utf-8-sig') as f:
-		snippet = f.read()
-		html_content += snippet
+    with open(
+        os.path.join("scripts", "snippets", "random-card.txt"), encoding="utf-8-sig"
+    ) as f:
+        snippet = f.read()
+        html_content += snippet
 
-	html_content += '''
+    html_content += """
 	</script>
 </body>
-</html>'''
+</html>"""
 
-	# Write the HTML content to the output HTML file
-	with open(output_html_file, 'w', encoding='utf-8-sig') as file:
-		file.write(html_content)
+    # Write the HTML content to the output HTML file
+    with open(output_html_file, "w", encoding="utf-8-sig") as file:
+        file.write(html_content)

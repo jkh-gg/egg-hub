@@ -19,6 +19,8 @@ import print_html_for_preview
 import print_html_for_search
 import print_html_for_set
 import print_html_for_sets_page
+from card_registry import CardIdentityConflictError, register_and_validate_sets
+from export_mtgjson import build_all_printings
 
 # F = Fungustober's notes
 
@@ -116,7 +118,12 @@ def prettifyJSON(filepath):
 def portCustomFiles(custom_dir, export_dir):
     for entry in os.scandir(custom_dir):
         # CE: ignore default or generated files
-        if entry.name in [".DS_Store", "__pycache__", "README.md"]:
+        if entry.name in [
+            ".DS_Store",
+            "__pycache__",
+            "README.md",
+            "card-identities.json",
+        ]:
             continue
         if entry.is_dir():
             c_dir = os.path.join(export_dir, entry.name)
@@ -146,6 +153,16 @@ def removeStaleFiles(set_dir):
                     shutil.rmtree(set_entry)
                 else:
                     os.remove(set_entry)
+
+
+def loadSetPayloads(codes):
+    payloads = []
+    for code in codes:
+        set_json_path = os.path.join("sets", code + "-files", code + ".json")
+        prettifyJSON(set_json_path)
+        with open(set_json_path, encoding="utf-8-sig") as f:
+            payloads.append((code, json.load(f)))
+    return payloads
 
 
 # CE: legacy file removal
@@ -205,9 +222,23 @@ utils.load_config()
 # F: sort them
 set_codes.sort()
 
-# F: then call a previously defined function, which...
+# Validate persistent card identities before generating exports
+set_payloads = loadSetPayloads(set_codes)
+try:
+    _, printing_identity_map = register_and_validate_sets(set_payloads)
+    print("Validated persistent card identities in custom/card-identities.json.")
+except CardIdentityConflictError as e:
+    print(f"ERROR: Card identity validation failed:\n{e}", file=sys.stderr)
+    sys.exit(1)
 
+# F: then call a previously defined function, which...
 genAllCards(set_codes)
+
+# Export MTGJSON-compatible AllPrintings.json for Cockatrice Oracle
+build_all_printings(
+    set_payloads, printing_identity_map, output_path="AllPrintings.json"
+)
+print("Generated AllPrintings.json.")
 
 set_order = []
 # F: iterate over set codes again
@@ -262,8 +293,8 @@ for code in set_codes:
         else:
             regex = r"[/\\]([0-9]+)_"
             match = re.search(regex, versions[0])
-            old_version = int(match.group(1))
-            new_version = int(match.group(1)) + 1
+            old_version = int(match.group(1))  # type: ignore
+            new_version = int(match.group(1)) + 1  # type: ignore
             changed = False
             chl_string = (
                 "VERSION " + str(new_version) + " CHANGELOG\n====================\n"

@@ -1,0 +1,3686 @@
+{
+  "meta": {
+    "date": "2027-01-01",
+    "version": "5.2.0-egg-hub"
+  },
+  "data": {
+    "LOB": {
+      "code": "LOB",
+      "name": "Legend of Blue-Eyes White Dragon",
+      "releaseDate": "2027-01-01",
+      "type": "custom",
+      "baseSetSize": 126,
+      "totalSetSize": 127,
+      "cards": [
+        {
+          "uuid": "b725802a-bdd1-5ab0-a1e3-1a7ca90b3af5",
+          "name": "Dragon Capture Jar",
+          "faceName": "Dragon Capture Jar",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{6}",
+          "manaValue": 6.0,
+          "colors": [],
+          "colorIdentity": [],
+          "type": "Artifact",
+          "text": "When this artifact enters or is turned face-up, exile target Dragon until this artifact leaves the battlefield. \nMorph {2} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "104",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "2966c05e-1d0a-42a5-9420-0e22bf92471c",
+            "eggHubFaceUuid": "de5e7287-dd44-4a8e-b681-08cdc0ab8e5f",
+            "eggHubPosition": "0",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/0.jpg"
+          }
+        },
+        {
+          "uuid": "4e053fe0-2b45-51e8-8752-ae880d9e2551",
+          "name": "Trap Hole",
+          "faceName": "Trap Hole",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{B}",
+          "manaValue": 4.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Instant — Trap",
+          "text": "If a creature with power 2 or less entered the battlefield under an opponent's control this turn, you may pay {B} rather than this spell's mana cost.\nTarget creature gets -3/-3.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "54",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "fcaa4c6f-d2ca-406c-bba5-47be629fdb0a",
+            "eggHubFaceUuid": "024d7e52-b96e-4b15-bfa4-d8edf9a40981",
+            "eggHubPosition": "1",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/1.jpg"
+          }
+        },
+        {
+          "uuid": "6ccadb5c-4a00-559d-ad02-e310cef4edba",
+          "name": "Two-Pronged Attack",
+          "faceName": "Two-Pronged Attack",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{G}{G}",
+          "manaValue": 4.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Sorcery",
+          "text": "Up to two target creatures you control each deal damage equal to their power to another target creature.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "89",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "d67bc087-273d-4470-9725-a4a927b1c066",
+            "eggHubFaceUuid": "eb57f86b-a26f-4c2b-af50-09acd8dd269c",
+            "eggHubPosition": "2",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/2.jpg"
+          }
+        },
+        {
+          "uuid": "d71ce800-3759-573d-8706-54b01b851d6d",
+          "name": "Beast Fangs",
+          "faceName": "Beast Fangs",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{G}",
+          "manaValue": 2.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Artifact",
+          "text": "Equipped creature has trample.\nWhenever equipped creature attacks put a +1/+1 counter on it.\nEquip non-Human {3}",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "75",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "e5bc151f-2e28-4624-85a7-1a1561eab458",
+            "eggHubFaceUuid": "7eac20ce-a3fd-45ae-8d53-fd1f0fb2b0a3",
+            "eggHubPosition": "3",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/3.jpg"
+          }
+        },
+        {
+          "uuid": "cf00a44d-dc6b-538a-8653-d38a320f5c97",
+          "name": "Book of Secret Arts",
+          "faceName": "Book of Secret Arts",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{4}",
+          "manaValue": 4.0,
+          "colors": [],
+          "colorIdentity": [],
+          "type": "Artifact — Book",
+          "text": "{5}, {T}: Draw a card. This ability costs {2} less to activate if you control a wizard.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "103",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "ba75e202-fa48-41a6-a419-d2ebccc48280",
+            "eggHubFaceUuid": "ea7a4129-398b-4478-9c59-103b1e155647",
+            "eggHubPosition": "4",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/4.jpg"
+          }
+        },
+        {
+          "uuid": "46ae32f3-0aea-53a9-bad3-b32563b00945",
+          "name": "Dark Energy",
+          "faceName": "Dark Energy",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{B}{B}",
+          "manaValue": 2.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Sorcery",
+          "text": "Target player draws two cards and loses 2 life.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "41",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "d436b933-0fa2-4686-bf21-83d39878a773",
+            "eggHubFaceUuid": "6aa50c6b-f40c-4f18-8789-9ec4029069e8",
+            "eggHubPosition": "5",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/5.jpg"
+          }
+        },
+        {
+          "uuid": "41b7679b-a964-57b1-984f-e19e82e01c76",
+          "name": "Dark Hole",
+          "faceName": "Dark Hole",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{B}{B}",
+          "manaValue": 4.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Sorcery",
+          "text": "Destroy all creatures.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "42",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "baf99059-fd8e-4262-8d43-7fe24fe781b7",
+            "eggHubFaceUuid": "f0cf91fc-c32f-40c1-975e-a430c676b16d",
+            "eggHubPosition": "6",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/6.jpg"
+          }
+        },
+        {
+          "uuid": "3ab4817f-9b3f-5894-bcf6-936a8f7b5ccd",
+          "name": "Dragon Treasure",
+          "faceName": "Dragon Treasure",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}",
+          "manaValue": 2.0,
+          "colors": [],
+          "colorIdentity": [],
+          "type": "Artifact — Treasure",
+          "text": "{T}, Sacrifice this artifact: Target creature gets +2/+0 until end of turn.\n{T}, Sacrifice this artifact: Add one mana of any color.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "105",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "1ef01875-6cf6-4c9e-9d97-193b3f6dfe5d",
+            "eggHubFaceUuid": "46c0acb1-f5b6-44cd-a8d3-40fdd873cf50",
+            "eggHubPosition": "7",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/7.jpg"
+          }
+        },
+        {
+          "uuid": "c22d5e56-3d22-5f9e-bc47-4b07aaab317a",
+          "name": "Electro-Whip",
+          "faceName": "Electro-Whip",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{W}{U}",
+          "manaValue": 2.0,
+          "colors": [
+            "W",
+            "U"
+          ],
+          "colorIdentity": [
+            "W",
+            "U"
+          ],
+          "type": "Artifact — Equipment",
+          "text": "Equipped creature has vigilance.\nWhenever equipped creature attacks, tap target creature and put a stun counter on it.\nEquip {2}",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "92",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "6e0ba7fa-5b21-4345-9f19-7548f2840b85",
+            "eggHubFaceUuid": "eaed8396-8a9a-493a-ada1-85a2b0ab659a",
+            "eggHubPosition": "8",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/8.jpg"
+          }
+        },
+        {
+          "uuid": "982bbd5f-b354-5f04-a958-a6caad145ec4",
+          "name": "Final Flame",
+          "faceName": "Final Flame",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{R}",
+          "manaValue": 1.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Sorcery",
+          "text": "This spell deals 3 damage to each opponent.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "58",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "a31a55c3-8711-4d7c-94c6-710b95169ae9",
+            "eggHubFaceUuid": "9d6dff00-4f11-4a0d-928b-31864a503380",
+            "eggHubPosition": "9",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/9.jpg"
+          }
+        },
+        {
+          "uuid": "a27fb2a8-0a56-5a0e-be66-72fdb86aad1d",
+          "name": "Fissure",
+          "faceName": "Fissure",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{G}",
+          "manaValue": 2.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Instant",
+          "text": "Destroy target creature with the least power or tied for the least power.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "78",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "07cd81b5-d4cd-47bf-85c5-a4b45918bee7",
+            "eggHubFaceUuid": "c60f1a3a-67b3-4ff8-9ac1-af440cea7b09",
+            "eggHubPosition": "10",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/10.jpg"
+          }
+        },
+        {
+          "uuid": "d7478617-f9c5-516c-bb71-02fe3e3a736e",
+          "name": "Follow Wind",
+          "faceName": "Follow Wind",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{U}",
+          "manaValue": 1.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Enchantment — Aura",
+          "text": "Enchant creature\nEnchanted creature loses all abilities and is a blue Bird creature with flying and base power and toughness 1/1. (It loses all other colors, card types, and creature types.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "24",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "4bb4d457-f0e2-4729-bbde-ae9109e2b005",
+            "eggHubFaceUuid": "b62f043b-b6d6-4fff-83b9-149c00d609b9",
+            "eggHubPosition": "11",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/11.jpg"
+          }
+        },
+        {
+          "uuid": "536c06a4-a462-571d-9634-0caf993c419d",
+          "name": "Mori",
+          "faceName": "Mori",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "",
+          "manaValue": 0.0,
+          "colors": [],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Land — Forest",
+          "text": "This land enters tapped. When it does, choose a basic land type other than Forest. This land becomes that type in addition to its other types.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "113",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "8e5e328c-a593-4c06-b6ae-3dbb9aa4d5a4",
+            "eggHubFaceUuid": "0df39947-f61b-492b-874d-787f566a66b0",
+            "eggHubPosition": "12",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/12.jpg"
+          }
+        },
+        {
+          "uuid": "9486f9e6-338a-500a-bee5-735e86f42f0f",
+          "name": "Goblin's Secret Remedy",
+          "faceName": "Goblin's Secret Remedy",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{U}",
+          "manaValue": 1.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Instant",
+          "text": "Target creature gets -2/-0 until end of turn.\nDraw a card.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "26",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "15ec9542-0f4a-4095-9487-b37185a459f3",
+            "eggHubFaceUuid": "458b25e9-4433-482d-96be-c6a96f75c326",
+            "eggHubPosition": "13",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/13.jpg"
+          }
+        },
+        {
+          "uuid": "ef0339b9-f5a0-570c-b72f-5ba8891209e4",
+          "name": "Gravedigger Ghoul",
+          "faceName": "Gravedigger Ghoul",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{B}",
+          "manaValue": 3.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Sorcery",
+          "text": "Return target creature from your graveyard to your hand.\nExile target card from a graveyard.\nSpellmorph {1}{B} (You may cast this card face down as a 2/2 creature for {3}. Cast it any time for its spellmorph cost.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "48",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "7990669c-8e08-4635-b304-6faef512052e",
+            "eggHubFaceUuid": "60557126-3752-4993-8296-5242431f8e0c",
+            "eggHubPosition": "14",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/14.jpg"
+          }
+        },
+        {
+          "uuid": "2221ae39-334f-5a03-a57c-2aacf81c3942",
+          "name": "Hinotama",
+          "faceName": "Hinotama",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{R}{R}",
+          "manaValue": 3.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Instant",
+          "text": "Deal 3 damage to each creature.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "62",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "8080b3a4-ace9-4eef-b72f-155d4d4d0266",
+            "eggHubFaceUuid": "0c34c7f9-ea77-42f1-ac0f-21ac50ef8faa",
+            "eggHubPosition": "15",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/15.jpg"
+          }
+        },
+        {
+          "uuid": "275610b4-d902-55c7-a76e-9521e50e5372",
+          "name": "Laser Cannon Armor",
+          "faceName": "Laser Cannon Armor",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}",
+          "manaValue": 3.0,
+          "colors": [],
+          "colorIdentity": [],
+          "type": "Artifact — Equipment",
+          "text": "Equipped creature has “{T}: This creature deals 2 damage to any target.”\nEquip {4}",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "106",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "18cca34a-0cf6-4ce7-885e-b984b4f8e3de",
+            "eggHubFaceUuid": "4ebe65c0-ef05-4675-a13b-67c57461e240",
+            "eggHubPosition": "16",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/16.jpg"
+          }
+        },
+        {
+          "uuid": "0e0ce762-d23e-5a85-914d-fb96e5487942",
+          "name": "Legendary Sword",
+          "faceName": "Legendary Sword",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}",
+          "manaValue": 3.0,
+          "colors": [],
+          "colorIdentity": [],
+          "type": "Legendary Artifact — Equipment",
+          "text": "Equipped creature gets +3/+3.\nEquip {3}\nEquip Warrior {2}",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "107",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "f61b3b75-c5ed-4a27-8569-f4ee8b33811f",
+            "eggHubFaceUuid": "54411774-c413-430a-9385-6389b06c0fdc",
+            "eggHubPosition": "17",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/17.jpg"
+          }
+        },
+        {
+          "uuid": "40471ab2-a80b-5f7f-b528-2f4d0c010f51",
+          "name": "Monster Reborn",
+          "faceName": "Monster Reborn",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{B}",
+          "manaValue": 4.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Sorcery",
+          "text": "Put target creature card from a graveyard onto the battlefield under your control.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "49",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "ec8abdd4-5342-47d0-b93f-fbe77de68bf0",
+            "eggHubFaceUuid": "c84cb947-a255-4474-b0cf-972809c71e91",
+            "eggHubPosition": "18",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/18.jpg"
+          }
+        },
+        {
+          "uuid": "f23661f0-0fc6-529f-8a66-f4a1f0399f5e",
+          "name": "Yama",
+          "faceName": "Yama",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "",
+          "manaValue": 0.0,
+          "colors": [],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Land — Mountain",
+          "text": "This land enters tapped. When it does, choose a basic land type other than Mountain. This land becomes that type in addition to its other types.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "117",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "09a274f0-2d19-4522-9db9-5cb93e8a73d5",
+            "eggHubFaceUuid": "7ebd2233-b89a-4dc6-8029-b75f51aaa070",
+            "eggHubPosition": "19",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/19.jpg"
+          }
+        },
+        {
+          "uuid": "afd75aa1-6c69-55cd-9896-384caaccb5f4",
+          "name": "Polymerization",
+          "faceName": "Polymerization",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}",
+          "manaValue": 2.0,
+          "colors": [],
+          "colorIdentity": [
+            "W",
+            "U",
+            "B",
+            "R",
+            "G"
+          ],
+          "type": "Sorcery",
+          "text": "Add {W}{U}{B}{R}{G}. Use this mana only to cast Fusions or activate the ability of Fusions.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "1",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "e445a776-50d6-4965-93dd-6523295fc8e7",
+            "eggHubFaceUuid": "d9071857-ccac-477f-bdb7-28d565816eae",
+            "eggHubPosition": "20",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/20.jpg"
+          }
+        },
+        {
+          "uuid": "a0aa5470-be24-5022-b6a6-73f313d2644d",
+          "name": "Pot of Greed",
+          "faceName": "Pot of Greed",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{U}",
+          "manaValue": 1.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Legendary Instant",
+          "text": "(You may cast a legendary instant only if you control a legendary creature or planeswalker.)\nDraw 2 Cards.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "33",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "f7066c41-dfeb-417a-836a-6bff953df3f2",
+            "eggHubFaceUuid": "ebc32fbd-ec36-4600-8417-e20d1edcbdc9",
+            "eggHubPosition": "21",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/21.jpg"
+          }
+        },
+        {
+          "uuid": "d3b162f1-b9d8-58cd-9e8b-8a0ff56cbb1b",
+          "name": "Power of Kaishin",
+          "faceName": "Power of Kaishin",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{W}{W}",
+          "manaValue": 3.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Enchantment",
+          "text": "Creatures you control get +1/+1.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "14",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "d41dccac-33c8-4f09-9269-80cc7adf06d6",
+            "eggHubFaceUuid": "c016f81b-b961-4ebc-8da4-1767a1fc12a4",
+            "eggHubPosition": "22",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/22.jpg"
+          }
+        },
+        {
+          "uuid": "1f1530a9-6ec8-5c50-abb2-5bdef14335f3",
+          "name": "Raigeki",
+          "faceName": "Raigeki",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{4}{W}{W}{W}",
+          "manaValue": 7.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Sorcery",
+          "text": "Destroy all creatures target player controls.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "15",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "7b1e7867-f237-47d0-a478-9d11517e3d36",
+            "eggHubFaceUuid": "5c6798d3-37f3-4cb0-8463-fa8ccddbcebb",
+            "eggHubPosition": "23",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/23.jpg"
+          }
+        },
+        {
+          "uuid": "cf3a7401-af34-50a5-a0bd-0eb9170508b5",
+          "name": "Raise Body Heat",
+          "faceName": "Raise Body Heat",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{R}",
+          "manaValue": 1.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Instant",
+          "text": "Target creature gets +2/+0 and gains haste until end of turn.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "65",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "ea1bc87f-d430-436c-8b53-da5f71d960ed",
+            "eggHubFaceUuid": "ddd2a9a2-0429-4c92-97af-a1b88cfdb962",
+            "eggHubPosition": "24",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/24.jpg"
+          }
+        },
+        {
+          "uuid": "d55ecb78-8c36-508c-b5a0-cf5fe09b701e",
+          "name": "Red Medicine",
+          "faceName": "Red Medicine",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{R}",
+          "manaValue": 1.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Instant",
+          "text": "Choose one — \n• Counter target blue spell.\n• Return target Island to its owner's hand.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "66",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "c181027a-23f5-454f-8520-78cecaff783f",
+            "eggHubFaceUuid": "44f3dac5-8abb-40f6-819e-e23de43ae8ee",
+            "eggHubPosition": "25",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/25.jpg"
+          }
+        },
+        {
+          "uuid": "47a38dda-c9ee-5fb6-8b18-3e3b8135dfb2",
+          "name": "Remove Trap",
+          "faceName": "Remove Trap",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{R}",
+          "manaValue": 3.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Sorcery",
+          "text": "Choose one — \n• Destroy target artifact.\n• Destroy target face-down creature.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "68",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "831a7943-3da1-435b-8fdf-fa6b12a97faf",
+            "eggHubFaceUuid": "74f5de08-ee2b-40d3-8b8e-8273780160ad",
+            "eggHubPosition": "26",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/26.jpg"
+          }
+        },
+        {
+          "uuid": "da61659e-c009-50ed-ab80-f1632f02f36a",
+          "name": "Silver Bow and Arrow",
+          "faceName": "Silver Bow and Arrow",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}",
+          "manaValue": 1.0,
+          "colors": [],
+          "colorIdentity": [],
+          "type": "Artifact — Equipment",
+          "text": "Equipped creature gets +1/+1 and has reach.\nEquip {2}",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "110",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "4513ade4-9019-4c74-a8d5-795d89692e02",
+            "eggHubFaceUuid": "7fec9b97-05a2-4083-8a6b-dc30180a83ca",
+            "eggHubPosition": "27",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/27.jpg"
+          }
+        },
+        {
+          "uuid": "346b951b-4cce-583b-a73f-113a0c366f80",
+          "name": "Sogen",
+          "faceName": "Sogen",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "",
+          "manaValue": 0.0,
+          "colors": [],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Land — Plains",
+          "text": "This land enters tapped. When it does, choose a basic land type other than Plains. This land becomes that type in addition to its other types.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "114",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "bb39c6bb-7f60-4feb-8e29-c6fd45e07d2c",
+            "eggHubFaceUuid": "52fc08fa-a1d6-4fb4-ae0b-d37628f78449",
+            "eggHubPosition": "28",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/28.jpg"
+          }
+        },
+        {
+          "uuid": "e65761f6-eacb-51d0-9f4d-d77d9ee8c719",
+          "name": "Sparks",
+          "faceName": "Sparks",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{R}",
+          "manaValue": 1.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Instant",
+          "text": "This spell deals 2 damage to any target.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "70",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "b4300c68-b4f0-45fb-bad3-f06f25807f12",
+            "eggHubFaceUuid": "410e852e-ea81-454b-b0d5-395bca96d139",
+            "eggHubPosition": "29",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/29.jpg"
+          }
+        },
+        {
+          "uuid": "5226d9ae-1980-5af3-8576-d34cf62a8111",
+          "name": "Stop Defense",
+          "faceName": "Stop Defense",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{U}",
+          "manaValue": 1.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Sorcery",
+          "text": "Tap target creature and goad it. (Until your next turn, that creature attacks each combat if able and attacks a player other than you if able.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "36",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "42bf0673-3ecc-4261-a709-dc4d513ba228",
+            "eggHubFaceUuid": "e63e88fc-babe-4f27-af2b-a63afa9de1e8",
+            "eggHubPosition": "30",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/30.jpg"
+          }
+        },
+        {
+          "uuid": "d6800a2a-61c7-5553-81e1-5f10afa257cd",
+          "name": "Swords of Revealing Light",
+          "faceName": "Swords of Revealing Light",
+          "side": "a",
+          "layout": "saga",
+          "manaCost": "{2}{W}",
+          "manaValue": 3.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Enchantment — Saga",
+          "text": "",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "18",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "b6c2f1ea-651b-4762-bcac-46325568760f",
+            "eggHubFaceUuid": "5a83abd4-df76-4389-9e70-790c262310ed",
+            "eggHubPosition": "31",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/31.jpg"
+          }
+        },
+        {
+          "uuid": "464e01a8-5fd0-54de-ae83-2e2d144282da",
+          "name": "Umi",
+          "faceName": "Umi",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "",
+          "manaValue": 0.0,
+          "colors": [],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Land — Island",
+          "text": "This land enters tapped. When it does, choose a basic land type other than Island. This land becomes that type in addition to its other types.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "115",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "b0921ab2-3aaa-4f0e-b49c-c2155ff9db15",
+            "eggHubFaceUuid": "c2104159-1b3c-4844-8571-7933f6f75335",
+            "eggHubPosition": "32",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/32.jpg"
+          }
+        },
+        {
+          "uuid": "87ce4058-e958-5ec3-928c-6088535504f5",
+          "name": "Vile Germs",
+          "faceName": "Vile Germs",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{G}{U}",
+          "manaValue": 3.0,
+          "colors": [
+            "U",
+            "G"
+          ],
+          "colorIdentity": [
+            "U",
+            "G"
+          ],
+          "type": "Enchantment — Aura",
+          "text": "Enchant land\nEnchanted land has “{2}{G}{U}, {T}: Create two 1/1 black Germ tokens.”",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "101",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "8c516509-5bef-4477-9d52-c4d674570c9c",
+            "eggHubFaceUuid": "f85a34be-5e95-42a1-9015-de9fb83a95a1",
+            "eggHubPosition": "33",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/33.jpg"
+          }
+        },
+        {
+          "uuid": "562944a0-2f94-5bd7-b4a8-fa9f80c0f0df",
+          "name": "Wasteland",
+          "faceName": "Wasteland",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "",
+          "manaValue": 0.0,
+          "colors": [],
+          "colorIdentity": [],
+          "type": "Land",
+          "text": "{T}: Add {C}.\n{T}, Sacrifice this land: Destroy target nonbasic land.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "116",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "d2c2c363-209b-4f9a-ba86-91afeb0c70ae",
+            "eggHubFaceUuid": "662bb237-2bab-458c-9d1f-2a0b921f3731",
+            "eggHubPosition": "34",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/34.jpg"
+          }
+        },
+        {
+          "uuid": "3bafff38-a244-5526-8985-7c78b6360b84",
+          "name": "Yami",
+          "faceName": "Yami",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "",
+          "manaValue": 0.0,
+          "colors": [],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Land — Swamp",
+          "text": "This land enters tapped. When it does, choose a basic land type other than Swamp. This land becomes that type in addition to its other types.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "118",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "2e81b242-4297-410c-b893-0dd72ee921a2",
+            "eggHubFaceUuid": "1d9905fa-db18-4352-b335-2706649ccc2c",
+            "eggHubPosition": "35",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/35.jpg"
+          }
+        },
+        {
+          "uuid": "7b25627e-d717-507d-89b4-a15199753514",
+          "name": "Mammoth Graveyard",
+          "faceName": "Mammoth Graveyard",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{U}{B}",
+          "manaValue": 3.0,
+          "colors": [
+            "U",
+            "B"
+          ],
+          "colorIdentity": [
+            "U",
+            "B"
+          ],
+          "type": "Enchantment",
+          "text": "{T}, Exile a creature card from your graveyard: Surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "99",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "3359bc61-6c25-4c86-b23c-4eb1b9e30a10",
+            "eggHubFaceUuid": "7378c494-f447-4fd9-9a02-2cb531a01430",
+            "eggHubPosition": "36",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/36.jpg"
+          }
+        },
+        {
+          "uuid": "402b1b9b-beeb-51ff-ba60-5c800b56b7a0",
+          "name": "Nemuriko",
+          "faceName": "Nemuriko",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{U}",
+          "manaValue": 2.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Instant",
+          "text": "Counter target spell unless its controller pays {2}.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "32",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "4abc3898-69b7-4545-a3be-05f5c1201225",
+            "eggHubFaceUuid": "a3bea0c5-9232-458b-b12f-190e9dc9426b",
+            "eggHubPosition": "37",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/37.jpg"
+          }
+        },
+        {
+          "uuid": "bc38f289-d402-5f35-a5c7-f9057cf44d21",
+          "name": "Silver Fang",
+          "faceName": "Silver Fang",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{G}",
+          "manaValue": 1.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Instant",
+          "text": "Target creature gets +3/+3 until end of turn.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "87",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "f84a60e5-7675-400c-887f-378b4dac7a6b",
+            "eggHubFaceUuid": "63f15d1f-168d-4f39-a26a-bd49ec1517f2",
+            "eggHubPosition": "38",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/38.jpg"
+          }
+        },
+        {
+          "uuid": "b1a583e6-6dc3-51d7-9d57-072bc6b122d9",
+          "name": "Trial of Nightmare",
+          "faceName": "Trial of Nightmare",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{B}",
+          "manaValue": 3.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Sorcery",
+          "text": "Destroy target nonblack creature.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "55",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "af1ddbaa-279e-4db1-a06e-738be4d9435d",
+            "eggHubFaceUuid": "d75b2608-0b85-4101-aa77-e441ab7f97ef",
+            "eggHubPosition": "39",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/39.jpg"
+          }
+        },
+        {
+          "uuid": "61717520-b2f0-53e8-8270-6b74b2fe821f",
+          "name": "Armaill",
+          "faceName": "Armaill",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}",
+          "manaValue": 2.0,
+          "colors": [],
+          "colorIdentity": [],
+          "type": "Artifact — Equipment",
+          "text": "Equipped creature gets +2/+2.\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "102",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "7a05c23d-564d-4a6c-b89c-f4c5ae7ef55b",
+            "eggHubFaceUuid": "c9a9fa1a-d900-4707-b980-c4e5f91b6daf",
+            "eggHubPosition": "40",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/40.jpg"
+          }
+        },
+        {
+          "uuid": "19af8b15-c5e5-5940-b642-3016cce77869",
+          "name": "Monster Egg",
+          "faceName": "Monster Egg",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{5}",
+          "manaValue": 5.0,
+          "colors": [],
+          "colorIdentity": [],
+          "type": "Artifact",
+          "text": "When this artifact is put into a graveyard from the battlefield you may put a creature from your hand onto the battlefield.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "109",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "3560ca7d-245c-4aad-bd47-3b05d3bf71e3",
+            "eggHubFaceUuid": "703fea77-3cd6-41f3-9753-8a41c4732753",
+            "eggHubPosition": "41",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/41.jpg"
+          }
+        },
+        {
+          "uuid": "5b7c4f94-0990-560e-89aa-32a8b36fdba9",
+          "name": "The 13th Grave",
+          "faceName": "The 13th Grave",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{B}",
+          "manaValue": 3.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Enchantment",
+          "text": "Sacrifice this enchantment: Return to the battlefield target creature card in your graveyard that was put there from the battlefield this turn.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "38",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "1a0ebd2f-2d1f-43da-843a-532f44624ef4",
+            "eggHubFaceUuid": "4c79fbb9-3d7f-4268-8752-7269919e07b3",
+            "eggHubPosition": "42",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/42.jpg"
+          }
+        },
+        {
+          "uuid": "46482935-b967-58dc-9b58-c0c0080a60e9",
+          "name": "Steel Ogre Grotto N1",
+          "faceName": "Steel Ogre Grotto N1",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{7}",
+          "manaValue": 7.0,
+          "colors": [],
+          "colorIdentity": [],
+          "type": "Artifact",
+          "text": "{4}, {T}: Create a 4/4 Ogre artifact creature token.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "111",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "21c5fd32-33fb-400a-8915-22c97d8b3409",
+            "eggHubFaceUuid": "d6de664a-28e1-43a9-aa4e-31697692242d",
+            "eggHubPosition": "43",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/43.jpg"
+          }
+        },
+        {
+          "uuid": "f03fac22-95c1-5361-a365-91c21586b49e",
+          "name": "Flower Wolf",
+          "faceName": "Flower Wolf",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{G}{G}",
+          "manaValue": 5.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Creature — Plant Wolf Fusion",
+          "text": "You may cast this card using its fusion ability as though it had flash.\nFusion of two non-Humans — {2}{G} (As an alternative cost to cast this spell, pay {2}{G} and exile two non-Humans you control.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "79",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "9072b0b6-3ef6-430f-a53d-014098b362b4",
+            "eggHubFaceUuid": "33d46ef5-3e30-45e2-9c97-4898f5de5e82",
+            "eggHubPosition": "44",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/44.jpg"
+          },
+          "power": "4",
+          "toughness": "4"
+        },
+        {
+          "uuid": "5f9fd35d-6a86-50d5-845e-7e1345964a28",
+          "name": "Uraby",
+          "faceName": "Uraby",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{G}",
+          "manaValue": 3.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Creature — Dinosaur",
+          "text": "When this creature enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "91",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "0912865b-1580-41ac-992d-c14cda7bf118",
+            "eggHubFaceUuid": "6cbe6779-8c0c-4a34-8cbe-3058bb6634e4",
+            "eggHubPosition": "45",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/45.jpg"
+          },
+          "power": "3",
+          "toughness": "1"
+        },
+        {
+          "uuid": "e58ba989-4f83-559b-a4df-3c8fdac93fb1",
+          "name": "Tripwire Beast",
+          "faceName": "Tripwire Beast",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{R}",
+          "manaValue": 3.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Artifact Creature — Elemental Beast",
+          "text": "When this creature enters or is turned face up, it deals 2 damage to target creature.\nMorph {1}{R} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "72",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "3204d8e7-7b2b-4ba9-9c28-5a42313c2687",
+            "eggHubFaceUuid": "1be4208a-e44f-49df-9e6e-3c00945c128e",
+            "eggHubPosition": "46",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/46.jpg"
+          },
+          "power": "2",
+          "toughness": "1"
+        },
+        {
+          "uuid": "9c722d9c-fae8-5c5b-8b55-e27e1cc1553b",
+          "name": "Fireyarou",
+          "faceName": "Fireyarou",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{R}",
+          "manaValue": 2.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Creature — Human",
+          "text": "{R}, Discard a card: Target creature can't block this turn. Activate only if this creature is attacking.",
+          "flavorText": "A malevolent creature wrapped in flames that attacks enemies with intense fire.",
+          "artist": "KONAMI",
+          "number": "59",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "57b2dfe6-bf5b-4c29-b5e6-ab67f2cd0e4d",
+            "eggHubFaceUuid": "6fe4de10-7913-47ce-8456-f7a0b372ce68",
+            "eggHubPosition": "47",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/47.jpg"
+          },
+          "power": "2",
+          "toughness": "1"
+        },
+        {
+          "uuid": "009988f4-e0f5-5ae8-a402-0a05182f39bf",
+          "name": "Drooling Lizard",
+          "faceName": "Drooling Lizard",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{R}",
+          "manaValue": 1.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Creature — Snake",
+          "text": "Haste",
+          "flavorText": "A blood-sucking snake in human form that attacks any living being that passes nearby.",
+          "artist": "KONAMI",
+          "number": "57",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "a90aae2d-a907-42d0-8fcb-f23b10c9826c",
+            "eggHubFaceUuid": "6c6ec5ad-150c-4b50-a063-b92126a404e6",
+            "eggHubPosition": "48",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/48.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "73950eac-7edb-51ae-bd17-62c0c077cc93",
+          "name": "Darkworld Thorns",
+          "faceName": "Darkworld Thorns",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{B}",
+          "manaValue": 2.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Creature — Plant",
+          "text": "When this creature enters each player loses 3 life unless they sacrifice a creature or discard a card.",
+          "flavorText": "A thorny plant found in the darklands that wraps itself around any unwary traveler.",
+          "artist": "KONAMI",
+          "number": "45",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "72a80722-5ff1-40d8-a99f-cb7a824da51a",
+            "eggHubFaceUuid": "eaa195f5-02a7-493a-a0de-9f32d09b6bf8",
+            "eggHubPosition": "49",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/49.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "de69b765-4965-5bca-a207-5ba6a4faad73",
+          "name": "Dissolverock",
+          "faceName": "Dissolverock",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{B}",
+          "manaValue": 3.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Creature — Elemental",
+          "text": "Morph {B} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)",
+          "flavorText": "A monster born in the lava pits, it generates intense heat that can melt away its enemies.",
+          "artist": "KONAMI",
+          "number": "46",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "849950bf-3daf-459e-afea-9dcf1bab4ad3",
+            "eggHubFaceUuid": "1b8addc1-0a80-479a-bcaa-ba77febc7234",
+            "eggHubPosition": "50",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/50.jpg"
+          },
+          "power": "3",
+          "toughness": "2"
+        },
+        {
+          "uuid": "fc2a9743-4b76-50dc-ab57-4988b50d54ec",
+          "name": "Armed Ninja",
+          "faceName": "Armed Ninja",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{B}",
+          "manaValue": 1.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Creature — Human Ninja",
+          "text": "When this creature is turned face up, target player reveals their hand. Choose a card, that player discards that card. \nMorph {1}{B} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "39",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "1752c295-569c-4883-bbb3-a135a5a9a10f",
+            "eggHubFaceUuid": "3cf42de9-c4f6-4b1f-a25b-b10a5f0b3f6f",
+            "eggHubPosition": "51",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/51.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "17757720-0f97-5438-befb-adc9c825825e",
+          "name": "Dark Gray",
+          "faceName": "Dark Gray",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{G}",
+          "manaValue": 3.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Creature — Chimera",
+          "text": "Morph {G} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)",
+          "flavorText": "Entirely gray, this beast has rarely been seen by mortal eyes.",
+          "artist": "KONAMI",
+          "number": "76",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "aa2accbb-8d16-4068-a21f-45297de3afc3",
+            "eggHubFaceUuid": "37693b96-44b8-49d3-8948-a78b3d60ca58",
+            "eggHubPosition": "52",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/52.jpg"
+          },
+          "power": "3",
+          "toughness": "3"
+        },
+        {
+          "uuid": "3b64a661-5043-5c2c-9346-e8dfc7603c2c",
+          "name": "Dark King of the Abyss",
+          "faceName": "Dark King of the Abyss",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{B}{B}{B}",
+          "manaValue": 6.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Creature — Zombie Wizard",
+          "text": "When this creature attacks, sacrifice a creature.\nFear (This creature can't be blocked except by artifact creatures and/or black creatures.)",
+          "flavorText": "It's said that this King of the Netherworld once had the power to rule over the dark.",
+          "artist": "KONAMI",
+          "number": "43",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "237b1a6b-51a3-450d-a489-51cca174df66",
+            "eggHubFaceUuid": "23506229-6da2-4f8d-a4a3-3d6535e6da69",
+            "eggHubPosition": "53",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/53.jpg"
+          },
+          "power": "7",
+          "toughness": "4"
+        },
+        {
+          "uuid": "d9597dd7-04e5-5618-9379-a5b7e19ed0d7",
+          "name": "Turtle Tiger",
+          "faceName": "Turtle Tiger",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{W}",
+          "manaValue": 4.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Creature — Turtle Tiger",
+          "text": "",
+          "flavorText": "A tiger encased in a protective shell that attacks with razor-sharp fangs.",
+          "artist": "KONAMI",
+          "number": "19",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "eb936d16-5474-4a5f-b00f-a92273c0599d",
+            "eggHubFaceUuid": "78d6126a-e71a-4d5a-9042-30f47c41bec4",
+            "eggHubPosition": "54",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/54.jpg"
+          },
+          "power": "2",
+          "toughness": "4"
+        },
+        {
+          "uuid": "61d834eb-be0c-5ad7-bfe8-65120de00864",
+          "name": "Blue-Eyes White Dragon",
+          "faceName": "Blue-Eyes White Dragon",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{5}{W}{W}",
+          "manaValue": 7.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Creature — Dragon",
+          "text": "Flying\nPlainscycling {1} ({1}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)",
+          "flavorText": "This legendary dragon is a powerful engine of destruction. Virtually invincible, very few have faced this awesome creature and lived to tell the tale.",
+          "artist": "KONAMI",
+          "number": "3",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "69e73ff6-c968-47f3-9f2f-b5b530787064",
+            "eggHubFaceUuid": "d6b634b4-38cc-4a4a-a7e4-363536df3efe",
+            "eggHubPosition": "55",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/55.jpg"
+          },
+          "power": "5",
+          "toughness": "5"
+        },
+        {
+          "uuid": "35a6b940-f161-5671-948a-317015c21192",
+          "name": "Mystical Sheep N2",
+          "faceName": "Mystical Sheep N2",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{W}",
+          "manaValue": 1.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Creature",
+          "text": "{W}, {T}: Tap target creature",
+          "flavorText": "A monstrous sheep with a long tail for hypnotizing enemies.",
+          "artist": "KONAMI",
+          "number": "11",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "e5110858-0a3d-4332-9a1b-8a34f7e82a3b",
+            "eggHubFaceUuid": "f39d7c0d-626d-4d5b-8d15-e57830930a34",
+            "eggHubPosition": "56",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/56.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "7b9f5035-843d-5950-a429-9cf6cba297ef",
+          "name": "Red-Eyes Black Dragon",
+          "faceName": "Red-Eyes Black Dragon",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{R}{R}",
+          "manaValue": 5.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Creature — Dragon",
+          "text": "Flying\nMountaincycling {1} ({1}, Discard this card: Search your library for a Mountain card, reveal it, put it into your hand, then shuffle.)",
+          "flavorText": "“A ferocious dragon with a deadly attack.”",
+          "artist": "KONAMI",
+          "number": "67",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "b6820057-288b-4264-9461-dc4144d78cd1",
+            "eggHubFaceUuid": "9f0b9e0e-7256-4aec-b9c1-fa939e1e2a51",
+            "eggHubPosition": "57",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/57.jpg"
+          },
+          "power": "4",
+          "toughness": "4"
+        },
+        {
+          "uuid": "984a195d-91ac-549c-ae81-b75a4fcf4e31",
+          "name": "Celtic Guardian",
+          "faceName": "Celtic Guardian",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{W}",
+          "manaValue": 2.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Creature — Elf Knight",
+          "text": "",
+          "flavorText": "An elf who learned to wield a sword, he baffles enemies with lightning-swift attacks.",
+          "artist": "KONAMI",
+          "number": "4",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "f2b49fec-e6a1-4dc5-932c-97c880856564",
+            "eggHubFaceUuid": "c80c4fcf-2f3a-464d-89b3-f27d0ab39ab4",
+            "eggHubPosition": "58",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/58.jpg"
+          },
+          "power": "2",
+          "toughness": "2"
+        },
+        {
+          "uuid": "10a65805-e432-5238-a12b-4ad8295fcfa4",
+          "name": "Man Eater",
+          "faceName": "Man Eater",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{G}",
+          "manaValue": 2.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Creature — Plant",
+          "text": "{T}: Add {G}.",
+          "flavorText": "Man-eating plant with poison feelers for attacking enemies.",
+          "artist": "KONAMI",
+          "number": "86",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "d02d22f9-7592-490e-aeae-cf6fdc9054fe",
+            "eggHubFaceUuid": "b92b84b3-95f4-4a22-b6d2-746097da5f8e",
+            "eggHubPosition": "59",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/59.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "2d87849c-d8b4-5574-8cf1-813151e503c1",
+          "name": "Basic Insect",
+          "faceName": "Basic Insect",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{G}",
+          "manaValue": 1.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Creature — Insect",
+          "text": "",
+          "flavorText": "Usually found traveling in swarms, this creature's ideal environment is the forest.",
+          "artist": "KONAMI",
+          "number": "74",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "a61d956a-ae15-4a22-a4d0-a726f61a9fcb",
+            "eggHubFaceUuid": "1aa820bc-7241-479e-bdab-6e3d7f0b4894",
+            "eggHubPosition": "60",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/60.jpg"
+          },
+          "power": "1",
+          "toughness": "2"
+        },
+        {
+          "uuid": "ef97b4eb-2835-519a-abc7-e0434f36a4f1",
+          "name": "Armored Starfish",
+          "faceName": "Armored Starfish",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{U}",
+          "manaValue": 2.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Creature — Starfish",
+          "text": "{T}: Scry 1. (Look at the top card of your library. You may put that card on the bottom of your library.)",
+          "flavorText": "A bluish starfish with a solid hide capable of fending off attacks.",
+          "artist": "KONAMI",
+          "number": "21",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "18ff41dd-145d-4cd6-95d2-e3585871d156",
+            "eggHubFaceUuid": "2b97bc5c-13c4-4016-9b83-ab7a596569ce",
+            "eggHubPosition": "61",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/61.jpg"
+          },
+          "power": "0",
+          "toughness": "3"
+        },
+        {
+          "uuid": "7c198a63-3e52-558e-ac0a-95fe88199760",
+          "name": "Kurama",
+          "faceName": "Kurama",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{U}",
+          "manaValue": 4.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Creature — Bird",
+          "text": "Flying\nWhen this creature dies, draw a card.",
+          "flavorText": "A vicious bird that attacks from the skies with its whip-like tail.",
+          "artist": "KONAMI",
+          "number": "29",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "077c0e10-b32d-45a5-be90-eb26d12967b8",
+            "eggHubFaceUuid": "79fb3dd8-21e8-4e0d-bf55-e288a15bfa48",
+            "eggHubPosition": "62",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/62.jpg"
+          },
+          "power": "2",
+          "toughness": "2"
+        },
+        {
+          "uuid": "45bc552f-6b06-5a5a-b8db-aee9bd275f87",
+          "name": "Exodia the Forbidden One // Unshacke the Forbidden One",
+          "faceName": "Exodia the Forbidden One",
+          "side": "a",
+          "layout": "flip",
+          "manaCost": "{B}{B}{B}",
+          "manaValue": 3.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Legendary Creature — God",
+          "text": "When you cast this spell, reveal your hand. If it contains four limbs of Exodia, you win the game.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "47",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "e1534921-d0dd-43bd-80f1-583c8bca7bea",
+            "eggHubFaceUuid": "4d1a5b2f-c505-45e0-a7ac-af4087f90c08",
+            "eggHubPosition": "63",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/63.jpg"
+          },
+          "otherFaceIds": [
+            "8708b0c1-87d3-5fd1-996e-69402cf53b67"
+          ]
+        },
+        {
+          "uuid": "8708b0c1-87d3-5fd1-996e-69402cf53b67",
+          "name": "Exodia the Forbidden One // Unshacke the Forbidden One",
+          "faceName": "Exodia the Forbidden One",
+          "side": "b",
+          "layout": "flip",
+          "manaCost": "{B}{B}{B}",
+          "manaValue": 3.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Legendary Creature — God",
+          "text": "When you cast this spell, reveal your hand. If it contains four limbs of Exodia, you win the game.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "47",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "e1534921-d0dd-43bd-80f1-583c8bca7bea",
+            "eggHubFaceUuid": "4d1a5b2f-c505-45e0-a7ac-af4087f90c08",
+            "eggHubPosition": "63",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/63.jpg"
+          },
+          "otherFaceIds": [
+            "45bc552f-6b06-5a5a-b8db-aee9bd275f87"
+          ]
+        },
+        {
+          "uuid": "9e5eba3c-059e-5dcf-b2cb-b769adec695a",
+          "name": "Terra the Terrible",
+          "faceName": "Terra the Terrible",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{4}{G}",
+          "manaValue": 5.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Legendary Creature — Beast",
+          "text": "Grandeur — Discard another card named Terra the Terrible: Create two 1/1 red devil creature tokens, with “When this creature dies, it deals 1 damage to any target.”",
+          "flavorText": "Known as a swamp dweller, this creature is a minion of the dark forces.",
+          "artist": "KONAMI",
+          "number": "88",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "d4f26e9f-9c46-462c-924a-c11da4a2b59c",
+            "eggHubFaceUuid": "6009abe9-ae54-4e6d-83f5-5a643e2e4b2d",
+            "eggHubPosition": "64",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/64.jpg"
+          },
+          "power": "3",
+          "toughness": "3"
+        },
+        {
+          "uuid": "1feb180d-7ee5-56ee-b8be-25288c99e3ae",
+          "name": "Succubus Knight",
+          "faceName": "Succubus Knight",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{B}{B}",
+          "manaValue": 4.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Creature — Demon Wizard",
+          "text": "",
+          "flavorText": "A warrior wizard adept in casting bone-chilling spells.",
+          "artist": "KONAMI",
+          "number": "52",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "59b0cb37-8167-4d05-9849-89c21df446a8",
+            "eggHubFaceUuid": "441b5db9-b6ce-402e-9030-a98c852ae4b4",
+            "eggHubPosition": "65",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/65.jpg"
+          },
+          "power": "4",
+          "toughness": "3"
+        },
+        {
+          "uuid": "88610c5e-9a2a-51ae-840c-903e3e33089b",
+          "name": "Spirit of the Harp",
+          "faceName": "Spirit of the Harp",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{W}",
+          "manaValue": 3.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Creature — Angel",
+          "text": "When this creature enters, draw a card.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "17",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "a3c11d6e-851a-465d-9684-064e8c52eddb",
+            "eggHubFaceUuid": "a7a1b67d-9187-455c-a801-555994b33c8c",
+            "eggHubPosition": "66",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/66.jpg"
+          },
+          "power": "1",
+          "toughness": "3"
+        },
+        {
+          "uuid": "8947669c-da7d-5fa4-a61a-331c0ee03206",
+          "name": "Aqua Madoor",
+          "faceName": "Aqua Madoor",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{U}",
+          "manaValue": 4.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Creature — Human Wizard",
+          "text": "Whenever you cast an instant or sorcery spell, if you don't control a wall, create a 2/4 blue Illusion wall creature token with defender sacrifice it at the beginning at the next turn's upkeep.",
+          "flavorText": "A wizard of the waters that conjures a liquid wall to crush any enemies that oppose him.",
+          "artist": "KONAMI",
+          "number": "20",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "4e7a1346-6246-4c42-b059-f29160f9d5c5",
+            "eggHubFaceUuid": "aee3c94b-1047-46b0-be66-4580afdf43b0",
+            "eggHubPosition": "67",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/67.jpg"
+          },
+          "power": "1",
+          "toughness": "3"
+        },
+        {
+          "uuid": "74e652db-e4f1-5836-8231-f878e41c2179",
+          "name": "Spike Seadra",
+          "faceName": "Spike Seadra",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{4}{U}{U}",
+          "manaValue": 6.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Creature — Serpent",
+          "text": "This creature can't attack unless defending player controls an Island.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "35",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "959e5583-740b-4309-a1a0-d0cc71e69234",
+            "eggHubFaceUuid": "0c19a0e6-22e4-4999-aa7d-6f5e3e77e92b",
+            "eggHubPosition": "68",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/68.jpg"
+          },
+          "power": "6",
+          "toughness": "6"
+        },
+        {
+          "uuid": "3478be04-56a5-59b0-90df-29c413ca2498",
+          "name": "Flame Manipulator",
+          "faceName": "Flame Manipulator",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{R}",
+          "manaValue": 2.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Creature",
+          "text": "Haste\nWhen this creature is exiled while you're activating the fusion ability of a creature, that creature gains haste until end of turn.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "60",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "1b82cdad-38f3-4aa3-a5a9-0c450a9c9696",
+            "eggHubFaceUuid": "9cf34770-917d-4e71-9efe-f87444f71a5b",
+            "eggHubPosition": "69",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/69.jpg"
+          },
+          "power": "2",
+          "toughness": "1"
+        },
+        {
+          "uuid": "bed6cf32-85de-5949-946e-94337e9497e2",
+          "name": "Flame Swordsman",
+          "faceName": "Flame Swordsman",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{R}{W}",
+          "manaValue": 5.0,
+          "colors": [
+            "W",
+            "R"
+          ],
+          "colorIdentity": [
+            "W",
+            "R"
+          ],
+          "type": "Creature — Human Warrior Fusion",
+          "text": "Fusion of two Humans — {RW}{RW} (As an alternative cost to cast this spell, pay {RW}{RW} and exile two Humans you control.)\nVigilance, menace",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "95",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "d4ccbd0f-03cd-4c42-ac80-24e07e641f8e",
+            "eggHubFaceUuid": "8506340a-65fc-4d3c-abaa-cfd94115d5a8",
+            "eggHubPosition": "70",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/70.jpg"
+          },
+          "power": "4",
+          "toughness": "3"
+        },
+        {
+          "uuid": "64864bd0-3605-5ee8-9586-b3fc5331eccb",
+          "name": "Frenzied Panda",
+          "faceName": "Frenzied Panda",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{R}",
+          "manaValue": 2.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Creature — Bear",
+          "text": "This creature can't block.",
+          "flavorText": "A savage beast that carries a big bamboo stick for beating down its enemies.",
+          "artist": "KONAMI",
+          "number": "61",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "460421c0-11c3-4c04-b600-376204fbbdc2",
+            "eggHubFaceUuid": "ae5ee347-62e3-4d50-8234-90c04215dc06",
+            "eggHubPosition": "71",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/71.jpg"
+          },
+          "power": "2",
+          "toughness": "2"
+        },
+        {
+          "uuid": "fce7e935-3e01-5091-99f6-a50bae43d056",
+          "name": "Tyhone",
+          "faceName": "Tyhone",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{G}",
+          "manaValue": 1.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Creature — Beast",
+          "text": "Reach",
+          "flavorText": "Capable of firing cannonballs from its mouth for long-range attacks, this creature is particularly effective in mountain battles.",
+          "artist": "KONAMI",
+          "number": "90",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "1005f61c-399f-4c44-bda0-04a66fd522e7",
+            "eggHubFaceUuid": "ed3c0af1-b330-4078-999b-2ec01401be6c",
+            "eggHubPosition": "72",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/72.jpg"
+          },
+          "power": "1",
+          "toughness": "2"
+        },
+        {
+          "uuid": "e3bb4064-f0d5-524b-81af-b58e26d36388",
+          "name": "Hitotsu-Me Giant",
+          "faceName": "Hitotsu-Me Giant",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{G}",
+          "manaValue": 3.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Creature — Giant",
+          "text": "",
+          "flavorText": "A one-eyed behemoth with thick, powerful arms made for delivering punishing blows.",
+          "artist": "KONAMI",
+          "number": "83",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "fcbbee94-bb51-4f76-b847-e0350da8f458",
+            "eggHubFaceUuid": "bf1b218d-d058-470c-a88d-26e910513620",
+            "eggHubPosition": "73",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/73.jpg"
+          },
+          "power": "4",
+          "toughness": "3"
+        },
+        {
+          "uuid": "c56ddaf5-838b-57e3-9699-5e154c00dddb",
+          "name": "Gaia the Dragon Champion",
+          "faceName": "Gaia the Dragon Champion",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{W}{B}",
+          "manaValue": 5.0,
+          "colors": [
+            "W",
+            "B"
+          ],
+          "colorIdentity": [
+            "W",
+            "B"
+          ],
+          "type": "Creature — Knight Dragon Fusion",
+          "text": "Fusion of a Dragon and a Warrior— {1}{W}{B}\nFlying, first strike",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "97",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "9b1874fc-a993-488e-85c0-79b9edf6ae9e",
+            "eggHubFaceUuid": "a0fba43f-e4ab-4905-940b-f720e4b671d3",
+            "eggHubPosition": "74",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/74.jpg"
+          },
+          "power": "4",
+          "toughness": "4"
+        },
+        {
+          "uuid": "651efc66-eb3f-5810-9984-7409c90308ca",
+          "name": "Giant Soldier of Stone",
+          "faceName": "Giant Soldier of Stone",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{G}",
+          "manaValue": 2.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Creature — Golem",
+          "text": "",
+          "flavorText": "A giant warrior made of stone. A punch from this creature has earth-shaking results.",
+          "artist": "KONAMI",
+          "number": "81",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "99e0e71e-63d5-4bc4-aaad-b97810f78d36",
+            "eggHubFaceUuid": "2fec0d28-d5a9-4456-9f3f-bf9438700334",
+            "eggHubPosition": "75",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/75.jpg"
+          },
+          "power": "2",
+          "toughness": "3"
+        },
+        {
+          "uuid": "9cff2271-917b-548a-8606-b386b94515a5",
+          "name": "Hane-Hane",
+          "faceName": "Hane-Hane",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{U}",
+          "manaValue": 1.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Creature — Beast",
+          "text": "When this creature is turned face up, return target creature to its owners hand.\nMorph {1}{U} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "27",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "40e168ec-2eca-4d67-bb1a-0f8404040e9f",
+            "eggHubFaceUuid": "cc0afd1e-13d2-4dfd-aec1-e9746da6e180",
+            "eggHubPosition": "76",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/76.jpg"
+          },
+          "power": "0",
+          "toughness": "1"
+        },
+        {
+          "uuid": "4b2f85e9-8dc8-5770-9e3c-f5f86aac7e63",
+          "name": "Petit Angel",
+          "faceName": "Petit Angel",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{W}",
+          "manaValue": 1.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Creature",
+          "text": "Flying",
+          "flavorText": "A quick-moving and tiny fairy that's very difficult to hit.",
+          "artist": "KONAMI",
+          "number": "12",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "55ce5357-dae9-42ed-8532-6f24e038c542",
+            "eggHubFaceUuid": "909a9344-3f0d-4cfc-9d15-7fd93061e66e",
+            "eggHubPosition": "77",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/77.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "f73479e7-b4dc-5e11-adf8-2b225a9d2298",
+          "name": "Green Phantom King",
+          "faceName": "Green Phantom King",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{G}",
+          "manaValue": 3.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Creature — Elf Noble",
+          "text": "When this creature enters, look at the top three cards of your library. You may reveal an Elf or Forest card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "82",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "05c35e7f-8f9f-4426-be13-849936ca3431",
+            "eggHubFaceUuid": "3613e628-8c8b-48fd-8043-63556af0fd4f",
+            "eggHubPosition": "78",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/78.jpg"
+          },
+          "power": "2",
+          "toughness": "2"
+        },
+        {
+          "uuid": "94d6428e-85b7-59e9-8d79-962f89aef3b5",
+          "name": "Skull Servant",
+          "faceName": "Skull Servant",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{B}",
+          "manaValue": 1.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Creature — Skeleton",
+          "text": "",
+          "flavorText": "A skeletal ghost that isn't strong but can mean trouble in large numbers.",
+          "artist": "KONAMI",
+          "number": "51",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "a56c5993-7a11-4f34-8f9f-9a37292fcfe0",
+            "eggHubFaceUuid": "eead1101-9ef7-4c06-8ad2-c3b75834bca7",
+            "eggHubPosition": "79",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/79.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "7a736a9b-ed0a-5f58-895c-8b0477f91d1a",
+          "name": "Summoned Skull",
+          "faceName": "Summoned Skull",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{B}{B}",
+          "manaValue": 5.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Creature — Demon",
+          "text": "Menace\nSwampcycling {1} ({1}, Discard this card: Search your library for a Swamp card, reveal it, put it into your hand, then shuffle.)",
+          "flavorText": "A fiend with dark powers for confusing the enemy.",
+          "artist": "KONAMI",
+          "number": "53",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "a60e7d06-f418-4bb9-b2bb-69f20ef4a242",
+            "eggHubFaceUuid": "54f86c8e-7898-4083-9d9f-7aa581e1a22e",
+            "eggHubPosition": "80",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/80.jpg"
+          },
+          "power": "4",
+          "toughness": "3"
+        },
+        {
+          "uuid": "cae58e5b-cf64-5b85-a0eb-1a6ee2f7befc",
+          "name": "Kagemusha of the Blue Flame",
+          "faceName": "Kagemusha of the Blue Flame",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{U}",
+          "manaValue": 2.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Legendary Creature — Human Warrior",
+          "text": "This creature can't be blocked.",
+          "flavorText": "Serving as a double for the Ruler of the Blue Flame, he's a master swordsman that wields a fine blade.",
+          "artist": "KONAMI",
+          "number": "28",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "61abe944-e3ab-43c1-a090-e901a942c618",
+            "eggHubFaceUuid": "3a266368-c178-4404-82b9-37d3a5cf23e6",
+            "eggHubPosition": "81",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/81.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "0ec188de-03a4-5427-9d84-951624784cdd",
+          "name": "Karbonala Warrior",
+          "faceName": "Karbonala Warrior",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{W}{W}",
+          "manaValue": 2.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Creature — Human Knight Fusion",
+          "text": "Fusion of a creature — {W} (As an alternative cost to cast this spell, pay {W} and exile a creature you control.)\nFirst strike",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "7",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "4756af2c-382b-4906-9a32-7a79056194d1",
+            "eggHubFaceUuid": "9643890a-1ac1-4280-bde8-ed6dfde1b3ac",
+            "eggHubPosition": "82",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/82.jpg"
+          },
+          "power": "2",
+          "toughness": "2"
+        },
+        {
+          "uuid": "a4e581ab-22bf-5296-af87-d84f3c511831",
+          "name": "Kumootoko",
+          "faceName": "Kumootoko",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{G}",
+          "manaValue": 4.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Creature — Spider",
+          "text": "Reach\nMorph {1}{G} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)",
+          "flavorText": "A massive, intelligent spider that traps enemies with webbing.",
+          "artist": "KONAMI",
+          "number": "84",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "5ea9c3fb-01f9-4d13-b737-01ffe1f944a3",
+            "eggHubFaceUuid": "01ca9ef4-df87-4115-bd9a-07f9a957f7e2",
+            "eggHubPosition": "83",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/83.jpg"
+          },
+          "power": "2",
+          "toughness": "4"
+        },
+        {
+          "uuid": "a6bc26d1-6a7a-5504-91e7-d0bb19cb4f1f",
+          "name": "M-Warrior N2",
+          "faceName": "M-Warrior N2",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{R}",
+          "manaValue": 3.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Creature — Human Warrior",
+          "text": "Haste",
+          "flavorText": "Specializing in combination attacks, this warrior is equipped with a tough, magnetically coated armor.",
+          "artist": "KONAMI",
+          "number": "64",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "e34adecf-cec4-4a3b-b0e0-fdefc3f1f9fe",
+            "eggHubFaceUuid": "4086f5d6-a11b-4ca9-b971-68b1101495d5",
+            "eggHubPosition": "84",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/84.jpg"
+          },
+          "power": "2",
+          "toughness": "2"
+        },
+        {
+          "uuid": "e28348d6-9fcb-5d0d-9567-eee5530478cb",
+          "name": "Skull Red Bird",
+          "faceName": "Skull Red Bird",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{R}",
+          "manaValue": 4.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Creature",
+          "text": "Flying",
+          "flavorText": "This monster swoops down and attacks with a rain of knives stored in its wings.",
+          "artist": "KONAMI",
+          "number": "69",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "8a271714-c56f-4c16-9a63-b5c16361216c",
+            "eggHubFaceUuid": "8eb9d84d-887c-446c-85c1-6d2ebe22cbf3",
+            "eggHubPosition": "85",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/85.jpg"
+          },
+          "power": "2",
+          "toughness": "2"
+        },
+        {
+          "uuid": "4bdb4a09-9864-5dd1-84da-e0cc283e7ef4",
+          "name": "Larvas",
+          "faceName": "Larvas",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{R}{G}",
+          "manaValue": 2.0,
+          "colors": [
+            "R",
+            "G"
+          ],
+          "colorIdentity": [
+            "R",
+            "G"
+          ],
+          "type": "Creature — Horror",
+          "text": "Flash\nHaste",
+          "flavorText": "A fast-moving, bird-like creature that strangles opposing monsters with its long, thin arms.",
+          "artist": "KONAMI",
+          "number": "98",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "e4a7a31c-cf3a-431d-bd09-87f802288baf",
+            "eggHubFaceUuid": "7588da32-4ef0-459a-8047-dbbc1b1a7738",
+            "eggHubPosition": "86",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/86.jpg"
+          },
+          "power": "2",
+          "toughness": "2"
+        },
+        {
+          "uuid": "9f53eff4-7b78-5a7e-9198-3df7070fff76",
+          "name": "Tri-Horned Dragon",
+          "faceName": "Tri-Horned Dragon",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{R}{R}",
+          "manaValue": 5.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Creature — Dragon",
+          "text": "Trample\n{R}: This creature gets +1/+0.",
+          "flavorText": "An unworthy dragon with three sharp horns sprouting from its head.",
+          "artist": "KONAMI",
+          "number": "71",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "83427315-7aa7-401b-9468-9d4d7fcec176",
+            "eggHubFaceUuid": "ad316b57-f8f2-48a0-83f0-ee16946518d6",
+            "eggHubPosition": "87",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/87.jpg"
+          },
+          "power": "3",
+          "toughness": "3"
+        },
+        {
+          "uuid": "baef40a4-3918-5e93-b748-3845902a0587",
+          "name": "Lesser Dragon",
+          "faceName": "Lesser Dragon",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{G}",
+          "manaValue": 2.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Creature — Dragon",
+          "text": "When this creature enters, target creature gets +1/+1 until end of turn.",
+          "flavorText": "A minor dragon incapable of breathing fire.",
+          "artist": "KONAMI",
+          "number": "85",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "d6262bf2-4f1b-477a-8462-e13e3c2fbe2f",
+            "eggHubFaceUuid": "9e745178-a8f9-4033-b4c8-d8e47e5cce1d",
+            "eggHubPosition": "88",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/88.jpg"
+          },
+          "power": "1",
+          "toughness": "2"
+        },
+        {
+          "uuid": "8b6adf63-d146-596f-8f13-20c026484af3",
+          "name": "M-Warrior N1",
+          "faceName": "M-Warrior N1",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{W}",
+          "manaValue": 4.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Creature — Human Warrior",
+          "text": "First strike",
+          "flavorText": "Specializing in combination attacks, this warrior uses magnetism to block an enemy's escape.",
+          "artist": "KONAMI",
+          "number": "8",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "e2ca06fd-231d-439d-a333-38ca87966041",
+            "eggHubFaceUuid": "cb7706d5-4479-4e55-8edc-95817f2cc167",
+            "eggHubPosition": "89",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/89.jpg"
+          },
+          "power": "3",
+          "toughness": "2"
+        },
+        {
+          "uuid": "3ca315c1-6976-579d-be86-2b6bc89e4488",
+          "name": "Meda Bat",
+          "faceName": "Meda Bat",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{U}",
+          "manaValue": 1.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Creature — Bat",
+          "text": "Flying",
+          "flavorText": "An eyeball fiend created by a servant of the wicked, it uses “Dark Blasts” to blow away its enemies.",
+          "artist": "KONAMI",
+          "number": "30",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "60185da7-c483-4663-9ac7-8f8b93cf51ae",
+            "eggHubFaceUuid": "9410ddad-8cb1-4c6a-8dce-6eb425396330",
+            "eggHubPosition": "90",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/90.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "f4cb3ba5-bc54-57f9-bbdd-76948f1a0566",
+          "name": "Petit Dragon",
+          "faceName": "Petit Dragon",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{W}",
+          "manaValue": 2.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Creature — Dragon",
+          "text": "Flying",
+          "flavorText": "A very small dragon known for its vicious attacks.",
+          "artist": "KONAMI",
+          "number": "13",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "e8ac386a-c679-485d-9fa2-86de1808aa70",
+            "eggHubFaceUuid": "65fe8ae3-5648-4005-8bf2-425f95d304be",
+            "eggHubPosition": "91",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/91.jpg"
+          },
+          "power": "2",
+          "toughness": "1"
+        },
+        {
+          "uuid": "2aaa1547-1187-5a7b-9a32-a3c455c6ff44",
+          "name": "Two-Mouth Darkruler",
+          "faceName": "Two-Mouth Darkruler",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{4}{R}",
+          "manaValue": 5.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Creature — Elemental Dinosaur",
+          "text": "Enrage — Whenever this creature is dealt damage, it deals 2 damage to target player or planeswalker.",
+          "flavorText": "A dinosaur with two deadly jaws, it stores electricity in its horn and releases high voltage bolts from the mouth on its back.",
+          "artist": "KONAMI",
+          "number": "73",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "2a0d74fb-dd73-4768-988c-d5304151a17b",
+            "eggHubFaceUuid": "a076b06f-568b-41c8-ad7c-201fb808e632",
+            "eggHubPosition": "92",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/92.jpg"
+          },
+          "power": "5",
+          "toughness": "3"
+        },
+        {
+          "uuid": "de53533e-0472-525d-bfe4-1960e598debb",
+          "name": "Masaki the Legendary Swordsman",
+          "faceName": "Masaki the Legendary Swordsman",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{W}{W}",
+          "manaValue": 2.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Legendary Creature — Human Samurai",
+          "text": "Protection from red and from black (This creature can't be blocked, targeted, dealt damage, enchanted, or equipped by anything red or black.)\nBushido 2 (Whenever this creature blocks or becomes blocked, it gets +2/+2 until end of turn.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "9",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "5117f30e-06de-4857-b920-0b72e7faf9e4",
+            "eggHubFaceUuid": "4c314954-4b93-4be0-b65e-e94b6ea6594d",
+            "eggHubPosition": "93",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/93.jpg"
+          },
+          "power": "2",
+          "toughness": "2"
+        },
+        {
+          "uuid": "de4e5bfa-cbd0-5cb8-8c47-0eae62b00363",
+          "name": "Misairuzame",
+          "faceName": "Misairuzame",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{U}",
+          "manaValue": 4.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Creature",
+          "text": "Islandwalk (This creature can't be blocked as long as defending player controls an Island.)\nMorph {U} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)",
+          "flavorText": "A missile-launching fish protected by deadly spikes.",
+          "artist": "KONAMI",
+          "number": "31",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "fbf6febe-98d7-46e2-a50f-2d18c9347539",
+            "eggHubFaceUuid": "f23f147d-ebfb-44e8-89b6-75e0b0f26f59",
+            "eggHubPosition": "94",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/94.jpg"
+          },
+          "power": "2",
+          "toughness": "2"
+        },
+        {
+          "uuid": "a422b673-68d6-5622-b722-a391be0db84d",
+          "name": "The Furious Sea King",
+          "faceName": "The Furious Sea King",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{U}",
+          "manaValue": 3.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Creature — Merfolk",
+          "text": "Other Merfolk you control get +1/+1 and gain Islandwalk. (This creature can't be blocked as long as defending player controls an Other Merfolk you control get +1/+1 and gain Island.)",
+          "flavorText": "He's able to summon massive tidal waves to drown the enemy.",
+          "artist": "KONAMI",
+          "number": "25",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "d118c605-1e52-4cc5-926a-938a7f78bf34",
+            "eggHubFaceUuid": "c06f13cd-652c-4dcc-8c2a-0e1d59b62ff8",
+            "eggHubPosition": "95",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/95.jpg"
+          },
+          "power": "2",
+          "toughness": "2"
+        },
+        {
+          "uuid": "b6185afd-e7a2-52a6-a7b6-c8168e0f3b97",
+          "name": "Metal Dragon",
+          "faceName": "Metal Dragon",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{6}",
+          "manaValue": 6.0,
+          "colors": [],
+          "colorIdentity": [],
+          "type": "Artifact Creature — Dragon Fusion",
+          "text": "Fusion of two artifacts — {3} (As an alternative cost to cast this spell, pay {3} and exile two artifacts you control.)\nFlying",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "108",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "eb6b3cd2-287f-4a79-8ba8-a82ee08f21bc",
+            "eggHubFaceUuid": "f0d5e7d0-be8c-449d-a539-196fd8e59ac2",
+            "eggHubPosition": "96",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/96.jpg"
+          },
+          "power": "3",
+          "toughness": "3"
+        },
+        {
+          "uuid": "e7c27213-f476-53ce-b751-d595a1ef05f5",
+          "name": "Dragoness the Wicked Knight",
+          "faceName": "Dragoness the Wicked Knight",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{4}{G}{G}",
+          "manaValue": 6.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Creature — Dragon Knight Fusion",
+          "text": "Fusion of a Dragon and a Knight— {1}{G} (As an alternative cost to cast this spell, pay {1}{G} and exile a Dragon and a Knight you control.)\nFlying, vigilance",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "77",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "0bc77b41-8eeb-4cfe-9f9f-850d48ebce68",
+            "eggHubFaceUuid": "8402494e-3774-4dba-bae4-2777c61f635b",
+            "eggHubPosition": "97",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/97.jpg"
+          },
+          "power": "4",
+          "toughness": "3"
+        },
+        {
+          "uuid": "d782ad0f-ee73-5d13-a7d7-e5b919ed565a",
+          "name": "Man-Eater Bug",
+          "faceName": "Man-Eater Bug",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{B}{G}",
+          "manaValue": 2.0,
+          "colors": [
+            "B",
+            "G"
+          ],
+          "colorIdentity": [
+            "B",
+            "G"
+          ],
+          "type": "Creature — Insect",
+          "text": "When this creature is turned face up, destroy target creature.\nMorph {B}{G} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "100",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "8bed19b0-55d4-4bcc-93fc-b67056199610",
+            "eggHubFaceUuid": "06d84da3-d5da-419e-bf79-3394a470f2b7",
+            "eggHubPosition": "98",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/98.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "1cddbae5-54f9-504d-9cb4-ea88a06d8708",
+          "name": "Gaia the Fierce Knight",
+          "faceName": "Gaia the Fierce Knight",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{4}{G}{G}",
+          "manaValue": 6.0,
+          "colors": [
+            "G"
+          ],
+          "colorIdentity": [
+            "G"
+          ],
+          "type": "Creature — Knight",
+          "text": "Trample\nForestcycling {1} ({1}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)",
+          "flavorText": "‘‘A knight whose horse travels faster than the wind. His battle-charge is a force to be reckoned with.''",
+          "artist": "KONAMI",
+          "number": "80",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "fd2922eb-b57b-4b76-83a5-a1aefa388984",
+            "eggHubFaceUuid": "cae0cb14-6aea-41fc-b54f-a9d8bcb7f4b5",
+            "eggHubPosition": "99",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/99.jpg"
+          },
+          "power": "5",
+          "toughness": "5"
+        },
+        {
+          "uuid": "6c60e490-0f80-5dc0-a33a-b6cd5e1da85f",
+          "name": "Mystical Elf",
+          "faceName": "Mystical Elf",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{W}",
+          "manaValue": 2.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Creature — Elf",
+          "text": "Defender (This creature can't attack.)",
+          "flavorText": "A delicate elf that lacks offense, but has a terrific defense backed by mystical power.",
+          "artist": "KONAMI",
+          "number": "10",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "c185f428-36b3-4519-94d4-fe48087e8062",
+            "eggHubFaceUuid": "9a5507da-db59-4a74-a55c-0168899a9823",
+            "eggHubPosition": "100",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/100.jpg"
+          },
+          "power": "0",
+          "toughness": "4"
+        },
+        {
+          "uuid": "0b999302-abe4-5663-b4cd-7fb944fb694a",
+          "name": "Witty Phantom",
+          "faceName": "Witty Phantom",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{U}",
+          "manaValue": 2.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Creature — Elf Spirit",
+          "text": "Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "37",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "8d4b0b1e-9d61-490f-bc6b-e9e38207e06c",
+            "eggHubFaceUuid": "3b00a6cc-5b92-4f13-a01b-254ca6e3661f",
+            "eggHubPosition": "101",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/101.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "86abaff5-7093-58d7-a12a-35dccd7630f1",
+          "name": "Dark Magician",
+          "faceName": "Dark Magician",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{5}{U}",
+          "manaValue": 6.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Creature",
+          "text": "Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)\nIslandcycling {1} ({1}, Discard this card: Search your library for an Island card, reveal it, put it into your hand, then shuffle.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "22",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "8f66695b-2bc0-4f01-9200-cd07c9a11055",
+            "eggHubFaceUuid": "e8f44a3c-8e60-4cc6-b2ca-53eb5911bebb",
+            "eggHubPosition": "102",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/102.jpg"
+          },
+          "power": "3",
+          "toughness": "4"
+        },
+        {
+          "uuid": "46439ca1-9886-5134-b861-bb862913c90a",
+          "name": "Enchanting Mermaid",
+          "faceName": "Enchanting Mermaid",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{U}",
+          "manaValue": 2.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Creature — Merfolk",
+          "text": "",
+          "flavorText": "A beautiful mermaid that lures voyagers to a watery grave.",
+          "artist": "KONAMI",
+          "number": "23",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "4548af0e-02c5-48ea-8dd5-2fa1e2480f55",
+            "eggHubFaceUuid": "87a82057-ce54-4f3f-91be-0fb5bfa75c90",
+            "eggHubPosition": "103",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/103.jpg"
+          },
+          "power": "2",
+          "toughness": "1"
+        },
+        {
+          "uuid": "a6fef112-f2bd-5d45-a6bc-a87a73a634af",
+          "name": "Darkfire Dragon",
+          "faceName": "Darkfire Dragon",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{B}{B}",
+          "manaValue": 4.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Creature — Elemental Dragon Fusion",
+          "text": "Fusion of two permanents — {1}{B} (As an alternative cost to cast this spell, pay {1}{B} and exile two permanents you control.)\nMenace\nWhen this creature enters, you lose 1 life and draw a card.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "44",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "fcfe93fc-e420-45f2-8865-fade20741c91",
+            "eggHubFaceUuid": "3e1948c3-1476-47f8-b5d4-c6bc20761897",
+            "eggHubPosition": "104",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/104.jpg"
+          },
+          "power": "2",
+          "toughness": "3"
+        },
+        {
+          "uuid": "5e461640-c79f-5d83-a67b-c533d6c2f598",
+          "name": "Root Water",
+          "faceName": "Root Water",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{U}",
+          "manaValue": 2.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Creature — Fish",
+          "text": "Echo {1}{U} (At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)",
+          "flavorText": "An amphibian capable of calling up a massive tidal wave from the dark seas to wipe out enemy monsters.",
+          "artist": "KONAMI",
+          "number": "34",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "e36467af-c9d0-41d0-88ca-c80df0972caf",
+            "eggHubFaceUuid": "1d5be3eb-2619-4ae1-927b-6b3a80932e0f",
+            "eggHubPosition": "105",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/105.jpg"
+          },
+          "power": "2",
+          "toughness": "2"
+        },
+        {
+          "uuid": "ba4b08b7-c6d7-5666-9f59-d1200f16c6d7",
+          "name": "Curse of Dragon",
+          "faceName": "Curse of Dragon",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{B}{B}",
+          "manaValue": 5.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Creature — Zombie Dragon",
+          "text": "Flying\n{1}{B}{B}: Regenerate this creature (The next time this creature would be destroyed this turn, it isn't. Instead tap it, remove all damage from it, and remove it from combat.)",
+          "flavorText": "A wicked dragon that taps into dark forces to execute a powerful attack.",
+          "artist": "KONAMI",
+          "number": "40",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "886eb80a-3525-4df1-a5ad-068e8f055b57",
+            "eggHubFaceUuid": "3c93644e-5563-40f3-b6b2-07983771e8f0",
+            "eggHubPosition": "106",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/106.jpg"
+          },
+          "power": "3",
+          "toughness": "1"
+        },
+        {
+          "uuid": "f3d974cd-99bd-5121-8e4b-4d5b857e000f",
+          "name": "Charubin the Fire Knight",
+          "faceName": "Charubin the Fire Knight",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{3}{R}{R}",
+          "manaValue": 5.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Legendary Creature — Knight Fusion",
+          "text": "Fusion of two creatures — {R}{R}\nMenace\nAs long as this creature is attacking, all attacking creatures get +1/+1.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "56",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "a3b68cdb-377a-41b2-bb97-b5225841a02d",
+            "eggHubFaceUuid": "4c34f2c4-5b51-4984-af00-a9564ab9b4b8",
+            "eggHubPosition": "107",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/107.jpg"
+          },
+          "power": "3",
+          "toughness": "3"
+        },
+        {
+          "uuid": "a36dd792-1149-5f6a-bc7d-1b948ef4f3fd",
+          "name": "Reaper of the Cards",
+          "faceName": "Reaper of the Cards",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{4}{B}",
+          "manaValue": 5.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Creature — Cleric",
+          "text": "Flying\nWhen this creature deals combat damage to a player, that player discards a card.\nMorph {1}{B} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "50",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "87641e60-3413-4d71-9935-7522d27a2a4f",
+            "eggHubFaceUuid": "9ff75168-c7d1-4cf0-a0d9-dcc985da0fb5",
+            "eggHubPosition": "108",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/108.jpg"
+          },
+          "power": "2",
+          "toughness": "2"
+        },
+        {
+          "uuid": "b8260312-f815-5b42-aac5-84157deaf240",
+          "name": "Beaver Warrior",
+          "faceName": "Beaver Warrior",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{W}",
+          "manaValue": 3.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Creature — Beaver Warrior",
+          "text": "Vigilance",
+          "flavorText": "What this creature lacks in size it makes up for in defense when battling in the prairie.",
+          "artist": "KONAMI",
+          "number": "2",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "3518b55c-da63-4286-9e6c-ac54ab465328",
+            "eggHubFaceUuid": "dc3d44e6-43ee-4a41-9411-5bf8549291a3",
+            "eggHubPosition": "109",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/109.jpg"
+          },
+          "power": "2",
+          "toughness": "3"
+        },
+        {
+          "uuid": "2a77cf0c-0256-5b49-bcab-d7dde870bee5",
+          "name": "Fiend Reflection N2",
+          "faceName": "Fiend Reflection N2",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{W}",
+          "manaValue": 3.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Enchantment",
+          "text": "Whenever you are dealt damage by one or more creatures prevent 1 of that damage.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "5",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "bdf236ed-b98c-4d41-ae35-c4e426f11c25",
+            "eggHubFaceUuid": "2125b265-06a0-47be-8b8a-18a545819de5",
+            "eggHubPosition": "110",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/110.jpg"
+          }
+        },
+        {
+          "uuid": "5ed17873-5244-5c9d-905f-c712848bf10d",
+          "name": "Firegrass",
+          "faceName": "Firegrass",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{G}{W}",
+          "manaValue": 2.0,
+          "colors": [
+            "W",
+            "G"
+          ],
+          "colorIdentity": [
+            "W",
+            "G"
+          ],
+          "type": "Kindred Sorcery — Plant",
+          "text": "Target creature gains vigilance and protection from the color of your choice until end of turn. (It can't be blocked, targeted, dealt damage, enchanted, or equipped by anything of that color until end of turn.)\nDraw a card.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "93",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "73bfb3e9-a8fa-4fc2-b54d-5a6e28ecb484",
+            "eggHubFaceUuid": "a760007e-e1d9-4766-a45f-fd4cc52bcdd8",
+            "eggHubPosition": "111",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/111.jpg"
+          }
+        },
+        {
+          "uuid": "26a67261-f290-5f1f-a3a3-5657d7fcf0f0",
+          "name": "Flame Ghost",
+          "faceName": "Flame Ghost",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{B}{R}",
+          "manaValue": 3.0,
+          "colors": [
+            "B",
+            "R"
+          ],
+          "colorIdentity": [
+            "B",
+            "R"
+          ],
+          "type": "Kindred Instant — Fusion",
+          "text": "Fusion of a red and/or black creature — {BR}. (As an alternative cost to cast this spell, pay {BR} and exile a red and/or black creature you control.)\nDestroy target creature.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "94",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "a4832185-03c7-416f-afc7-e822902a7d1d",
+            "eggHubFaceUuid": "f07494b1-3264-4ed1-b935-7e768eb42e4e",
+            "eggHubPosition": "112",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/112.jpg"
+          }
+        },
+        {
+          "uuid": "35df21b0-3e80-5dd1-b0e8-0da999e0b994",
+          "name": "Fusionist",
+          "faceName": "Fusionist",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{U}{R}",
+          "manaValue": 2.0,
+          "colors": [
+            "U",
+            "R"
+          ],
+          "colorIdentity": [
+            "U",
+            "R"
+          ],
+          "type": "Kindred Enchantment — Fusion",
+          "text": "Fusion spells you cast cost {1} less to cast.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "96",
+          "rarity": "rare",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "aef84c23-8363-42f9-b7c1-39e8bef218c0",
+            "eggHubFaceUuid": "1fc54724-29ed-4633-859d-0d54a54b7194",
+            "eggHubPosition": "113",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/113.jpg"
+          }
+        },
+        {
+          "uuid": "91d708ad-ac3d-531f-b757-b12ba2e714d7",
+          "name": "Hard Armor",
+          "faceName": "Hard Armor",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{W}",
+          "manaValue": 1.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Instant",
+          "text": "Target creature gains indestructible until end of turn.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "6",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "7e42e580-f9df-449f-9b8a-ec74bdeaaa83",
+            "eggHubFaceUuid": "0cc5e437-1259-4aa0-9c6b-ec4de6ae4724",
+            "eggHubPosition": "114",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/114.jpg"
+          }
+        },
+        {
+          "uuid": "2e510bcc-bf06-54d5-8d0b-58f8f75b8374",
+          "name": "Hinotama Soul",
+          "faceName": "Hinotama Soul",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{1}{R}{R}",
+          "manaValue": 3.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Enchantment",
+          "text": "At the beginning of each player's upkeep, that player takes 2 damage.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "63",
+          "rarity": "common",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "7dc03db8-8b64-4f1d-a0ed-2294b2bc94a4",
+            "eggHubFaceUuid": "7b8c5cc5-7e99-4b74-81d8-bea31fd6980b",
+            "eggHubPosition": "115",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/115.jpg"
+          }
+        },
+        {
+          "uuid": "cc6c5dca-fc6c-5670-afdb-130e0b3f6ea3",
+          "name": "King Fog",
+          "faceName": "King Fog",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "",
+          "manaValue": 0.0,
+          "colors": [],
+          "colorIdentity": [],
+          "type": "Land",
+          "text": "{T}: Add {C}.\n{3}, {T}: Until end of turn, this land becomes a 2/1 Elemental creature with shadow. (That creature can block or be blocked by only creatures with shadow.)",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "112",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "73a002b3-ab91-40fd-ae3f-bcf76a3e92a5",
+            "eggHubFaceUuid": "554515e4-2c3e-4f5d-9bad-0389ba1640df",
+            "eggHubPosition": "116",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/116.jpg"
+          }
+        },
+        {
+          "uuid": "f71b799f-1645-5bff-9d9d-12a23bede706",
+          "name": "Sand Stone",
+          "faceName": "Sand Stone",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{2}{W}",
+          "manaValue": 3.0,
+          "colors": [
+            "W"
+          ],
+          "colorIdentity": [
+            "W"
+          ],
+          "type": "Instant",
+          "text": "Destroy target blocking or blocked creature. \nYou gain 2 life.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "16",
+          "rarity": "uncommon",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "6658de5c-43cd-4ac1-85b5-1242e75fcf8e",
+            "eggHubFaceUuid": "95e9f553-64ab-4e9c-b640-8fed9718c20d",
+            "eggHubPosition": "117",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/117.jpg"
+          }
+        },
+        {
+          "uuid": "b620b601-75fd-5a5f-ab4e-4a5a6d8ee9f3",
+          "name": "Limb of the Forbidden One",
+          "faceName": "Limb of the Forbidden One",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{B}",
+          "manaValue": 1.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Legendary Creature — God",
+          "text": "",
+          "flavorText": "A forbidden left arm sealed by magic. Whosoever breaks this seal will know infinite power.",
+          "artist": "KONAMI",
+          "number": "1",
+          "rarity": "special",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "01801410-b337-49c0-974f-55218a8515ea",
+            "eggHubFaceUuid": "8419b67c-914a-4a4e-977f-0f4efde7ec27",
+            "eggHubPosition": "118",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/118.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "053f57fa-d96e-5ed6-bfef-6f65a1b65a2f",
+          "name": "Limb of the Forbidden One",
+          "faceName": "Limb of the Forbidden One",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{B}",
+          "manaValue": 1.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Legendary Creature — God",
+          "text": "",
+          "flavorText": "A forbidden right arm sealed by magic. Whosoever breaks this seal will know infinite power.",
+          "artist": "KONAMI",
+          "number": "2",
+          "rarity": "special",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "01801410-b337-49c0-974f-55218a8515ea",
+            "eggHubFaceUuid": "8419b67c-914a-4a4e-977f-0f4efde7ec27",
+            "eggHubPosition": "119",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/119.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "84b73b61-efb9-5333-87d9-a0e097bf811a",
+          "name": "Limb of the Forbidden One",
+          "faceName": "Limb of the Forbidden One",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{B}",
+          "manaValue": 1.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Legendary Creature — God",
+          "text": "",
+          "flavorText": "A forbidden right leg sealed by magic. Whosoever breaks this seal will know infinite power.",
+          "artist": "KONAMI",
+          "number": "3",
+          "rarity": "special",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "01801410-b337-49c0-974f-55218a8515ea",
+            "eggHubFaceUuid": "8419b67c-914a-4a4e-977f-0f4efde7ec27",
+            "eggHubPosition": "120",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/120.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "81a2bf2f-a60a-5600-861a-3161e67c8781",
+          "name": "Limb of the Forbidden One",
+          "faceName": "Limb of the Forbidden One",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "{B}",
+          "manaValue": 1.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Legendary Creature — God",
+          "text": "",
+          "flavorText": "A forbidden left leg sealed by magic. Whosoever breaks this seal will know infinite power.",
+          "artist": "KONAMI",
+          "number": "4",
+          "rarity": "special",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "01801410-b337-49c0-974f-55218a8515ea",
+            "eggHubFaceUuid": "8419b67c-914a-4a4e-977f-0f4efde7ec27",
+            "eggHubPosition": "121",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/121.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "e4c81c23-ca5b-554d-8cba-69edc094e32c",
+          "name": "Wall Illusion",
+          "faceName": "Wall Illusion",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "",
+          "manaValue": 0.0,
+          "colors": [
+            "U"
+          ],
+          "colorIdentity": [
+            "U"
+          ],
+          "type": "Token Creature — Wall Illusion",
+          "text": "Defender",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "1",
+          "rarity": "special",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "976105d0-0bcb-4406-9aad-f0962bd7b43e",
+            "eggHubFaceUuid": "eeb51e48-1a78-43bd-a348-e142e47bc196",
+            "eggHubPosition": "122",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/122.jpg"
+          },
+          "power": "2",
+          "toughness": "4"
+        },
+        {
+          "uuid": "5103a31f-ee2e-5a5b-9ffe-4ba9ebffb58c",
+          "name": "Ogre",
+          "faceName": "Ogre",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "",
+          "manaValue": 0.0,
+          "colors": [],
+          "colorIdentity": [],
+          "type": "Token Artifact Creature — Ogre",
+          "text": "",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "4",
+          "rarity": "special",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "50a24007-fa1c-46b4-813a-441d0e326917",
+            "eggHubFaceUuid": "ba58956c-92d8-423e-a147-abd4b82d964b",
+            "eggHubPosition": "123",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/123.jpg"
+          },
+          "power": "4",
+          "toughness": "4"
+        },
+        {
+          "uuid": "2d7534cc-a37a-52ba-b44e-ed3002dca5c9",
+          "name": "Germ",
+          "faceName": "Germ",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "",
+          "manaValue": 0.0,
+          "colors": [
+            "B"
+          ],
+          "colorIdentity": [
+            "B"
+          ],
+          "type": "Token Creature — Germ",
+          "text": "",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "2",
+          "rarity": "special",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "fde2d765-0cb0-4198-bc76-1a5cd6a531cb",
+            "eggHubFaceUuid": "0a75fba3-d4da-4b09-b14b-1bddadf7fe66",
+            "eggHubPosition": "124",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/124.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        },
+        {
+          "uuid": "534f5cc3-9cbd-5f1b-a7b6-6e067b3c9626",
+          "name": "Devil",
+          "faceName": "Devil",
+          "side": "a",
+          "layout": "normal",
+          "manaCost": "",
+          "manaValue": 0.0,
+          "colors": [
+            "R"
+          ],
+          "colorIdentity": [
+            "R"
+          ],
+          "type": "Token Creature — Devil",
+          "text": "When this creature dies, it deals 1 damage to any target.",
+          "flavorText": "",
+          "artist": "KONAMI",
+          "number": "3",
+          "rarity": "special",
+          "setCode": "LOB",
+          "identifiers": {
+            "eggHubCardUuid": "0b8286fb-4063-4003-8250-64cad1fa6cd9",
+            "eggHubFaceUuid": "7249c2e8-8ded-4c55-9e5e-9990d6352ad8",
+            "eggHubPosition": "125",
+            "eggHubImageUrl": "https://egg-hub/sets/LOB-files/img/125.jpg"
+          },
+          "power": "1",
+          "toughness": "1"
+        }
+      ]
+    }
+  }
+}
