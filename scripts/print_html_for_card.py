@@ -198,6 +198,7 @@ def generateHTML():
 	<script>
 		let card_list_arrayified = [];
 		let specialchars = "";
+        let card = null
 
 		document.addEventListener("DOMContentLoaded", async function () {
 			"""
@@ -221,7 +222,6 @@ def generateHTML():
 			const num = params.get('num');
 			const name = params.get('name');
 
-			let card = null;
 			for (const c of card_list_arrayified)
 			{
 				if (c.card_name == name && c.set == set && c.number == num)
@@ -494,7 +494,9 @@ def generateHTML():
     html_content += """
 
 		function gridifyCard(card_stats, card_text = false, rotate_card = false, designer_notes = true) {
-			card_stats = card;
+			const activeCard = card_stats || card;
+			if (!activeCard) return document.createElement("div");
+			card_stats = activeCard;
 			const card_name = card_stats.card_name;
 
 		"""
