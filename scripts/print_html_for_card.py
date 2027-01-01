@@ -182,7 +182,6 @@ def generateHTML():
 	</div>
 
 	<div id="mse-actions" style="max-width: 1000px; margin: 12px auto 8px; display: flex; justify-content: flex-end; gap: 8px;">
-		<button type="button" id="copy-img-btn">Copy Image</button>
 		<button type="button" id="copy-mse-btn">Copy to MSE</button>
 		<span id="copy-mse-status" style="align-self: center; font-size: 13px;"></span>
 	</div>
@@ -402,23 +401,18 @@ def generateHTML():
 					}
 				});
 			}
-
-			const copyImgBtn = document.getElementById("copy-img-btn");
-			if (copyImgBtn && card) {
-				copyImgBtn.addEventListener("click", async () => {
-					try {
-						await copyCroppedCardImage(0);
-						copyStatus.textContent = "Copied card image!";
-					} catch {
-						copyStatus.textContent = "Image copy failed (CORS/browser restriction).";
-					}
-				});
+            
+            function formatMseNotesForDisplay(card) {
+				const raw = formatMseNotes(card);
+				return raw
+					.replace(/^!tag\u0001/gm, "!tag ")
+					.replace(/\u0001/g, " ");
 			}
 
 			const notesBox = document.getElementById("mse-notes-text");
 			const copyNotesBtn = document.getElementById("copy-notes-btn");
 			if (notesBox && card) {
-				notesBox.value = formatMseNotes(card);
+				notesBox.value = formatMseNotesForDisplay(card);
 			}
 			if (copyNotesBtn && notesBox) {
 				copyNotesBtn.addEventListener("click", async () => {
