@@ -12,7 +12,7 @@
 		<card>
 			<name>Just Desserts</name>
 			<text>Target player loses 2 life for each creature they control.</text>
-			<set rarity="masterpiece" picurl="https://egg-hub/sets/SDK-files/img/0.jpg" num="2">SDK</set>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/0.jpg" num="30">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -28,14 +28,14 @@
 		<card>
 			<name>Lord of D.</name>
 			<text>Dragon creatures you control gain hexproof.</text>
-			<set rarity="masterpiece" picurl="https://egg-hub/sets/SDK-files/img/1.jpg" num="1">SDK</set>
+			<set rarity="rare" picurl="https://egg-hub/sets/SDK-files/img/1.jpg" num="4">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Wizard</type>
+				<type>Creature — Human Wizard</type>
 				<maintype>Creature</maintype>
-				<manacost>1W</manacost>
-				<cmc>2</cmc>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
 				<pt>2/1</pt>
@@ -45,7 +45,7 @@
 		<card>
 			<name>Terra the Terrible</name>
 			<text>Grandeur – Discard another card named Terra the Terrible: Create two 1/1 red devil creature tokens, with &quot;When this creature dies, it deals 1 damage to any target.&quot;</text>
-			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/2.jpg" num="11">SDK</set>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/2.jpg" num="44">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -62,11 +62,11 @@
 		<card>
 			<name>Ryu-Kishin Powered</name>
 			<text></text>
-			<set rarity="masterpiece" picurl="https://egg-hub/sets/SDK-files/img/3.jpg" num="4">SDK</set>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/3.jpg" num="50">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Artifact Creature — Beast</type>
+				<type>Artifact Creature — Demon</type>
 				<maintype>Creature</maintype>
 				<manacost>4</manacost>
 				<cmc>4</cmc>
@@ -76,26 +76,24 @@
 		</card>
 		<card>
 			<name>De-Spell</name>
-			<text>Choose one — 
-• Destroy target creature with flying.
-• Destroy target face-down creature.</text>
-			<set rarity="masterpiece" picurl="https://egg-hub/sets/SDK-files/img/4.jpg" num="3">SDK</set>
+			<text>Counter target noncreature spell.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/4.jpg" num="14">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Sorcery</type>
-				<maintype>Sorcery</maintype>
-				<manacost>1G</manacost>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
 				<cmc>2</cmc>
-				<colors>G</colors>
-				<coloridentity>G</coloridentity>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
 		</card>
 		<card>
 			<name>Two-Pronged Attack</name>
 			<text>Up to two target creatures you control each deal damage equal to their power to another target creature.</text>
-			<set rarity="rare" picurl="https://egg-hub/sets/SDK-files/img/5.jpg" num="12">SDK</set>
+			<set rarity="rare" picurl="https://egg-hub/sets/SDK-files/img/5.jpg" num="45">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -111,7 +109,7 @@
 		<card>
 			<name>Uraby</name>
 			<text>When this creature enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)</text>
-			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/6.jpg" num="13">SDK</set>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/6.jpg" num="46">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -128,7 +126,7 @@
 		<card>
 			<name>Sogen</name>
 			<text>This land enters tapped. When it does, choose a basic land type other than Plains. This land becomes that type in addition to its other types.</text>
-			<set rarity="rare" picurl="https://egg-hub/sets/SDK-files/img/7.jpg" num="14">SDK</set>
+			<set rarity="rare" picurl="https://egg-hub/sets/SDK-files/img/7.jpg" num="51">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -143,7 +141,7 @@
 		<card>
 			<name>Hitotsu-Me Giant</name>
 			<text></text>
-			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/8.jpg" num="10">SDK</set>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/8.jpg" num="39">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -160,7 +158,7 @@
 		<card>
 			<name>Fissure</name>
 			<text>Destroy target creature with the least power or tied for the least power.</text>
-			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/9.jpg" num="9">SDK</set>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/9.jpg" num="38">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -176,7 +174,7 @@
 		<card>
 			<name>Skull Red Bird</name>
 			<text>Flying</text>
-			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/10.jpg" num="8">SDK</set>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/10.jpg" num="36">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -195,7 +193,7 @@
 			<text>Choose one — 
 • Destroy target artifact.
 • Destroy target face-down creature.</text>
-			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/11.jpg" num="7">SDK</set>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/11.jpg" num="35">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -212,7 +210,7 @@
 			<name>Blue-Eyes White Dragon</name>
 			<text>Flying
 Plainscycling {1} ({1}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)</text>
-			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/12.jpg" num="1">SDK</set>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/12.jpg" num="2">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -230,7 +228,7 @@ Plainscycling {1} ({1}, Discard this card: Search your library for a Plains card
 			<name>Hane-Hane</name>
 			<text>When this creature is turned face up, return target creature to its owners hand.
 Morph {1}{U} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
-			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/13.jpg" num="2">SDK</set>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/13.jpg" num="16">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -247,7 +245,7 @@ Morph {1}{U} (You may cast this card face down as a 2/2 creature for {3}. Turn i
 		<card>
 			<name>Dark Energy</name>
 			<text>Target player draws two cards and loses 2 life.</text>
-			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/14.jpg" num="3">SDK</set>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/14.jpg" num="21">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -263,7 +261,7 @@ Morph {1}{U} (You may cast this card face down as a 2/2 creature for {3}. Turn i
 		<card>
 			<name>Dark Hole</name>
 			<text>Destroy all creatures.</text>
-			<set rarity="rare" picurl="https://egg-hub/sets/SDK-files/img/15.jpg" num="4">SDK</set>
+			<set rarity="rare" picurl="https://egg-hub/sets/SDK-files/img/15.jpg" num="22">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -279,7 +277,7 @@ Morph {1}{U} (You may cast this card face down as a 2/2 creature for {3}. Turn i
 		<card>
 			<name>Monster Reborn</name>
 			<text>Put target creature card from a graveyard onto the battlefield under your control.</text>
-			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/16.jpg" num="5">SDK</set>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/16.jpg" num="23">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -296,7 +294,7 @@ Morph {1}{U} (You may cast this card face down as a 2/2 creature for {3}. Turn i
 			<name>Trap Hole</name>
 			<text>If a creature with power 2 or less entered the battlefield under an opponent&apos;s control this turn, you may pay {B} rather than this spell&apos;s mana cost.
 Target creature gets -3/-3.</text>
-			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/17.jpg" num="6">SDK</set>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/17.jpg" num="27">SDK</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -308,6 +306,619 @@ Target creature gets -3/-3.</text>
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Ryu-Kinshin</name>
+			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/18.jpg" num="25">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Demon</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Wicked Worm Beast</name>
+			<text>Ephemeral (At the beginning of your end step, if this creature did not enter this turn, return it to its owner&apos;s hand.)
+Morph {W} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/19.jpg" num="10">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Worm Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Battle Ox</name>
+			<text></text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/20.jpg" num="29">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Minotaur</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Koumori Dragon</name>
+			<text>Flying, haste</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/21.jpg" num="32">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rogue Doll</name>
+			<text></text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/22.jpg" num="9">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Toy</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kojikocy</name>
+			<text>First strike</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/23.jpg" num="31">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Berserker</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Gyakutenno Megami</name>
+			<text>Vigilance
+{3}{U}: Create a 1/1 blue Faerie creature token with flying.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/24.jpg" num="15">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Faerie</type>
+				<maintype>Creature</maintype>
+				<manacost>3UU</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mystic Horserman</name>
+			<text>Rampage 2 (Whenever this creature becomes blocked, it gets +2/+2 until end of turn for each creature blocking it beyond the first.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/25.jpg" num="42">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Centaur Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dark Assailant</name>
+			<text>Flash
+When this creature enters, destroy target creature that was dealt damage this turn.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/26.jpg" num="20">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Assassin</type>
+				<maintype>Creature</maintype>
+				<manacost>1BB</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Master &amp; Expert</name>
+			<text>When this creature enters create a 2/2 green Beast creature token with vigilance.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/27.jpg" num="5">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unknown Warrior of Fiend</name>
+			<text>Menace</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/28.jpg" num="28">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mystic Clown</name>
+			<text>Lifelink</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/29.jpg" num="7">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Clown</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ogre of the Black Shadow</name>
+			<text></text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/30.jpg" num="24">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Ogre</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Invigoration</name>
+			<text>Enchant creature
+If you control a Forest, rather than pay this spell&apos;s mana cost, you may have an opponent gain 4 life.
+Enchanted creature gets +4/+4.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/31.jpg" num="40">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Ookazi</name>
+			<text>Destroy target land. This spell deals 2 damage to that land&apos;s controller.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/SDK-files/img/32.jpg" num="33">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2RR</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Swordstalker</name>
+			<text>Flying
+Whenever a creature dies, put a +1/+1 counter on this creature.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/33.jpg" num="26">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Demon Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3BB</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ancient Telescope</name>
+			<text>{1}, {T}: Look at the top card of target player&apos;s library, you may put it on the bottom of that player&apos;s library.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/34.jpg" num="47">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Reinforcements</name>
+			<text>Target creature gets +1/+0 and gains first strike until end of turn.
+Spellmorph {R} (You may cast this card face down as a 2/2 creature for {3}. Cast it any time for its spellmorph cost.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/35.jpg" num="34">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Pale Beast</name>
+			<text></text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/36.jpg" num="8">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rude Kaiser</name>
+			<text>Flash</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/37.jpg" num="43">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Berzerker</type>
+				<maintype>Creature</maintype>
+				<manacost>4GG</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Judge Man</name>
+			<text>When this creature attacks tap target creature you don&apos;t control.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/38.jpg" num="3">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Giant Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>3WW</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>5/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Flute of Summoning Dragon</name>
+			<text>Equipped Creature has &quot;When this creature attacks you may put a creature from your hand onto the battlefield.&quot;
+Equip {4}
+Equip Wizard {2}</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/SDK-files/img/39.jpg" num="49">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Castle Walls</name>
+			<text>Target creature gets +0/+2 and gains defender until the beginning of your next end step.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/40.jpg" num="11">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Trap Master</name>
+			<text>When this creature is turned face up you may destroy target artifact.
+Morph {1}{R} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/41.jpg" num="37">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Goblin Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mysterious Puppeteer</name>
+			<text>Whenever a creature enters, gain 1 life.
+Morph {W} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/42.jpg" num="6">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Destroyer Golem</name>
+			<text>This creature doesn&apos;t untap during your untap step.
+Whenever an artifact enters, you may untap this creature.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/43.jpg" num="48">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Golem</type>
+				<maintype>Creature</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Reverse Trap</name>
+			<text>Until end of turn, switch the power and toughness of each creature.
+Spellmorph {U}{R} (You may cast this card face down as a 2/2 creature for {3}. Cast it any time for its spellmorph cost.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/44.jpg" num="18">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Ultimate Offering</name>
+			<text>Pay 5 life: Untap target land.</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/SDK-files/img/45.jpg" num="1">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>D. Human</name>
+			<text>Other Merfolk you control have hexproof.</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/46.jpg" num="12">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Merfolk</type>
+				<maintype>Creature</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>0/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Inexperienced Spy</name>
+			<text>Look at target player&apos;s hand.
+Draw a card.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/47.jpg" num="17">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Dark Titan of Terror</name>
+			<text>Vigilance</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/48.jpg" num="13">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>La Jinn the Mystical Genie of the Lamp</name>
+			<text>At the beginning of your upkeep, target non-Wall creature an opponent controls gains forestwalk until your next upkeep. (This creature can&apos;t be blocked as long as defending player controls a target non-Wall creature an opponent controls gains forest.)</text>
+			<set rarity="uncommon" picurl="https://egg-hub/sets/SDK-files/img/49.jpg" num="41">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Djinn</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Seto Kaiba</name>
+			<text>[+2]: Each player mills 3 cards.
+[-5]: You gain of control target creature.
+[-8]: You get an emblem with &quot;Counter each spell your opponents cast, unless they pay {1} for each card in your hand.&quot;</text>
+			<set rarity="rare" picurl="https://egg-hub/sets/SDK-files/img/50.jpg" num="19">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Seto</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>1UU</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<loyalty>2</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Devil SDK</name>
+			<text>When this creature dies, it deals 1 damage to any target.</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/51.jpg" num="2">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Devil</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Beast SDK</name>
+			<text>Vigilance</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/52.jpg" num="3">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Faerie SDK</name>
+			<text>Flying</text>
+			<set rarity="common" picurl="https://egg-hub/sets/SDK-files/img/53.jpg" num="1">SDK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Faerie</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
 		</card>
 	</cards>
 </cockatrice_carddatabase>

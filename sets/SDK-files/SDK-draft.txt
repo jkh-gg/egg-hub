@@ -2,20 +2,20 @@
 	[
 		{
 			"name": "Just Desserts",
-			"rarity": "special",
+			"rarity": "uncommon",
 			"mana_cost": "{1}{R}{R}",
 			"type": "Sorcery",
-			"collector_number": "2",
+			"collector_number": "30",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/0.jpg"
 			}
 		},
 		{
 			"name": "Lord of D.",
-			"rarity": "special",
-			"mana_cost": "{1}{W}",
-			"type": "Creature — Wizard",
-			"collector_number": "1",
+			"rarity": "rare",
+			"mana_cost": "{W}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "4",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/1.jpg"
 			}
@@ -25,27 +25,27 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{G}",
 			"type": "Legendary Creature — Beast",
-			"collector_number": "11",
+			"collector_number": "44",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/2.jpg"
 			}
 		},
 		{
 			"name": "Ryu-Kishin Powered",
-			"rarity": "special",
+			"rarity": "uncommon",
 			"mana_cost": "{4}",
-			"type": "Artifact Creature — Beast",
-			"collector_number": "4",
+			"type": "Artifact Creature — Demon",
+			"collector_number": "50",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/3.jpg"
 			}
 		},
 		{
 			"name": "De-Spell",
-			"rarity": "special",
-			"mana_cost": "{1}{G}",
-			"type": "Sorcery",
-			"collector_number": "3",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "14",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/4.jpg"
 			}
@@ -55,7 +55,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{G}{G}",
 			"type": "Sorcery",
-			"collector_number": "12",
+			"collector_number": "45",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/5.jpg"
 			}
@@ -65,7 +65,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Dinosaur",
-			"collector_number": "13",
+			"collector_number": "46",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/6.jpg"
 			}
@@ -75,7 +75,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land — Plains",
-			"collector_number": "14",
+			"collector_number": "51",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/7.jpg"
 			}
@@ -85,7 +85,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Giant",
-			"collector_number": "10",
+			"collector_number": "39",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/8.jpg"
 			}
@@ -95,7 +95,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{G}",
 			"type": "Instant",
-			"collector_number": "9",
+			"collector_number": "38",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/9.jpg"
 			}
@@ -105,7 +105,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Creature",
-			"collector_number": "8",
+			"collector_number": "36",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/10.jpg"
 			}
@@ -115,7 +115,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{R}",
 			"type": "Sorcery",
-			"collector_number": "7",
+			"collector_number": "35",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/11.jpg"
 			}
@@ -125,7 +125,7 @@
 			"rarity": "common",
 			"mana_cost": "{5}{W}{W}",
 			"type": "Creature — Dragon",
-			"collector_number": "1",
+			"collector_number": "2",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/12.jpg"
 			}
@@ -135,7 +135,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{U}",
 			"type": "Creature — Beast",
-			"collector_number": "2",
+			"collector_number": "16",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/13.jpg"
 			}
@@ -145,7 +145,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{B}{B}",
 			"type": "Sorcery",
-			"collector_number": "3",
+			"collector_number": "21",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/14.jpg"
 			}
@@ -155,7 +155,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{B}{B}",
 			"type": "Sorcery",
-			"collector_number": "4",
+			"collector_number": "22",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/15.jpg"
 			}
@@ -165,7 +165,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{B}",
 			"type": "Sorcery",
-			"collector_number": "5",
+			"collector_number": "23",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/16.jpg"
 			}
@@ -175,27 +175,424 @@
 			"rarity": "common",
 			"mana_cost": "{3}{B}",
 			"type": "Instant — Trap",
-			"collector_number": "6",
+			"collector_number": "27",
 			"image_uris": {
 				"en": "https://egg-hub/sets/SDK-files/img/17.jpg"
+			}
+		},
+		{
+			"name": "Ryu-Kinshin",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Creature — Demon",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/18.jpg"
+			}
+		},
+		{
+			"name": "The Wicked Worm Beast",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "Creature — Worm Beast",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/19.jpg"
+			}
+		},
+		{
+			"name": "Battle Ox",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Minotaur",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/20.jpg"
+			}
+		},
+		{
+			"name": "Koumori Dragon",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Dragon",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/21.jpg"
+			}
+		},
+		{
+			"name": "Rogue Doll",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Artifact Creature — Toy",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/22.jpg"
+			}
+		},
+		{
+			"name": "Kojikocy",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Human Berserker",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/23.jpg"
+			}
+		},
+		{
+			"name": "Gyakutenno Megami",
+			"rarity": "common",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Legendary Creature — Faerie",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/24.jpg"
+			}
+		},
+		{
+			"name": "Mystic Horserman",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Creature — Centaur Warrior",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/25.jpg"
+			}
+		},
+		{
+			"name": "Dark Assailant",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Creature — Assassin",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/26.jpg"
+			}
+		},
+		{
+			"name": "Master & Expert",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Human Warrior",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/27.jpg"
+			}
+		},
+		{
+			"name": "Unknown Warrior of Fiend",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Zombie Warrior",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/28.jpg"
+			}
+		},
+		{
+			"name": "Mystic Clown",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Clown",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/29.jpg"
+			}
+		},
+		{
+			"name": "Ogre of the Black Shadow",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Ogre",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/30.jpg"
+			}
+		},
+		{
+			"name": "Invigoration",
+			"rarity": "common",
+			"mana_cost": "{3}{G}",
+			"type": "Enchantment — Aura",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/31.jpg"
+			}
+		},
+		{
+			"name": "Ookazi",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Sorcery",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/32.jpg"
+			}
+		},
+		{
+			"name": "Swordstalker",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Creature — Demon Warrior",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/33.jpg"
+			}
+		},
+		{
+			"name": "Ancient Telescope",
+			"rarity": "uncommon",
+			"mana_cost": "{2}",
+			"type": "Artifact",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/34.jpg"
+			}
+		},
+		{
+			"name": "Reinforcements",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Instant",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/35.jpg"
+			}
+		},
+		{
+			"name": "Pale Beast",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Creature — Beast",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/36.jpg"
+			}
+		},
+		{
+			"name": "Rude Kaiser",
+			"rarity": "common",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Creature — Lizard Berzerker",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/37.jpg"
+			}
+		},
+		{
+			"name": "Judge Man",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Creature — Giant Advisor",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/38.jpg"
+			}
+		},
+		{
+			"name": "The Flute of Summoning Dragon",
+			"rarity": "rare",
+			"mana_cost": "{3}",
+			"type": "Artifact — Equipment",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/39.jpg"
+			}
+		},
+		{
+			"name": "Castle Walls",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Instant",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/40.jpg"
+			}
+		},
+		{
+			"name": "Trap Master",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Creature — Goblin Artificer",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/41.jpg"
+			}
+		},
+		{
+			"name": "Mysterious Puppeteer",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Human Cleric",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/42.jpg"
+			}
+		},
+		{
+			"name": "Destroyer Golem",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Artifact Creature — Golem",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/43.jpg"
+			}
+		},
+		{
+			"name": "Reverse Trap",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Instant",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/44.jpg"
+			}
+		},
+		{
+			"name": "Ultimate Offering",
+			"rarity": "rare",
+			"mana_cost": "{3}",
+			"type": "Enchantment",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/45.jpg"
+			}
+		},
+		{
+			"name": "D. Human",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "Creature — Human Merfolk",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/46.jpg"
+			}
+		},
+		{
+			"name": "The Inexperienced Spy",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Sorcery",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/47.jpg"
+			}
+		},
+		{
+			"name": "Dark Titan of Terror",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Enchantment Creature — Horror",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/48.jpg"
+			}
+		},
+		{
+			"name": "La Jinn the Mystical Genie of the Lamp",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Djinn",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/49.jpg"
+			}
+		},
+		{
+			"name": "Seto Kaiba",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Legendary Planeswalker — Seto",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/50.jpg"
+			}
+		},
+		{
+			"name": "Devil",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Devil",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/51.jpg"
+			}
+		},
+		{
+			"name": "Beast",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Beast",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/52.jpg"
+			}
+		},
+		{
+			"name": "Faerie",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Faerie",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://egg-hub/sets/SDK-files/img/53.jpg"
 			}
 		}
 	]
 
 [rare(1)]
+	5 Lord of D.
 	5 Two-Pronged Attack
 	5 Sogen
 	5 Dark Hole
+	5 Ookazi
+	5 The Flute of Summoning Dragon
+	5 Ultimate Offering
+	5 Seto Kaiba
 [uncommon(3)]
+	5 Just Desserts
 	5 Terra the Terrible
+	5 Ryu-Kishin Powered
 	5 Fissure
 	5 Remove Trap
 	5 Hane-Hane
 	5 Dark Energy
+	5 The Wicked Worm Beast
+	5 Kojikocy
+	5 Dark Assailant
+	5 Swordstalker
+	5 Ancient Telescope
+	5 Judge Man
+	5 Mysterious Puppeteer
+	5 Destroyer Golem
+	5 Reverse Trap
+	5 D. Human
+	5 La Jinn the Mystical Genie of the Lamp
 [common(10)]
+	5 De-Spell
 	5 Uraby
 	5 Hitotsu-Me Giant
 	5 Skull Red Bird
 	5 Blue-Eyes White Dragon
 	5 Monster Reborn
 	5 Trap Hole
+	5 Ryu-Kinshin
+	5 Battle Ox
+	5 Koumori Dragon
+	5 Rogue Doll
+	5 Gyakutenno Megami
+	5 Mystic Horserman
+	5 Master & Expert
+	5 Unknown Warrior of Fiend
+	5 Mystic Clown
+	5 Ogre of the Black Shadow
+	5 Invigoration
+	5 Reinforcements
+	5 Pale Beast
+	5 Rude Kaiser
+	5 Castle Walls
+	5 Trap Master
+	5 The Inexperienced Spy
+	5 Dark Titan of Terror

@@ -1,4 +1,66 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+Ryu-Kinshin added.
+The Wicked Worm Beast added.
+Battle Ox added.
+Koumori Dragon added.
+Rogue Doll added.
+Kojikocy added.
+Gyakutenno Megami added.
+Mystic Horserman added.
+Dark Assailant added.
+Master & Expert added.
+Unknown Warrior of Fiend added.
+Mystic Clown added.
+Ogre of the Black Shadow added.
+Invigoration added.
+Ookazi added.
+Swordstalker added.
+Ancient Telescope added.
+Reinforcements added.
+Pale Beast added.
+Rude Kaiser added.
+Judge Man added.
+The Flute of Summoning Dragon added.
+Castle Walls added.
+Trap Master added.
+Mysterious Puppeteer added.
+Destroyer Golem added.
+Reverse Trap added.
+Ultimate Offering added.
+D. Human added.
+The Inexperienced Spy added.
+Dark Titan of Terror added.
+La Jinn the Mystical Genie of the Lamp added.
+Seto Kaiba added.
+Devil added.
+Beast added.
+Faerie added.
+
+
+Just Desserts
+
+Lord of D.
+type: Creature — Wizard => Creature — Human Wizard
+cost: {1}{W} => {W}
+
+Ryu-Kishin Powered
+type: Artifact Creature — Beast => Artifact Creature — Demon
+
+De-Spell
+type: Sorcery => Instant
+cost: {1}{G} => {1}{U}
+rules_text: Choose one — 
+• Destroy target creature with flying.
+• Destroy target face-down creature. => Counter target noncreature spell.
+
+Blue-Eyes White Dragon
+flavor_text: [i]This legendary dragon is a powerful engine of destruction. Virtually invincible, very few have faced this awesome creature and lived to tell the tale.[/i] => [i][/i]
+artist: KONAMI => Illus. Kazuki Takahashi
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.

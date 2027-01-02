@@ -166,6 +166,9 @@ def register_and_validate_sets(
     conflicts: list[str] = []
     printing_map: dict[tuple[str, int], dict[str, Any]] = {}
 
+    # Collect current-build snapshots per (card_uuid, set_code)
+    current_set_snapshots: dict[tuple[str, str], tuple[str, dict[str, Any]]] = {}
+
     for set_code, raw in set_payloads:
         if raw.get("hidden"):
             continue
@@ -193,10 +196,7 @@ def register_and_validate_sets(
                     "layout_family": id_key[1],
                     "identity_key": [id_key[0], id_key[1]],
                     "faces": {
-                        "front": {
-                            "uuid": front_uuid,
-                            "name": raw_name,
-                        },
+                        "front": {"uuid": front_uuid, "name": raw_name},
                         **(
                             {
                                 "back": {
@@ -209,13 +209,12 @@ def register_and_validate_sets(
                         ),
                     },
                     "canonical": snapshot,
+                    "set_snapshots": {set_code: snapshot},
                     "first_seen_set": set_code,
                     "seen_in_sets": [set_code],
                 }
             else:
                 entry = cards_by_uuid[card_uuid]
-                entry.setdefault("identity_key", [id_key[0], id_key[1]])
-                entry.setdefault("layout_family", id_key[1])
                 faces = entry.setdefault("faces", {})
                 if "front" not in faces:
                     faces["front"] = {"uuid": str(uuid.uuid4()), "name": raw_name}
@@ -231,36 +230,58 @@ def register_and_validate_sets(
                 else:
                     back_uuid = None
 
-                canonical = entry.setdefault("canonical", {})
-                first_set = (
-                    entry.get("first_seen_set")
-                    or (entry.get("seen_in_sets") or [set_code])[0]
-                )
-
-                fields_to_compare = list(FACE1_SHARED_FIELDS)
-                if has_back or any(k in canonical for k in FACE2_SHARED_FIELDS):
-                    fields_to_compare.extend(FACE2_SHARED_FIELDS)
-
-                for field in fields_to_compare:
-                    expected = canonical.get(field, "")
-                    actual = snapshot.get(field, "")
-                    if normalize_text(expected) != normalize_text(actual):
-                        conflicts.append(
-                            f"Conflict on '{display_name}' ({id_key[1]}) between set "
-                            f"{first_set} and set {set_code}, field '{field}': "
-                            f"{expected!r} vs {actual!r}"
-                        )
-
                 seen = entry.setdefault("seen_in_sets", [])
                 if set_code not in seen:
                     seen.append(set_code)
 
+            current_set_snapshots[(card_uuid, set_code)] = (display_name, snapshot)
             printing_map[(set_code, idx)] = {
                 "card_uuid": card_uuid,
                 "front_face_uuid": front_uuid,
                 "back_face_uuid": back_uuid,
                 "identity_key": [id_key[0], id_key[1]],
             }
+
+    # Compare only across different sets present in this build
+    by_uuid_sets: dict[str, list[tuple[str, str, dict[str, Any]]]] = {}
+    for (card_uuid, set_code), (
+        display_name,
+        snapshot,
+    ) in current_set_snapshots.items():
+        by_uuid_sets.setdefault(card_uuid, []).append(
+            (set_code, display_name, snapshot)
+        )
+
+    for card_uuid, set_entries in by_uuid_sets.items():
+        entry = cards_by_uuid[card_uuid]
+        set_snapshots = entry.setdefault("set_snapshots", {})
+        for set_code, _, snapshot in set_entries:
+            set_snapshots[set_code] = snapshot
+
+        if len(set_entries) > 1:
+            base_set, display_name, base_snap = set_entries[0]
+            for other_set, _, other_snap in set_entries[1:]:
+                if other_set == base_set:
+                    continue
+                all_fields = list(FACE1_SHARED_FIELDS)
+                if any(k in base_snap or k in other_snap for k in FACE2_SHARED_FIELDS):
+                    all_fields.extend(FACE2_SHARED_FIELDS)
+                for field in all_fields:
+                    expected = base_snap.get(field, "")
+                    actual = other_snap.get(field, "")
+                    if normalize_text(expected) != normalize_text(actual):
+                        conflicts.append(
+                            f"Conflict on '{display_name}' ({entry.get('layout_family', 'normal')}) "
+                            f"between set {base_set} and set {other_set}, field '{field}': "
+                            f"{expected!r} vs {actual!r}"
+                        )
+
+        # Keep canonical synced to first_seen_set if present, else first seen snapshot
+        first_set = entry.get("first_seen_set")
+        if first_set in set_snapshots:
+            entry["canonical"] = set_snapshots[first_set]
+        elif set_entries:
+            entry["canonical"] = set_entries[0][2]
 
     if conflicts:
         raise CardIdentityConflictError("\n".join(conflicts))

@@ -31,7 +31,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{6}",
+                    "type": "Artifact",
+                    "rules_text": "When this artifact enters or is turned face-up, exile target Dragon until this artifact leaves the battlefield. \nMorph {2} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            }
         },
         "fcaa4c6f-d2ca-406c-bba5-47be629fdb0a": {
             "uuid": "fcaa4c6f-d2ca-406c-bba5-47be629fdb0a",
@@ -64,7 +78,33 @@
             "seen_in_sets": [
                 "LOB",
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{B}",
+                    "type": "Instant — Trap",
+                    "rules_text": "If a creature with power 2 or less entered the battlefield under an opponent's control this turn, you may pay {B} rather than this spell's mana cost.\nTarget creature gets -3/-3.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                },
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{3}{B}",
+                    "type": "Instant — Trap",
+                    "rules_text": "If a creature with power 2 or less entered the battlefield under an opponent's control this turn, you may pay {B} rather than this spell's mana cost.\nTarget creature gets -3/-3.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "d67bc087-273d-4470-9725-a4a927b1c066": {
             "uuid": "d67bc087-273d-4470-9725-a4a927b1c066",
@@ -97,7 +137,33 @@
             "seen_in_sets": [
                 "LOB",
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{G}{G}",
+                    "type": "Sorcery",
+                    "rules_text": "Up to two target creatures you control each deal damage equal to their power to another target creature.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                },
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{2}{G}{G}",
+                    "type": "Sorcery",
+                    "rules_text": "Up to two target creatures you control each deal damage equal to their power to another target creature.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "e5bc151f-2e28-4624-85a7-1a1561eab458": {
             "uuid": "e5bc151f-2e28-4624-85a7-1a1561eab458",
@@ -129,7 +195,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{G}",
+                    "type": "Artifact",
+                    "rules_text": "Equipped creature has trample.\nWhenever equipped creature attacks put a +1/+1 counter on it.\nEquip non-Human {3}",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "ba75e202-fa48-41a6-a419-d2ebccc48280": {
             "uuid": "ba75e202-fa48-41a6-a419-d2ebccc48280",
@@ -161,7 +241,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{4}",
+                    "type": "Artifact — Book",
+                    "rules_text": "{5}, {T}: Draw a card. This ability costs {2} less to activate if you control a wizard.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            }
         },
         "d436b933-0fa2-4686-bf21-83d39878a773": {
             "uuid": "d436b933-0fa2-4686-bf21-83d39878a773",
@@ -194,7 +288,33 @@
             "seen_in_sets": [
                 "LOB",
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{B}{B}",
+                    "type": "Sorcery",
+                    "rules_text": "Target player draws two cards and loses 2 life.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                },
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{B}{B}",
+                    "type": "Sorcery",
+                    "rules_text": "Target player draws two cards and loses 2 life.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "baf99059-fd8e-4262-8d43-7fe24fe781b7": {
             "uuid": "baf99059-fd8e-4262-8d43-7fe24fe781b7",
@@ -227,7 +347,33 @@
             "seen_in_sets": [
                 "LOB",
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{B}{B}",
+                    "type": "Sorcery",
+                    "rules_text": "Destroy all creatures.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                },
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{2}{B}{B}",
+                    "type": "Sorcery",
+                    "rules_text": "Destroy all creatures.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "1ef01875-6cf6-4c9e-9d97-193b3f6dfe5d": {
             "uuid": "1ef01875-6cf6-4c9e-9d97-193b3f6dfe5d",
@@ -259,7 +405,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}",
+                    "type": "Artifact — Treasure",
+                    "rules_text": "{T}, Sacrifice this artifact: Target creature gets +2/+0 until end of turn.\n{T}, Sacrifice this artifact: Add one mana of any color.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            }
         },
         "6e0ba7fa-5b21-4345-9f19-7548f2840b85": {
             "uuid": "6e0ba7fa-5b21-4345-9f19-7548f2840b85",
@@ -291,7 +451,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{W}{U}",
+                    "type": "Artifact — Equipment",
+                    "rules_text": "Equipped creature has vigilance.\nWhenever equipped creature attacks, tap target creature and put a stun counter on it.\nEquip {2}",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "WU",
+                    "color_identity": "WU",
+                    "rules_text3": ""
+                }
+            }
         },
         "a31a55c3-8711-4d7c-94c6-710b95169ae9": {
             "uuid": "a31a55c3-8711-4d7c-94c6-710b95169ae9",
@@ -323,7 +497,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{R}",
+                    "type": "Sorcery",
+                    "rules_text": "This spell deals 3 damage to each opponent.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "07cd81b5-d4cd-47bf-85c5-a4b45918bee7": {
             "uuid": "07cd81b5-d4cd-47bf-85c5-a4b45918bee7",
@@ -356,7 +544,33 @@
             "seen_in_sets": [
                 "LOB",
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{G}",
+                    "type": "Instant",
+                    "rules_text": "Destroy target creature with the least power or tied for the least power.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                },
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{1}{G}",
+                    "type": "Instant",
+                    "rules_text": "Destroy target creature with the least power or tied for the least power.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "4bb4d457-f0e2-4729-bbde-ae9109e2b005": {
             "uuid": "4bb4d457-f0e2-4729-bbde-ae9109e2b005",
@@ -388,7 +602,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{U}",
+                    "type": "Enchantment — Aura",
+                    "rules_text": "Enchant creature\nEnchanted creature loses all abilities and is a blue Bird creature with flying and base power and toughness 1/1. [i](It loses all other colors, card types, and creature types.)[/i]",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "8e5e328c-a593-4c06-b6ae-3dbb9aa4d5a4": {
             "uuid": "8e5e328c-a593-4c06-b6ae-3dbb9aa4d5a4",
@@ -420,7 +648,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "",
+                    "type": "Land — Forest",
+                    "rules_text": "This land enters tapped. When it does, choose a basic land type other than Forest. This land becomes that type in addition to its other types.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "15ec9542-0f4a-4095-9487-b37185a459f3": {
             "uuid": "15ec9542-0f4a-4095-9487-b37185a459f3",
@@ -452,7 +694,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{U}",
+                    "type": "Instant",
+                    "rules_text": "Target creature gets -2/-0 until end of turn.\nDraw a card.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "7990669c-8e08-4635-b304-6faef512052e": {
             "uuid": "7990669c-8e08-4635-b304-6faef512052e",
@@ -484,7 +740,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{B}",
+                    "type": "Sorcery",
+                    "rules_text": "Return target creature from your graveyard to your hand.\nExile target card from a graveyard.\nSpellmorph {1}{B} [i](You may cast this card face down as a 2/2 creature for {3}. Cast it any time for its spellmorph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "8080b3a4-ace9-4eef-b72f-155d4d4d0266": {
             "uuid": "8080b3a4-ace9-4eef-b72f-155d4d4d0266",
@@ -516,7 +786,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{R}{R}",
+                    "type": "Instant",
+                    "rules_text": "Deal 3 damage to each creature.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "18cca34a-0cf6-4ce7-885e-b984b4f8e3de": {
             "uuid": "18cca34a-0cf6-4ce7-885e-b984b4f8e3de",
@@ -548,7 +832,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}",
+                    "type": "Artifact — Equipment",
+                    "rules_text": "Equipped creature has “{T}: This creature deals 2 damage to any target.”\nEquip {4}",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            }
         },
         "f61b3b75-c5ed-4a27-8569-f4ee8b33811f": {
             "uuid": "f61b3b75-c5ed-4a27-8569-f4ee8b33811f",
@@ -580,7 +878,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}",
+                    "type": "Legendary Artifact — Equipment",
+                    "rules_text": "Equipped creature gets +3/+3.\nEquip {3}\nEquip Warrior {2}",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            }
         },
         "ec8abdd4-5342-47d0-b93f-fbe77de68bf0": {
             "uuid": "ec8abdd4-5342-47d0-b93f-fbe77de68bf0",
@@ -613,7 +925,33 @@
             "seen_in_sets": [
                 "LOB",
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{B}",
+                    "type": "Sorcery",
+                    "rules_text": "Put target creature card from a graveyard onto the battlefield under your control.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                },
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{3}{B}",
+                    "type": "Sorcery",
+                    "rules_text": "Put target creature card from a graveyard onto the battlefield under your control.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "09a274f0-2d19-4522-9db9-5cb93e8a73d5": {
             "uuid": "09a274f0-2d19-4522-9db9-5cb93e8a73d5",
@@ -645,7 +983,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "",
+                    "type": "Land — Mountain",
+                    "rules_text": "This land enters tapped. When it does, choose a basic land type other than Mountain. This land becomes that type in addition to its other types.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "e445a776-50d6-4965-93dd-6523295fc8e7": {
             "uuid": "e445a776-50d6-4965-93dd-6523295fc8e7",
@@ -677,7 +1029,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}",
+                    "type": "Sorcery",
+                    "rules_text": "Add {W}{U}{B}{R}{G}. Use this mana only to cast Fusions or activate the ability of Fusions.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "WUBRG",
+                    "rules_text3": ""
+                }
+            }
         },
         "f7066c41-dfeb-417a-836a-6bff953df3f2": {
             "uuid": "f7066c41-dfeb-417a-836a-6bff953df3f2",
@@ -709,7 +1075,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{U}",
+                    "type": "Legendary Instant",
+                    "rules_text": "[i](You may cast a legendary instant only if you control a legendary creature or planeswalker.)[/i]\nDraw 2 Cards.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "d41dccac-33c8-4f09-9269-80cc7adf06d6": {
             "uuid": "d41dccac-33c8-4f09-9269-80cc7adf06d6",
@@ -741,7 +1121,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{W}{W}",
+                    "type": "Enchantment",
+                    "rules_text": "Creatures you control get +1/+1.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "7b1e7867-f237-47d0-a478-9d11517e3d36": {
             "uuid": "7b1e7867-f237-47d0-a478-9d11517e3d36",
@@ -773,7 +1167,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{4}{W}{W}{W}",
+                    "type": "Sorcery",
+                    "rules_text": "Destroy all creatures target player controls.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "ea1bc87f-d430-436c-8b53-da5f71d960ed": {
             "uuid": "ea1bc87f-d430-436c-8b53-da5f71d960ed",
@@ -805,7 +1213,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{R}",
+                    "type": "Instant",
+                    "rules_text": "Target creature gets +2/+0 and gains haste until end of turn.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "c181027a-23f5-454f-8520-78cecaff783f": {
             "uuid": "c181027a-23f5-454f-8520-78cecaff783f",
@@ -837,7 +1259,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{R}",
+                    "type": "Instant",
+                    "rules_text": "Choose one — \n• Counter target blue spell.\n• Return target Island to its owner's hand.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "831a7943-3da1-435b-8fdf-fa6b12a97faf": {
             "uuid": "831a7943-3da1-435b-8fdf-fa6b12a97faf",
@@ -870,7 +1306,33 @@
             "seen_in_sets": [
                 "LOB",
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{R}",
+                    "type": "Sorcery",
+                    "rules_text": "Choose one — \n• Destroy target artifact.\n• Destroy target face-down creature.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                },
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{2}{R}",
+                    "type": "Sorcery",
+                    "rules_text": "Choose one — \n• Destroy target artifact.\n• Destroy target face-down creature.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "4513ade4-9019-4c74-a8d5-795d89692e02": {
             "uuid": "4513ade4-9019-4c74-a8d5-795d89692e02",
@@ -902,7 +1364,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}",
+                    "type": "Artifact — Equipment",
+                    "rules_text": "Equipped creature gets +1/+1 and has reach.\nEquip {2}",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            }
         },
         "bb39c6bb-7f60-4feb-8e29-c6fd45e07d2c": {
             "uuid": "bb39c6bb-7f60-4feb-8e29-c6fd45e07d2c",
@@ -935,7 +1411,33 @@
             "seen_in_sets": [
                 "LOB",
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "",
+                    "type": "Land — Plains",
+                    "rules_text": "This land enters tapped. When it does, choose a basic land type other than Plains. This land becomes that type in addition to its other types.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                },
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "",
+                    "type": "Land — Plains",
+                    "rules_text": "This land enters tapped. When it does, choose a basic land type other than Plains. This land becomes that type in addition to its other types.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "b4300c68-b4f0-45fb-bad3-f06f25807f12": {
             "uuid": "b4300c68-b4f0-45fb-bad3-f06f25807f12",
@@ -967,7 +1469,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{R}",
+                    "type": "Instant",
+                    "rules_text": "This spell deals 2 damage to any target.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "42bf0673-3ecc-4261-a709-dc4d513ba228": {
             "uuid": "42bf0673-3ecc-4261-a709-dc4d513ba228",
@@ -999,7 +1515,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{U}",
+                    "type": "Sorcery",
+                    "rules_text": "Tap target creature and goad it. [i](Until your next turn, that creature attacks each combat if able and attacks a player other than you if able.)[/i]",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "b6c2f1ea-651b-4762-bcac-46325568760f": {
             "uuid": "b6c2f1ea-651b-4762-bcac-46325568760f",
@@ -1031,7 +1561,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{W}",
+                    "type": "Enchantment — Saga",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "b0921ab2-3aaa-4f0e-b49c-c2155ff9db15": {
             "uuid": "b0921ab2-3aaa-4f0e-b49c-c2155ff9db15",
@@ -1063,7 +1607,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "",
+                    "type": "Land — Island",
+                    "rules_text": "This land enters tapped. When it does, choose a basic land type other than Island. This land becomes that type in addition to its other types.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "8c516509-5bef-4477-9d52-c4d674570c9c": {
             "uuid": "8c516509-5bef-4477-9d52-c4d674570c9c",
@@ -1095,7 +1653,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{G}{U}",
+                    "type": "Enchantment — Aura",
+                    "rules_text": "Enchant land\nEnchanted land has “{2}{G}{U}, {T}: Create two 1/1 black Germ tokens.”",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "UG",
+                    "color_identity": "UG",
+                    "rules_text3": ""
+                }
+            }
         },
         "d2c2c363-209b-4f9a-ba86-91afeb0c70ae": {
             "uuid": "d2c2c363-209b-4f9a-ba86-91afeb0c70ae",
@@ -1127,7 +1699,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "",
+                    "type": "Land",
+                    "rules_text": "{T}: Add {C}.\n{T}, Sacrifice this land: Destroy target nonbasic land.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            }
         },
         "2e81b242-4297-410c-b893-0dd72ee921a2": {
             "uuid": "2e81b242-4297-410c-b893-0dd72ee921a2",
@@ -1159,7 +1745,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "",
+                    "type": "Land — Swamp",
+                    "rules_text": "This land enters tapped. When it does, choose a basic land type other than Swamp. This land becomes that type in addition to its other types.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "3359bc61-6c25-4c86-b23c-4eb1b9e30a10": {
             "uuid": "3359bc61-6c25-4c86-b23c-4eb1b9e30a10",
@@ -1191,7 +1791,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{U}{B}",
+                    "type": "Enchantment",
+                    "rules_text": "{T}, Exile a creature card from your graveyard: Surveil 2. [i](Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)[/i]",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "UB",
+                    "color_identity": "UB",
+                    "rules_text3": ""
+                }
+            }
         },
         "4abc3898-69b7-4545-a3be-05f5c1201225": {
             "uuid": "4abc3898-69b7-4545-a3be-05f5c1201225",
@@ -1223,7 +1837,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{U}",
+                    "type": "Instant",
+                    "rules_text": "Counter target spell unless its controller pays {2}.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "f84a60e5-7675-400c-887f-378b4dac7a6b": {
             "uuid": "f84a60e5-7675-400c-887f-378b4dac7a6b",
@@ -1255,7 +1883,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{G}",
+                    "type": "Instant",
+                    "rules_text": "Target creature gets +3/+3 until end of turn.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "af1ddbaa-279e-4db1-a06e-738be4d9435d": {
             "uuid": "af1ddbaa-279e-4db1-a06e-738be4d9435d",
@@ -1287,7 +1929,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{B}",
+                    "type": "Sorcery",
+                    "rules_text": "Destroy target nonblack creature.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "7a05c23d-564d-4a6c-b89c-f4c5ae7ef55b": {
             "uuid": "7a05c23d-564d-4a6c-b89c-f4c5ae7ef55b",
@@ -1319,7 +1975,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}",
+                    "type": "Artifact — Equipment",
+                    "rules_text": "Equipped creature gets +2/+2.\nEquip {2} [i]({2}: Attach to target creature you control. Equip only as a sorcery.)[/i]",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            }
         },
         "3560ca7d-245c-4aad-bd47-3b05d3bf71e3": {
             "uuid": "3560ca7d-245c-4aad-bd47-3b05d3bf71e3",
@@ -1351,7 +2021,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{5}",
+                    "type": "Artifact",
+                    "rules_text": "When this artifact is put into a graveyard from the battlefield you may put a creature from your hand onto the battlefield.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            }
         },
         "1a0ebd2f-2d1f-43da-843a-532f44624ef4": {
             "uuid": "1a0ebd2f-2d1f-43da-843a-532f44624ef4",
@@ -1383,7 +2067,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{B}",
+                    "type": "Enchantment",
+                    "rules_text": "Sacrifice this enchantment: Return to the battlefield target creature card in your graveyard that was put there from the battlefield this turn.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "21c5fd32-33fb-400a-8915-22c97d8b3409": {
             "uuid": "21c5fd32-33fb-400a-8915-22c97d8b3409",
@@ -1415,7 +2113,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{7}",
+                    "type": "Artifact",
+                    "rules_text": "{4}, {T}: Create a 4/4 Ogre artifact creature token.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            }
         },
         "9072b0b6-3ef6-430f-a53d-014098b362b4": {
             "uuid": "9072b0b6-3ef6-430f-a53d-014098b362b4",
@@ -1447,7 +2159,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{G}{G}",
+                    "type": "Creature — Plant Wolf Fusion",
+                    "rules_text": "You may cast this card using its fusion ability as though it had flash.\nFusion of two non-Humans — {2}{G} [i](As an alternative cost to cast this spell, pay {2}{G} and exile two non-Humans you control.)[/i]",
+                    "special_text": "",
+                    "pt": "4/4",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "0912865b-1580-41ac-992d-c14cda7bf118": {
             "uuid": "0912865b-1580-41ac-992d-c14cda7bf118",
@@ -1480,7 +2206,33 @@
             "seen_in_sets": [
                 "LOB",
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{G}",
+                    "type": "Creature — Dinosaur",
+                    "rules_text": "When this creature enters, surveil 1. [i](Look at the top card of your library. You may put it into your graveyard.)[/i]",
+                    "special_text": "",
+                    "pt": "3/1",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                },
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{2}{G}",
+                    "type": "Creature — Dinosaur",
+                    "rules_text": "When this creature enters, surveil 1. [i](Look at the top card of your library. You may put it into your graveyard.)[/i]",
+                    "special_text": "",
+                    "pt": "3/1",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "3204d8e7-7b2b-4ba9-9c28-5a42313c2687": {
             "uuid": "3204d8e7-7b2b-4ba9-9c28-5a42313c2687",
@@ -1512,7 +2264,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{R}",
+                    "type": "Artifact Creature — Elemental Beast",
+                    "rules_text": "When this creature enters or is turned face up, it deals 2 damage to target creature.\nMorph {1}{R} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "2/1",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "57b2dfe6-bf5b-4c29-b5e6-ab67f2cd0e4d": {
             "uuid": "57b2dfe6-bf5b-4c29-b5e6-ab67f2cd0e4d",
@@ -1544,7 +2310,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{R}",
+                    "type": "Creature — Human",
+                    "rules_text": "{R}, Discard a card: Target creature can't block this turn. Activate only if this creature is attacking.",
+                    "special_text": "",
+                    "pt": "2/1",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "a90aae2d-a907-42d0-8fcb-f23b10c9826c": {
             "uuid": "a90aae2d-a907-42d0-8fcb-f23b10c9826c",
@@ -1576,7 +2356,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{R}",
+                    "type": "Creature — Snake",
+                    "rules_text": "Haste",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "72a80722-5ff1-40d8-a99f-cb7a824da51a": {
             "uuid": "72a80722-5ff1-40d8-a99f-cb7a824da51a",
@@ -1608,7 +2402,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{B}",
+                    "type": "Creature — Plant",
+                    "rules_text": "When this creature enters each player loses 3 life unless they sacrifice a creature or discard a card.",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "849950bf-3daf-459e-afea-9dcf1bab4ad3": {
             "uuid": "849950bf-3daf-459e-afea-9dcf1bab4ad3",
@@ -1640,7 +2448,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{B}",
+                    "type": "Creature — Elemental",
+                    "rules_text": "Morph {B} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "3/2",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "1752c295-569c-4883-bbb3-a135a5a9a10f": {
             "uuid": "1752c295-569c-4883-bbb3-a135a5a9a10f",
@@ -1672,7 +2494,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{B}",
+                    "type": "Creature — Human Ninja",
+                    "rules_text": "When this creature is turned face up, target player reveals their hand. Choose a card, that player discards that card. \nMorph {1}{B} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "aa2accbb-8d16-4068-a21f-45297de3afc3": {
             "uuid": "aa2accbb-8d16-4068-a21f-45297de3afc3",
@@ -1704,7 +2540,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{G}",
+                    "type": "Creature — Chimera",
+                    "rules_text": "Morph {G} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "3/3",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "237b1a6b-51a3-450d-a489-51cca174df66": {
             "uuid": "237b1a6b-51a3-450d-a489-51cca174df66",
@@ -1736,7 +2586,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{B}{B}{B}",
+                    "type": "Creature — Zombie Wizard",
+                    "rules_text": "When this creature attacks, sacrifice a creature.\nFear [i](This creature can't be blocked except by artifact creatures and/or black creatures.)[/i]",
+                    "special_text": "",
+                    "pt": "7/4",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "eb936d16-5474-4a5f-b00f-a92273c0599d": {
             "uuid": "eb936d16-5474-4a5f-b00f-a92273c0599d",
@@ -1768,7 +2632,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{W}",
+                    "type": "Creature — Turtle Tiger",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "2/4",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "69e73ff6-c968-47f3-9f2f-b5b530787064": {
             "uuid": "69e73ff6-c968-47f3-9f2f-b5b530787064",
@@ -1801,7 +2679,33 @@
             "seen_in_sets": [
                 "LOB",
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{5}{W}{W}",
+                    "type": "Creature — Dragon",
+                    "rules_text": "Flying\nPlainscycling {1} [i]({1}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)[/i]",
+                    "special_text": "",
+                    "pt": "5/5",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                },
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{5}{W}{W}",
+                    "type": "Creature — Dragon",
+                    "rules_text": "Flying\nPlainscycling {1} [i]({1}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)[/i]",
+                    "special_text": "",
+                    "pt": "5/5",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "e5110858-0a3d-4332-9a1b-8a34f7e82a3b": {
             "uuid": "e5110858-0a3d-4332-9a1b-8a34f7e82a3b",
@@ -1833,7 +2737,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{W}",
+                    "type": "Creature",
+                    "rules_text": "{W}, {T}: Tap target creature",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "b6820057-288b-4264-9461-dc4144d78cd1": {
             "uuid": "b6820057-288b-4264-9461-dc4144d78cd1",
@@ -1865,7 +2783,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{R}{R}",
+                    "type": "Creature — Dragon",
+                    "rules_text": "Flying\nMountaincycling {1} [i]({1}, Discard this card: Search your library for a Mountain card, reveal it, put it into your hand, then shuffle.)[/i]",
+                    "special_text": "",
+                    "pt": "4/4",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "f2b49fec-e6a1-4dc5-932c-97c880856564": {
             "uuid": "f2b49fec-e6a1-4dc5-932c-97c880856564",
@@ -1897,7 +2829,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{W}",
+                    "type": "Creature — Elf Knight",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "d02d22f9-7592-490e-aeae-cf6fdc9054fe": {
             "uuid": "d02d22f9-7592-490e-aeae-cf6fdc9054fe",
@@ -1929,7 +2875,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{G}",
+                    "type": "Creature — Plant",
+                    "rules_text": "{T}: Add {G}.",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "a61d956a-ae15-4a22-a4d0-a726f61a9fcb": {
             "uuid": "a61d956a-ae15-4a22-a4d0-a726f61a9fcb",
@@ -1961,7 +2921,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{G}",
+                    "type": "Creature — Insect",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "1/2",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "18ff41dd-145d-4cd6-95d2-e3585871d156": {
             "uuid": "18ff41dd-145d-4cd6-95d2-e3585871d156",
@@ -1993,7 +2967,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{U}",
+                    "type": "Creature — Starfish",
+                    "rules_text": "{T}: Scry 1. [i](Look at the top card of your library. You may put that card on the bottom of your library.)[/i]",
+                    "special_text": "",
+                    "pt": "0/3",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "077c0e10-b32d-45a5-be90-eb26d12967b8": {
             "uuid": "077c0e10-b32d-45a5-be90-eb26d12967b8",
@@ -2025,7 +3013,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{U}",
+                    "type": "Creature — Bird",
+                    "rules_text": "Flying\nWhen this creature dies, draw a card.",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "e1534921-d0dd-43bd-80f1-583c8bca7bea": {
             "uuid": "e1534921-d0dd-43bd-80f1-583c8bca7bea",
@@ -2069,7 +3071,29 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "flip",
+                    "cost": "{B}{B}{B}",
+                    "type": "Legendary Creature — God",
+                    "rules_text": "When you cast this spell, reveal your hand. If it contains four limbs of Exodia, you win the game.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": "",
+                    "card_name2": "Unshacke the Forbidden One",
+                    "cost2": "{B}",
+                    "type2": "Sorcery — Adventure",
+                    "rules_text2": "Conjure four “Limbs of Exodia” and shuffle them into your library.\n[i](Then exile this card. You may cast the creature later from exile.)[/i]",
+                    "special_text2": "",
+                    "pt2": "1/1",
+                    "loyalty2": "",
+                    "color2": "B"
+                }
+            }
         },
         "d4f26e9f-9c46-462c-924a-c11da4a2b59c": {
             "uuid": "d4f26e9f-9c46-462c-924a-c11da4a2b59c",
@@ -2102,7 +3126,33 @@
             "seen_in_sets": [
                 "LOB",
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{4}{G}",
+                    "type": "Legendary Creature — Beast",
+                    "rules_text": "[i]Grandeur[/i] — Discard another card named Terra the Terrible: Create two 1/1 red devil creature tokens, with “When this creature dies, it deals 1 damage to any target.”",
+                    "special_text": "",
+                    "pt": "3/3",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                },
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{4}{G}",
+                    "type": "Legendary Creature — Beast",
+                    "rules_text": "[i]Grandeur[/i] – Discard another card named Terra the Terrible: Create two 1/1 red devil creature tokens, with “When this creature dies, it deals 1 damage to any target.”",
+                    "special_text": "",
+                    "pt": "3/3",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "59b0cb37-8167-4d05-9849-89c21df446a8": {
             "uuid": "59b0cb37-8167-4d05-9849-89c21df446a8",
@@ -2134,7 +3184,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{B}{B}",
+                    "type": "Creature — Demon Wizard",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "4/3",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "a3c11d6e-851a-465d-9684-064e8c52eddb": {
             "uuid": "a3c11d6e-851a-465d-9684-064e8c52eddb",
@@ -2166,7 +3230,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{W}",
+                    "type": "Creature — Angel",
+                    "rules_text": "When this creature enters, draw a card.",
+                    "special_text": "",
+                    "pt": "1/3",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "4e7a1346-6246-4c42-b059-f29160f9d5c5": {
             "uuid": "4e7a1346-6246-4c42-b059-f29160f9d5c5",
@@ -2198,7 +3276,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{U}",
+                    "type": "Creature — Human Wizard",
+                    "rules_text": "Whenever you cast an instant or sorcery spell, if you don't control a wall, create a 2/4 blue Illusion wall creature token with defender sacrifice it at the beginning at the next turn's upkeep.",
+                    "special_text": "",
+                    "pt": "1/3",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "959e5583-740b-4309-a1a0-d0cc71e69234": {
             "uuid": "959e5583-740b-4309-a1a0-d0cc71e69234",
@@ -2230,7 +3322,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{4}{U}{U}",
+                    "type": "Creature — Serpent",
+                    "rules_text": "This creature can't attack unless defending player controls an Island.",
+                    "special_text": "",
+                    "pt": "6/6",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "1b82cdad-38f3-4aa3-a5a9-0c450a9c9696": {
             "uuid": "1b82cdad-38f3-4aa3-a5a9-0c450a9c9696",
@@ -2262,7 +3368,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{R}",
+                    "type": "Creature",
+                    "rules_text": "Haste\nWhen this creature is exiled while you're activating the fusion ability of a creature, that creature gains haste until end of turn.",
+                    "special_text": "",
+                    "pt": "2/1",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "d4ccbd0f-03cd-4c42-ac80-24e07e641f8e": {
             "uuid": "d4ccbd0f-03cd-4c42-ac80-24e07e641f8e",
@@ -2294,7 +3414,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{R}{W}",
+                    "type": "Creature — Human Warrior Fusion",
+                    "rules_text": "Fusion of two Humans — {RW}{RW} [i](As an alternative cost to cast this spell, pay {RW}{RW} and exile two Humans you control.)[/i]\nVigilance, menace",
+                    "special_text": "",
+                    "pt": "4/3",
+                    "loyalty": "",
+                    "color": "WR",
+                    "color_identity": "WR",
+                    "rules_text3": ""
+                }
+            }
         },
         "460421c0-11c3-4c04-b600-376204fbbdc2": {
             "uuid": "460421c0-11c3-4c04-b600-376204fbbdc2",
@@ -2326,7 +3460,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{R}",
+                    "type": "Creature — Bear",
+                    "rules_text": "This creature can't block.",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "1005f61c-399f-4c44-bda0-04a66fd522e7": {
             "uuid": "1005f61c-399f-4c44-bda0-04a66fd522e7",
@@ -2358,7 +3506,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{G}",
+                    "type": "Creature — Beast",
+                    "rules_text": "Reach",
+                    "special_text": "",
+                    "pt": "1/2",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "fcbbee94-bb51-4f76-b847-e0350da8f458": {
             "uuid": "fcbbee94-bb51-4f76-b847-e0350da8f458",
@@ -2391,7 +3553,33 @@
             "seen_in_sets": [
                 "LOB",
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{G}",
+                    "type": "Creature — Giant",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "4/3",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                },
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{2}{G}",
+                    "type": "Creature — Giant",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "4/3",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "9b1874fc-a993-488e-85c0-79b9edf6ae9e": {
             "uuid": "9b1874fc-a993-488e-85c0-79b9edf6ae9e",
@@ -2423,7 +3611,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{W}{B}",
+                    "type": "Creature — Knight Dragon Fusion",
+                    "rules_text": "Fusion of a Dragon and a Warrior— {1}{W}{B}\nFlying, first strike",
+                    "special_text": "",
+                    "pt": "4/4",
+                    "loyalty": "",
+                    "color": "WB",
+                    "color_identity": "WB",
+                    "rules_text3": ""
+                }
+            }
         },
         "99e0e71e-63d5-4bc4-aaad-b97810f78d36": {
             "uuid": "99e0e71e-63d5-4bc4-aaad-b97810f78d36",
@@ -2455,7 +3657,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{G}",
+                    "type": "Creature — Golem",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "2/3",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "40e168ec-2eca-4d67-bb1a-0f8404040e9f": {
             "uuid": "40e168ec-2eca-4d67-bb1a-0f8404040e9f",
@@ -2488,7 +3704,33 @@
             "seen_in_sets": [
                 "LOB",
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{U}",
+                    "type": "Creature — Beast",
+                    "rules_text": "When this creature is turned face up, return target creature to its owners hand.\nMorph {1}{U} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "0/1",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                },
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{U}",
+                    "type": "Creature — Beast",
+                    "rules_text": "When this creature is turned face up, return target creature to its owners hand.\nMorph {1}{U} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "0/1",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "55ce5357-dae9-42ed-8532-6f24e038c542": {
             "uuid": "55ce5357-dae9-42ed-8532-6f24e038c542",
@@ -2520,7 +3762,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{W}",
+                    "type": "Creature",
+                    "rules_text": "Flying",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "05c35e7f-8f9f-4426-be13-849936ca3431": {
             "uuid": "05c35e7f-8f9f-4426-be13-849936ca3431",
@@ -2552,7 +3808,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{G}",
+                    "type": "Creature — Elf Noble",
+                    "rules_text": "When this creature enters, look at the top three cards of your library. You may reveal an Elf or Forest card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "a56c5993-7a11-4f34-8f9f-9a37292fcfe0": {
             "uuid": "a56c5993-7a11-4f34-8f9f-9a37292fcfe0",
@@ -2584,7 +3854,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{B}",
+                    "type": "Creature — Skeleton",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "a60e7d06-f418-4bb9-b2bb-69f20ef4a242": {
             "uuid": "a60e7d06-f418-4bb9-b2bb-69f20ef4a242",
@@ -2616,7 +3900,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{B}{B}",
+                    "type": "Creature — Demon",
+                    "rules_text": "Menace\nSwampcycling {1} [i]({1}, Discard this card: Search your library for a Swamp card, reveal it, put it into your hand, then shuffle.)[/i]",
+                    "special_text": "",
+                    "pt": "4/3",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "61abe944-e3ab-43c1-a090-e901a942c618": {
             "uuid": "61abe944-e3ab-43c1-a090-e901a942c618",
@@ -2648,7 +3946,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{U}",
+                    "type": "Legendary Creature — Human Warrior",
+                    "rules_text": "This creature can't be blocked.",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "4756af2c-382b-4906-9a32-7a79056194d1": {
             "uuid": "4756af2c-382b-4906-9a32-7a79056194d1",
@@ -2680,7 +3992,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{W}{W}",
+                    "type": "Creature — Human Knight Fusion",
+                    "rules_text": "Fusion of a creature — {W} [i](As an alternative cost to cast this spell, pay {W} and exile a creature you control.)[/i]\nFirst strike",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "5ea9c3fb-01f9-4d13-b737-01ffe1f944a3": {
             "uuid": "5ea9c3fb-01f9-4d13-b737-01ffe1f944a3",
@@ -2712,7 +4038,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{G}",
+                    "type": "Creature — Spider",
+                    "rules_text": "Reach\nMorph {1}{G} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "2/4",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "e34adecf-cec4-4a3b-b0e0-fdefc3f1f9fe": {
             "uuid": "e34adecf-cec4-4a3b-b0e0-fdefc3f1f9fe",
@@ -2744,7 +4084,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{R}",
+                    "type": "Creature — Human Warrior",
+                    "rules_text": "Haste",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "8a271714-c56f-4c16-9a63-b5c16361216c": {
             "uuid": "8a271714-c56f-4c16-9a63-b5c16361216c",
@@ -2777,7 +4131,33 @@
             "seen_in_sets": [
                 "LOB",
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{R}",
+                    "type": "Creature",
+                    "rules_text": "Flying",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                },
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{3}{R}",
+                    "type": "Creature",
+                    "rules_text": "Flying",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "e4a7a31c-cf3a-431d-bd09-87f802288baf": {
             "uuid": "e4a7a31c-cf3a-431d-bd09-87f802288baf",
@@ -2809,7 +4189,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{R}{G}",
+                    "type": "Creature — Horror",
+                    "rules_text": "Flash\nHaste",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "RG",
+                    "color_identity": "RG",
+                    "rules_text3": ""
+                }
+            }
         },
         "83427315-7aa7-401b-9468-9d4d7fcec176": {
             "uuid": "83427315-7aa7-401b-9468-9d4d7fcec176",
@@ -2841,7 +4235,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{R}{R}",
+                    "type": "Creature — Dragon",
+                    "rules_text": "Trample\n{R}: This creature gets +1/+0.",
+                    "special_text": "",
+                    "pt": "3/3",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "d6262bf2-4f1b-477a-8462-e13e3c2fbe2f": {
             "uuid": "d6262bf2-4f1b-477a-8462-e13e3c2fbe2f",
@@ -2873,7 +4281,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{G}",
+                    "type": "Creature — Dragon",
+                    "rules_text": "When this creature enters, target creature gets +1/+1 until end of turn.",
+                    "special_text": "",
+                    "pt": "1/2",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "e2ca06fd-231d-439d-a333-38ca87966041": {
             "uuid": "e2ca06fd-231d-439d-a333-38ca87966041",
@@ -2905,7 +4327,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{W}",
+                    "type": "Creature — Human Warrior",
+                    "rules_text": "First strike",
+                    "special_text": "",
+                    "pt": "3/2",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "60185da7-c483-4663-9ac7-8f8b93cf51ae": {
             "uuid": "60185da7-c483-4663-9ac7-8f8b93cf51ae",
@@ -2937,7 +4373,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{U}",
+                    "type": "Creature — Bat",
+                    "rules_text": "Flying",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "e8ac386a-c679-485d-9fa2-86de1808aa70": {
             "uuid": "e8ac386a-c679-485d-9fa2-86de1808aa70",
@@ -2969,7 +4419,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{W}",
+                    "type": "Creature — Dragon",
+                    "rules_text": "Flying",
+                    "special_text": "",
+                    "pt": "2/1",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "2a0d74fb-dd73-4768-988c-d5304151a17b": {
             "uuid": "2a0d74fb-dd73-4768-988c-d5304151a17b",
@@ -3001,7 +4465,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{4}{R}",
+                    "type": "Creature — Elemental Dinosaur",
+                    "rules_text": "[i]Enrage[/i] — Whenever this creature is dealt damage, it deals 2 damage to target player or planeswalker.",
+                    "special_text": "",
+                    "pt": "5/3",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "5117f30e-06de-4857-b920-0b72e7faf9e4": {
             "uuid": "5117f30e-06de-4857-b920-0b72e7faf9e4",
@@ -3033,7 +4511,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{W}{W}",
+                    "type": "Legendary Creature — Human Samurai",
+                    "rules_text": "Protection from red and from black [i](This creature can't be blocked, targeted, dealt damage, enchanted, or equipped by anything red or black.)[/i]\nBushido 2 [i](Whenever this creature blocks or becomes blocked, it gets +2/+2 until end of turn.)[/i]",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "fbf6febe-98d7-46e2-a50f-2d18c9347539": {
             "uuid": "fbf6febe-98d7-46e2-a50f-2d18c9347539",
@@ -3065,7 +4557,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{U}",
+                    "type": "Creature",
+                    "rules_text": "Islandwalk [i](This creature can't be blocked as long as defending player controls an Island.)[/i]\nMorph {U} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "d118c605-1e52-4cc5-926a-938a7f78bf34": {
             "uuid": "d118c605-1e52-4cc5-926a-938a7f78bf34",
@@ -3097,7 +4603,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{U}",
+                    "type": "Creature — Merfolk",
+                    "rules_text": "Other Merfolk you control get +1/+1 and gain Islandwalk. [i](This creature can't be blocked as long as defending player controls an Other Merfolk you control get +1/+1 and gain Island.)[/i]",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "eb6b3cd2-287f-4a79-8ba8-a82ee08f21bc": {
             "uuid": "eb6b3cd2-287f-4a79-8ba8-a82ee08f21bc",
@@ -3129,7 +4649,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{6}",
+                    "type": "Artifact Creature — Dragon Fusion",
+                    "rules_text": "Fusion of two artifacts — {3} [i](As an alternative cost to cast this spell, pay {3} and exile two artifacts you control.)[/i]\nFlying",
+                    "special_text": "",
+                    "pt": "3/3",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            }
         },
         "0bc77b41-8eeb-4cfe-9f9f-850d48ebce68": {
             "uuid": "0bc77b41-8eeb-4cfe-9f9f-850d48ebce68",
@@ -3161,7 +4695,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{4}{G}{G}",
+                    "type": "Creature — Dragon Knight Fusion",
+                    "rules_text": "Fusion of a Dragon and a Knight— {1}{G} [i](As an alternative cost to cast this spell, pay {1}{G} and exile a Dragon and a Knight you control.)[/i]\nFlying, vigilance",
+                    "special_text": "",
+                    "pt": "4/3",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "8bed19b0-55d4-4bcc-93fc-b67056199610": {
             "uuid": "8bed19b0-55d4-4bcc-93fc-b67056199610",
@@ -3193,7 +4741,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{B}{G}",
+                    "type": "Creature — Insect",
+                    "rules_text": "When this creature is turned face up, destroy target creature.\nMorph {B}{G} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "BG",
+                    "color_identity": "BG",
+                    "rules_text3": ""
+                }
+            }
         },
         "fd2922eb-b57b-4b76-83a5-a1aefa388984": {
             "uuid": "fd2922eb-b57b-4b76-83a5-a1aefa388984",
@@ -3225,7 +4787,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{4}{G}{G}",
+                    "type": "Creature — Knight",
+                    "rules_text": "Trample\nForestcycling {1} [i]({1}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)[/i]",
+                    "special_text": "",
+                    "pt": "5/5",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            }
         },
         "c185f428-36b3-4519-94d4-fe48087e8062": {
             "uuid": "c185f428-36b3-4519-94d4-fe48087e8062",
@@ -3257,7 +4833,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{W}",
+                    "type": "Creature — Elf",
+                    "rules_text": "Defender [i](This creature can't attack.)[/i]",
+                    "special_text": "",
+                    "pt": "0/4",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "8d4b0b1e-9d61-490f-bc6b-e9e38207e06c": {
             "uuid": "8d4b0b1e-9d61-490f-bc6b-e9e38207e06c",
@@ -3289,7 +4879,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{U}",
+                    "type": "Creature — Elf Spirit",
+                    "rules_text": "Prowess [i](Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)[/i]",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "8f66695b-2bc0-4f01-9200-cd07c9a11055": {
             "uuid": "8f66695b-2bc0-4f01-9200-cd07c9a11055",
@@ -3321,7 +4925,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{5}{U}",
+                    "type": "Creature",
+                    "rules_text": "Prowess [i](Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)[/i]\nIslandcycling {1} [i]({1}, Discard this card: Search your library for an Island card, reveal it, put it into your hand, then shuffle.)[/i]",
+                    "special_text": "",
+                    "pt": "3/4",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "4548af0e-02c5-48ea-8dd5-2fa1e2480f55": {
             "uuid": "4548af0e-02c5-48ea-8dd5-2fa1e2480f55",
@@ -3353,7 +4971,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{U}",
+                    "type": "Creature — Merfolk",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "2/1",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "fcfe93fc-e420-45f2-8865-fade20741c91": {
             "uuid": "fcfe93fc-e420-45f2-8865-fade20741c91",
@@ -3385,7 +5017,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{B}{B}",
+                    "type": "Creature — Elemental Dragon Fusion",
+                    "rules_text": "Fusion of two permanents — {1}{B} [i](As an alternative cost to cast this spell, pay {1}{B} and exile two permanents you control.)[/i]\nMenace\nWhen this creature enters, you lose 1 life and draw a card.",
+                    "special_text": "",
+                    "pt": "2/3",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "e36467af-c9d0-41d0-88ca-c80df0972caf": {
             "uuid": "e36467af-c9d0-41d0-88ca-c80df0972caf",
@@ -3417,7 +5063,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{U}",
+                    "type": "Creature — Fish",
+                    "rules_text": "Echo {1}{U} [i](At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)[/i]",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "886eb80a-3525-4df1-a5ad-068e8f055b57": {
             "uuid": "886eb80a-3525-4df1-a5ad-068e8f055b57",
@@ -3449,7 +5109,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{B}{B}",
+                    "type": "Creature — Zombie Dragon",
+                    "rules_text": "Flying\n{1}{B}{B}: Regenerate this creature [i](The next time this creature would be destroyed this turn, it isn't. Instead tap it, remove all damage from it, and remove it from combat.)[/i]",
+                    "special_text": "",
+                    "pt": "3/1",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "a3b68cdb-377a-41b2-bb97-b5225841a02d": {
             "uuid": "a3b68cdb-377a-41b2-bb97-b5225841a02d",
@@ -3481,7 +5155,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{3}{R}{R}",
+                    "type": "Legendary Creature — Knight Fusion",
+                    "rules_text": "Fusion of two creatures — {R}{R}\nMenace\nAs long as this creature is attacking, all attacking creatures get +1/+1.",
+                    "special_text": "",
+                    "pt": "3/3",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "87641e60-3413-4d71-9935-7522d27a2a4f": {
             "uuid": "87641e60-3413-4d71-9935-7522d27a2a4f",
@@ -3513,7 +5201,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{4}{B}",
+                    "type": "Creature — Cleric",
+                    "rules_text": "Flying\nWhen this creature deals combat damage to a player, that player discards a card.\nMorph {1}{B} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "3518b55c-da63-4286-9e6c-ac54ab465328": {
             "uuid": "3518b55c-da63-4286-9e6c-ac54ab465328",
@@ -3545,7 +5247,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{W}",
+                    "type": "Creature — Beaver Warrior",
+                    "rules_text": "Vigilance",
+                    "special_text": "",
+                    "pt": "2/3",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "bdf236ed-b98c-4d41-ae35-c4e426f11c25": {
             "uuid": "bdf236ed-b98c-4d41-ae35-c4e426f11c25",
@@ -3577,7 +5293,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{W}",
+                    "type": "Enchantment",
+                    "rules_text": "Whenever you are dealt damage by one or more creatures prevent 1 of that damage.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "73bfb3e9-a8fa-4fc2-b54d-5a6e28ecb484": {
             "uuid": "73bfb3e9-a8fa-4fc2-b54d-5a6e28ecb484",
@@ -3609,7 +5339,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{G}{W}",
+                    "type": "Kindred Sorcery — Plant",
+                    "rules_text": "Target creature gains vigilance and protection from the color of your choice until end of turn. [i](It can't be blocked, targeted, dealt damage, enchanted, or equipped by anything of that color until end of turn.)[/i]\nDraw a card.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "WG",
+                    "color_identity": "WG",
+                    "rules_text3": ""
+                }
+            }
         },
         "a4832185-03c7-416f-afc7-e822902a7d1d": {
             "uuid": "a4832185-03c7-416f-afc7-e822902a7d1d",
@@ -3641,7 +5385,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{B}{R}",
+                    "type": "Kindred Instant — Fusion",
+                    "rules_text": "Fusion of a red and/or black creature — {BR}. [i](As an alternative cost to cast this spell, pay {BR} and exile a red and/or black creature you control.)[/i]\nDestroy target creature.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "BR",
+                    "color_identity": "BR",
+                    "rules_text3": ""
+                }
+            }
         },
         "aef84c23-8363-42f9-b7c1-39e8bef218c0": {
             "uuid": "aef84c23-8363-42f9-b7c1-39e8bef218c0",
@@ -3673,7 +5431,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{U}{R}",
+                    "type": "Kindred Enchantment — Fusion",
+                    "rules_text": "Fusion spells you cast cost {1} less to cast.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "UR",
+                    "color_identity": "UR",
+                    "rules_text3": ""
+                }
+            }
         },
         "7e42e580-f9df-449f-9b8a-ec74bdeaaa83": {
             "uuid": "7e42e580-f9df-449f-9b8a-ec74bdeaaa83",
@@ -3705,7 +5477,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{W}",
+                    "type": "Instant",
+                    "rules_text": "Target creature gains indestructible until end of turn.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "7dc03db8-8b64-4f1d-a0ed-2294b2bc94a4": {
             "uuid": "7dc03db8-8b64-4f1d-a0ed-2294b2bc94a4",
@@ -3737,7 +5523,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{1}{R}{R}",
+                    "type": "Enchantment",
+                    "rules_text": "At the beginning of each player's upkeep, that player takes 2 damage.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "73a002b3-ab91-40fd-ae3f-bcf76a3e92a5": {
             "uuid": "73a002b3-ab91-40fd-ae3f-bcf76a3e92a5",
@@ -3769,7 +5569,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "",
+                    "type": "Land",
+                    "rules_text": "{T}: Add {C}.\n{3}, {T}: Until end of turn, this land becomes a 2/1 Elemental creature with shadow. [i](That creature can block or be blocked by only creatures with shadow.)[/i]",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            }
         },
         "6658de5c-43cd-4ac1-85b5-1242e75fcf8e": {
             "uuid": "6658de5c-43cd-4ac1-85b5-1242e75fcf8e",
@@ -3801,7 +5615,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{2}{W}",
+                    "type": "Instant",
+                    "rules_text": "Destroy target blocking or blocked creature. \nYou gain 2 life.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "01801410-b337-49c0-974f-55218a8515ea": {
             "uuid": "01801410-b337-49c0-974f-55218a8515ea",
@@ -3833,7 +5661,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "normal",
+                    "cost": "{B}",
+                    "type": "Legendary Creature — God",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "976105d0-0bcb-4406-9aad-f0962bd7b43e": {
             "uuid": "976105d0-0bcb-4406-9aad-f0962bd7b43e",
@@ -3865,7 +5707,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "token",
+                    "cost": "",
+                    "type": "Token Creature — Wall Illusion",
+                    "rules_text": "Defender",
+                    "special_text": "",
+                    "pt": "2/4",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
         },
         "50a24007-fa1c-46b4-813a-441d0e326917": {
             "uuid": "50a24007-fa1c-46b4-813a-441d0e326917",
@@ -3897,7 +5753,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "token",
+                    "cost": "",
+                    "type": "Token Artifact Creature — Ogre",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "4/4",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            }
         },
         "fde2d765-0cb0-4198-bc76-1a5cd6a531cb": {
             "uuid": "fde2d765-0cb0-4198-bc76-1a5cd6a531cb",
@@ -3929,7 +5799,21 @@
             "first_seen_set": "LOB",
             "seen_in_sets": [
                 "LOB"
-            ]
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "token",
+                    "cost": "",
+                    "type": "Token Creature — Germ",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            }
         },
         "0b8286fb-4063-4003-8250-64cad1fa6cd9": {
             "uuid": "0b8286fb-4063-4003-8250-64cad1fa6cd9",
@@ -3960,8 +5844,35 @@
             },
             "first_seen_set": "LOB",
             "seen_in_sets": [
-                "LOB"
-            ]
+                "LOB",
+                "SDK"
+            ],
+            "set_snapshots": {
+                "LOB": {
+                    "layout_family": "token",
+                    "cost": "",
+                    "type": "Token Creature — Devil",
+                    "rules_text": "When this creature dies, it deals 1 damage to any target.",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                },
+                "SDK": {
+                    "layout_family": "token",
+                    "cost": "",
+                    "type": "Token Creature — Devil",
+                    "rules_text": "When this creature dies, it deals 1 damage to any target.",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "3a77c643-cd52-4ad1-928e-d199567f4f35": {
             "uuid": "3a77c643-cd52-4ad1-928e-d199567f4f35",
@@ -3993,7 +5904,21 @@
             "first_seen_set": "SDK",
             "seen_in_sets": [
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{1}{R}{R}",
+                    "type": "Sorcery",
+                    "rules_text": "Target player loses 2 life for each creature they control.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            }
         },
         "b441bb21-767b-41ee-9fa6-0631d823d94b": {
             "uuid": "b441bb21-767b-41ee-9fa6-0631d823d94b",
@@ -4012,8 +5937,8 @@
             },
             "canonical": {
                 "layout_family": "normal",
-                "cost": "{1}{W}",
-                "type": "Creature — Wizard",
+                "cost": "{W}",
+                "type": "Creature — Human Wizard",
                 "rules_text": "Dragon creatures you control gain hexproof.",
                 "special_text": "",
                 "pt": "2/1",
@@ -4025,7 +5950,21 @@
             "first_seen_set": "SDK",
             "seen_in_sets": [
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{W}",
+                    "type": "Creature — Human Wizard",
+                    "rules_text": "Dragon creatures you control gain hexproof.",
+                    "special_text": "",
+                    "pt": "2/1",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            }
         },
         "730c8e35-1ccc-48d7-b0f5-26071f21b84b": {
             "uuid": "730c8e35-1ccc-48d7-b0f5-26071f21b84b",
@@ -4045,7 +5984,7 @@
             "canonical": {
                 "layout_family": "normal",
                 "cost": "{4}",
-                "type": "Artifact Creature — Beast",
+                "type": "Artifact Creature — Demon",
                 "rules_text": "",
                 "special_text": "",
                 "pt": "3/3",
@@ -4057,7 +5996,21 @@
             "first_seen_set": "SDK",
             "seen_in_sets": [
                 "SDK"
-            ]
+            ],
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{4}",
+                    "type": "Artifact Creature — Demon",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "3/3",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            }
         },
         "6c82fb72-9b92-4dc1-816d-c16689b2b8dc": {
             "uuid": "6c82fb72-9b92-4dc1-816d-c16689b2b8dc",
@@ -4076,15 +6029,1639 @@
             },
             "canonical": {
                 "layout_family": "normal",
-                "cost": "{1}{G}",
-                "type": "Sorcery",
-                "rules_text": "Choose one — \n• Destroy target creature with flying.\n• Destroy target face-down creature.",
+                "cost": "{1}{U}",
+                "type": "Instant",
+                "rules_text": "Counter target noncreature spell.",
+                "special_text": "",
+                "pt": "",
+                "loyalty": "",
+                "color": "U",
+                "color_identity": "U",
+                "rules_text3": ""
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ],
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{1}{U}",
+                    "type": "Instant",
+                    "rules_text": "Counter target noncreature spell.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            }
+        },
+        "2a45011d-305b-4fa8-837d-a008aecae056": {
+            "uuid": "2a45011d-305b-4fa8-837d-a008aecae056",
+            "name": "Ryu-Kinshin",
+            "normalized_name": "ryu-kinshin",
+            "layout_family": "normal",
+            "identity_key": [
+                "ryu-kinshin",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "b9a0c56d-554b-4c6f-8d09-da44d5606a04",
+                    "name": "Ryu-Kinshin"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{B}",
+                "type": "Creature — Demon",
+                "rules_text": "Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]",
+                "special_text": "",
+                "pt": "1/1",
+                "loyalty": "",
+                "color": "B",
+                "color_identity": "B",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{B}",
+                    "type": "Creature — Demon",
+                    "rules_text": "Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "206e0385-219d-4bf6-bbe5-fbd0855cda96": {
+            "uuid": "206e0385-219d-4bf6-bbe5-fbd0855cda96",
+            "name": "The Wicked Worm Beast",
+            "normalized_name": "the wicked worm beast",
+            "layout_family": "normal",
+            "identity_key": [
+                "the wicked worm beast",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "7d22a19e-bac9-4b27-a998-e1458a5e50ec",
+                    "name": "The Wicked Worm Beast"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{W}",
+                "type": "Creature — Worm Beast",
+                "rules_text": "Ephemeral [i](At the beginning of your end step, if this creature did not enter this turn, return it to its owner's hand.)[/i]\nMorph {W} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                "special_text": "",
+                "pt": "1/1",
+                "loyalty": "",
+                "color": "W",
+                "color_identity": "W",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{W}",
+                    "type": "Creature — Worm Beast",
+                    "rules_text": "Ephemeral [i](At the beginning of your end step, if this creature did not enter this turn, return it to its owner's hand.)[/i]\nMorph {W} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "f9a8d515-6bcc-4176-92ff-c1d18ff9e9c3": {
+            "uuid": "f9a8d515-6bcc-4176-92ff-c1d18ff9e9c3",
+            "name": "Battle Ox",
+            "normalized_name": "battle ox",
+            "layout_family": "normal",
+            "identity_key": [
+                "battle ox",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "778ea305-0204-47e1-9133-d67c225010ff",
+                    "name": "Battle Ox"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{2}{R}",
+                "type": "Creature — Minotaur",
+                "rules_text": "",
+                "special_text": "",
+                "pt": "3/2",
+                "loyalty": "",
+                "color": "R",
+                "color_identity": "R",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{2}{R}",
+                    "type": "Creature — Minotaur",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "3/2",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "02d0e236-2b03-4722-b74f-7f192328f338": {
+            "uuid": "02d0e236-2b03-4722-b74f-7f192328f338",
+            "name": "Koumori Dragon",
+            "normalized_name": "koumori dragon",
+            "layout_family": "normal",
+            "identity_key": [
+                "koumori dragon",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "eb73065b-c9e6-40e7-af88-0aa661c85845",
+                    "name": "Koumori Dragon"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{3}{R}",
+                "type": "Creature — Dragon",
+                "rules_text": "Flying, haste",
+                "special_text": "",
+                "pt": "2/2",
+                "loyalty": "",
+                "color": "R",
+                "color_identity": "R",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{3}{R}",
+                    "type": "Creature — Dragon",
+                    "rules_text": "Flying, haste",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "6e3cc95d-6a86-40e5-bb15-a209a100af0b": {
+            "uuid": "6e3cc95d-6a86-40e5-bb15-a209a100af0b",
+            "name": "Rogue Doll",
+            "normalized_name": "rogue doll",
+            "layout_family": "normal",
+            "identity_key": [
+                "rogue doll",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "dd8515db-9cc4-4eed-823b-05cc90bc821b",
+                    "name": "Rogue Doll"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{2}{W}",
+                "type": "Artifact Creature — Toy",
+                "rules_text": "",
+                "special_text": "",
+                "pt": "4/2",
+                "loyalty": "",
+                "color": "W",
+                "color_identity": "W",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{2}{W}",
+                    "type": "Artifact Creature — Toy",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "4/2",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "b334ddf7-846e-4cd2-9ae6-735d6f8c3962": {
+            "uuid": "b334ddf7-846e-4cd2-9ae6-735d6f8c3962",
+            "name": "Kojikocy",
+            "normalized_name": "kojikocy",
+            "layout_family": "normal",
+            "identity_key": [
+                "kojikocy",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "24892ab5-c460-4fdd-8ed3-ff9a3ef6da11",
+                    "name": "Kojikocy"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{1}{R}",
+                "type": "Creature — Human Berserker",
+                "rules_text": "First strike",
+                "special_text": "",
+                "pt": "2/1",
+                "loyalty": "",
+                "color": "R",
+                "color_identity": "R",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{1}{R}",
+                    "type": "Creature — Human Berserker",
+                    "rules_text": "First strike",
+                    "special_text": "",
+                    "pt": "2/1",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "78a53761-25fd-4760-9423-22977eea18da": {
+            "uuid": "78a53761-25fd-4760-9423-22977eea18da",
+            "name": "Gyakutenno Megami",
+            "normalized_name": "gyakutenno megami",
+            "layout_family": "normal",
+            "identity_key": [
+                "gyakutenno megami",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "ec1db5e2-2af3-446a-b7c1-9d6678f2df16",
+                    "name": "Gyakutenno Megami"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{3}{U}{U}",
+                "type": "Legendary Creature — Faerie",
+                "rules_text": "Vigilance\n{3}{U}: Create a 1/1 blue Faerie creature token with flying.",
+                "special_text": "",
+                "pt": "3/4",
+                "loyalty": "",
+                "color": "U",
+                "color_identity": "U",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{3}{U}{U}",
+                    "type": "Legendary Creature — Faerie",
+                    "rules_text": "Vigilance\n{3}{U}: Create a 1/1 blue Faerie creature token with flying.",
+                    "special_text": "",
+                    "pt": "3/4",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "22f12ced-c284-4b98-b04e-4e5e71ae98b1": {
+            "uuid": "22f12ced-c284-4b98-b04e-4e5e71ae98b1",
+            "name": "Mystic Horserman",
+            "normalized_name": "mystic horserman",
+            "layout_family": "normal",
+            "identity_key": [
+                "mystic horserman",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "8b692310-961c-4276-86ff-558d8924c276",
+                    "name": "Mystic Horserman"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{G}",
+                "type": "Creature — Centaur Warrior",
+                "rules_text": "Rampage 2 [i](Whenever this creature becomes blocked, it gets +2/+2 until end of turn for each creature blocking it beyond the first.)[/i]",
+                "special_text": "",
+                "pt": "1/1",
+                "loyalty": "",
+                "color": "G",
+                "color_identity": "G",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{G}",
+                    "type": "Creature — Centaur Warrior",
+                    "rules_text": "Rampage 2 [i](Whenever this creature becomes blocked, it gets +2/+2 until end of turn for each creature blocking it beyond the first.)[/i]",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "5d3f8183-63ac-4c6c-9e58-656d0bed4c96": {
+            "uuid": "5d3f8183-63ac-4c6c-9e58-656d0bed4c96",
+            "name": "Dark Assailant",
+            "normalized_name": "dark assailant",
+            "layout_family": "normal",
+            "identity_key": [
+                "dark assailant",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "01715749-2247-4d0a-997d-217d16e7f600",
+                    "name": "Dark Assailant"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{1}{B}{B}",
+                "type": "Creature — Assassin",
+                "rules_text": "Flash\nWhen this creature enters, destroy target creature that was dealt damage this turn.",
+                "special_text": "",
+                "pt": "1/1",
+                "loyalty": "",
+                "color": "B",
+                "color_identity": "B",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{1}{B}{B}",
+                    "type": "Creature — Assassin",
+                    "rules_text": "Flash\nWhen this creature enters, destroy target creature that was dealt damage this turn.",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "145fd8a0-8d9d-4928-a31e-d4b483992684": {
+            "uuid": "145fd8a0-8d9d-4928-a31e-d4b483992684",
+            "name": "Master & Expert",
+            "normalized_name": "master & expert",
+            "layout_family": "normal",
+            "identity_key": [
+                "master & expert",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "605a43e1-8e51-430e-92e6-472ae700f093",
+                    "name": "Master & Expert"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{3}{W}",
+                "type": "Creature — Human Warrior",
+                "rules_text": "When this creature enters create a 2/2 green Beast creature token with vigilance.",
+                "special_text": "",
+                "pt": "2/2",
+                "loyalty": "",
+                "color": "W",
+                "color_identity": "W",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{3}{W}",
+                    "type": "Creature — Human Warrior",
+                    "rules_text": "When this creature enters create a 2/2 green Beast creature token with vigilance.",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "cf1f7b8f-6f29-47d1-81c0-65f57ff2f0ab": {
+            "uuid": "cf1f7b8f-6f29-47d1-81c0-65f57ff2f0ab",
+            "name": "Unknown Warrior of Fiend",
+            "normalized_name": "unknown warrior of fiend",
+            "layout_family": "normal",
+            "identity_key": [
+                "unknown warrior of fiend",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "5e28cf17-d965-452b-9832-1993940d1338",
+                    "name": "Unknown Warrior of Fiend"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{2}{B}",
+                "type": "Creature — Zombie Warrior",
+                "rules_text": "Menace",
+                "special_text": "",
+                "pt": "2/3",
+                "loyalty": "",
+                "color": "B",
+                "color_identity": "B",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{2}{B}",
+                    "type": "Creature — Zombie Warrior",
+                    "rules_text": "Menace",
+                    "special_text": "",
+                    "pt": "2/3",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "b201b597-1c86-431f-9d1b-b3eb888648a9": {
+            "uuid": "b201b597-1c86-431f-9d1b-b3eb888648a9",
+            "name": "Mystic Clown",
+            "normalized_name": "mystic clown",
+            "layout_family": "normal",
+            "identity_key": [
+                "mystic clown",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "70150590-e7b1-4039-a6d0-731563aa3afd",
+                    "name": "Mystic Clown"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{1}{W}",
+                "type": "Creature — Clown",
+                "rules_text": "Lifelink",
+                "special_text": "",
+                "pt": "1/3",
+                "loyalty": "",
+                "color": "W",
+                "color_identity": "W",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{1}{W}",
+                    "type": "Creature — Clown",
+                    "rules_text": "Lifelink",
+                    "special_text": "",
+                    "pt": "1/3",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "dc44104b-6a78-4653-870d-5f8539ecc653": {
+            "uuid": "dc44104b-6a78-4653-870d-5f8539ecc653",
+            "name": "Ogre of the Black Shadow",
+            "normalized_name": "ogre of the black shadow",
+            "layout_family": "normal",
+            "identity_key": [
+                "ogre of the black shadow",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "0785cfb6-5665-4a6b-ae8f-5cee8bf0b4ed",
+                    "name": "Ogre of the Black Shadow"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{1}{B}",
+                "type": "Creature — Ogre",
+                "rules_text": "",
+                "special_text": "",
+                "pt": "2/1",
+                "loyalty": "",
+                "color": "B",
+                "color_identity": "B",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{1}{B}",
+                    "type": "Creature — Ogre",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "2/1",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "e4035459-6623-4eba-975b-022d52f4e849": {
+            "uuid": "e4035459-6623-4eba-975b-022d52f4e849",
+            "name": "Invigoration",
+            "normalized_name": "invigoration",
+            "layout_family": "normal",
+            "identity_key": [
+                "invigoration",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "1c83ce53-166a-4921-9630-0ca7b4af61b4",
+                    "name": "Invigoration"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{3}{G}",
+                "type": "Enchantment — Aura",
+                "rules_text": "Enchant creature\nIf you control a Forest, rather than pay this spell's mana cost, you may have an opponent gain 4 life.\nEnchanted creature gets +4/+4.",
                 "special_text": "",
                 "pt": "",
                 "loyalty": "",
                 "color": "G",
                 "color_identity": "G",
                 "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{3}{G}",
+                    "type": "Enchantment — Aura",
+                    "rules_text": "Enchant creature\nIf you control a Forest, rather than pay this spell's mana cost, you may have an opponent gain 4 life.\nEnchanted creature gets +4/+4.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "68956de2-51bd-4ad6-a017-07d1324f2a62": {
+            "uuid": "68956de2-51bd-4ad6-a017-07d1324f2a62",
+            "name": "Ookazi",
+            "normalized_name": "ookazi",
+            "layout_family": "normal",
+            "identity_key": [
+                "ookazi",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "f503c44c-1ad2-4ffc-81f4-d6d73baa9582",
+                    "name": "Ookazi"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{2}{R}{R}",
+                "type": "Sorcery",
+                "rules_text": "Destroy target land. This spell deals 2 damage to that land's controller.",
+                "special_text": "",
+                "pt": "",
+                "loyalty": "",
+                "color": "R",
+                "color_identity": "R",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{2}{R}{R}",
+                    "type": "Sorcery",
+                    "rules_text": "Destroy target land. This spell deals 2 damage to that land's controller.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "bfd5409e-dada-4573-8764-4fee6d9938e6": {
+            "uuid": "bfd5409e-dada-4573-8764-4fee6d9938e6",
+            "name": "Swordstalker",
+            "normalized_name": "swordstalker",
+            "layout_family": "normal",
+            "identity_key": [
+                "swordstalker",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "87f07b52-af84-4974-93ce-fc99ac1ccdb2",
+                    "name": "Swordstalker"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{3}{B}{B}",
+                "type": "Creature — Demon Warrior",
+                "rules_text": "Flying\nWhenever a creature dies, put a +1/+1 counter on this creature.",
+                "special_text": "",
+                "pt": "2/2",
+                "loyalty": "",
+                "color": "B",
+                "color_identity": "B",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{3}{B}{B}",
+                    "type": "Creature — Demon Warrior",
+                    "rules_text": "Flying\nWhenever a creature dies, put a +1/+1 counter on this creature.",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "B",
+                    "color_identity": "B",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "fad80710-72ab-4bbe-ab0b-18773f6fbb25": {
+            "uuid": "fad80710-72ab-4bbe-ab0b-18773f6fbb25",
+            "name": "Ancient Telescope",
+            "normalized_name": "ancient telescope",
+            "layout_family": "normal",
+            "identity_key": [
+                "ancient telescope",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "643e9c7f-1b0b-4aed-93ca-5b50331a3f12",
+                    "name": "Ancient Telescope"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{2}",
+                "type": "Artifact",
+                "rules_text": "{1}, {T}: Look at the top card of target player's library, you may put it on the bottom of that player's library.",
+                "special_text": "",
+                "pt": "",
+                "loyalty": "",
+                "color": "",
+                "color_identity": "C",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{2}",
+                    "type": "Artifact",
+                    "rules_text": "{1}, {T}: Look at the top card of target player's library, you may put it on the bottom of that player's library.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "bb03efa2-2156-4f57-b1e2-d95232092475": {
+            "uuid": "bb03efa2-2156-4f57-b1e2-d95232092475",
+            "name": "Reinforcements",
+            "normalized_name": "reinforcements",
+            "layout_family": "normal",
+            "identity_key": [
+                "reinforcements",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "82750d0f-928b-445c-bb5a-c47c3c7a8118",
+                    "name": "Reinforcements"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{R}",
+                "type": "Instant",
+                "rules_text": "Target creature gets +1/+0 and gains first strike until end of turn.\nSpellmorph {R} [i](You may cast this card face down as a 2/2 creature for {3}. Cast it any time for its spellmorph cost.)[/i]",
+                "special_text": "",
+                "pt": "",
+                "loyalty": "",
+                "color": "R",
+                "color_identity": "R",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{R}",
+                    "type": "Instant",
+                    "rules_text": "Target creature gets +1/+0 and gains first strike until end of turn.\nSpellmorph {R} [i](You may cast this card face down as a 2/2 creature for {3}. Cast it any time for its spellmorph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "f589be76-7a1c-4175-8248-da36e80ca7c7": {
+            "uuid": "f589be76-7a1c-4175-8248-da36e80ca7c7",
+            "name": "Pale Beast",
+            "normalized_name": "pale beast",
+            "layout_family": "normal",
+            "identity_key": [
+                "pale beast",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "b15a2468-561e-41ef-8f75-e01d5fb2783f",
+                    "name": "Pale Beast"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{W}",
+                "type": "Creature — Beast",
+                "rules_text": "",
+                "special_text": "",
+                "pt": "2/1",
+                "loyalty": "",
+                "color": "W",
+                "color_identity": "W",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{W}",
+                    "type": "Creature — Beast",
+                    "rules_text": "",
+                    "special_text": "",
+                    "pt": "2/1",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "b3b6e470-cc2c-47ab-a062-7d518e901c77": {
+            "uuid": "b3b6e470-cc2c-47ab-a062-7d518e901c77",
+            "name": "Rude Kaiser",
+            "normalized_name": "rude kaiser",
+            "layout_family": "normal",
+            "identity_key": [
+                "rude kaiser",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "c0e23336-4438-458e-b8bd-72123b7086f8",
+                    "name": "Rude Kaiser"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{4}{G}{G}",
+                "type": "Creature — Lizard Berzerker",
+                "rules_text": "Flash",
+                "special_text": "",
+                "pt": "5/5",
+                "loyalty": "",
+                "color": "G",
+                "color_identity": "G",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{4}{G}{G}",
+                    "type": "Creature — Lizard Berzerker",
+                    "rules_text": "Flash",
+                    "special_text": "",
+                    "pt": "5/5",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "a52016ea-4449-4d90-b2d0-b15c4bed9ccb": {
+            "uuid": "a52016ea-4449-4d90-b2d0-b15c4bed9ccb",
+            "name": "Judge Man",
+            "normalized_name": "judge man",
+            "layout_family": "normal",
+            "identity_key": [
+                "judge man",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "5cc121fb-35b6-4e77-80f7-804c2c762732",
+                    "name": "Judge Man"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{3}{W}{W}",
+                "type": "Creature — Giant Advisor",
+                "rules_text": "When this creature attacks tap target creature you don't control.",
+                "special_text": "",
+                "pt": "5/4",
+                "loyalty": "",
+                "color": "W",
+                "color_identity": "W",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{3}{W}{W}",
+                    "type": "Creature — Giant Advisor",
+                    "rules_text": "When this creature attacks tap target creature you don't control.",
+                    "special_text": "",
+                    "pt": "5/4",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "d4a04bf9-f888-4afa-8144-c900fed7d93f": {
+            "uuid": "d4a04bf9-f888-4afa-8144-c900fed7d93f",
+            "name": "The Flute of Summoning Dragon",
+            "normalized_name": "the flute of summoning dragon",
+            "layout_family": "normal",
+            "identity_key": [
+                "the flute of summoning dragon",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "fb8d6b81-4f2b-46a5-8823-32384ec70abd",
+                    "name": "The Flute of Summoning Dragon"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{3}",
+                "type": "Artifact — Equipment",
+                "rules_text": "Equipped Creature has “When this creature attacks you may put a creature from your hand onto the battlefield.”\nEquip {4}\nEquip Wizard {2}",
+                "special_text": "",
+                "pt": "",
+                "loyalty": "",
+                "color": "",
+                "color_identity": "C",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{3}",
+                    "type": "Artifact — Equipment",
+                    "rules_text": "Equipped Creature has “When this creature attacks you may put a creature from your hand onto the battlefield.”\nEquip {4}\nEquip Wizard {2}",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "c795b27c-1b1b-4514-b725-21c77af73441": {
+            "uuid": "c795b27c-1b1b-4514-b725-21c77af73441",
+            "name": "Castle Walls",
+            "normalized_name": "castle walls",
+            "layout_family": "normal",
+            "identity_key": [
+                "castle walls",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "b922fd6c-675a-4fd4-a771-6d8591babb13",
+                    "name": "Castle Walls"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{U}",
+                "type": "Instant",
+                "rules_text": "Target creature gets +0/+2 and gains defender until the beginning of your next end step.",
+                "special_text": "",
+                "pt": "",
+                "loyalty": "",
+                "color": "U",
+                "color_identity": "U",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{U}",
+                    "type": "Instant",
+                    "rules_text": "Target creature gets +0/+2 and gains defender until the beginning of your next end step.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "7f25274d-32db-41c8-a223-881295f71cef": {
+            "uuid": "7f25274d-32db-41c8-a223-881295f71cef",
+            "name": "Trap Master",
+            "normalized_name": "trap master",
+            "layout_family": "normal",
+            "identity_key": [
+                "trap master",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "690ac7ee-132b-451e-946e-503be5a4e5e1",
+                    "name": "Trap Master"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{R}",
+                "type": "Creature — Goblin Artificer",
+                "rules_text": "When this creature is turned face up you may destroy target artifact.\nMorph {1}{R} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                "special_text": "",
+                "pt": "1/1",
+                "loyalty": "",
+                "color": "R",
+                "color_identity": "R",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{R}",
+                    "type": "Creature — Goblin Artificer",
+                    "rules_text": "When this creature is turned face up you may destroy target artifact.\nMorph {1}{R} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "R",
+                    "color_identity": "R",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "8e620bd6-21c6-4dcf-9327-b669dfb84900": {
+            "uuid": "8e620bd6-21c6-4dcf-9327-b669dfb84900",
+            "name": "Mysterious Puppeteer",
+            "normalized_name": "mysterious puppeteer",
+            "layout_family": "normal",
+            "identity_key": [
+                "mysterious puppeteer",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "673dd090-8dbc-40bd-9dbb-170c59efc2d0",
+                    "name": "Mysterious Puppeteer"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{1}{W}",
+                "type": "Creature — Human Cleric",
+                "rules_text": "Whenever a creature enters, gain 1 life.\nMorph {W} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                "special_text": "",
+                "pt": "1/1",
+                "loyalty": "",
+                "color": "W",
+                "color_identity": "W",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{1}{W}",
+                    "type": "Creature — Human Cleric",
+                    "rules_text": "Whenever a creature enters, gain 1 life.\nMorph {W} [i](You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "W",
+                    "color_identity": "W",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "b1fe8bbb-f9ef-4322-8e16-754afc0e34ea": {
+            "uuid": "b1fe8bbb-f9ef-4322-8e16-754afc0e34ea",
+            "name": "Destroyer Golem",
+            "normalized_name": "destroyer golem",
+            "layout_family": "normal",
+            "identity_key": [
+                "destroyer golem",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "4ac528e2-1582-46e2-9588-1efdd5829292",
+                    "name": "Destroyer Golem"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{3}",
+                "type": "Artifact Creature — Golem",
+                "rules_text": "This creature doesn't untap during your untap step.\nWhenever an artifact enters, you may untap this creature.",
+                "special_text": "",
+                "pt": "3/2",
+                "loyalty": "",
+                "color": "",
+                "color_identity": "C",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{3}",
+                    "type": "Artifact Creature — Golem",
+                    "rules_text": "This creature doesn't untap during your untap step.\nWhenever an artifact enters, you may untap this creature.",
+                    "special_text": "",
+                    "pt": "3/2",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "e94a3ca6-3cb4-4eff-bae8-33c4e91e0a1f": {
+            "uuid": "e94a3ca6-3cb4-4eff-bae8-33c4e91e0a1f",
+            "name": "Reverse Trap",
+            "normalized_name": "reverse trap",
+            "layout_family": "normal",
+            "identity_key": [
+                "reverse trap",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "5a77abf4-a8de-41a2-8015-4433c53aba99",
+                    "name": "Reverse Trap"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{2}{U}{U}",
+                "type": "Instant",
+                "rules_text": "Until end of turn, switch the power and toughness of each creature.\nSpellmorph {U}{R} [i](You may cast this card face down as a 2/2 creature for {3}. Cast it any time for its spellmorph cost.)[/i]",
+                "special_text": "",
+                "pt": "",
+                "loyalty": "",
+                "color": "U",
+                "color_identity": "UR",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{2}{U}{U}",
+                    "type": "Instant",
+                    "rules_text": "Until end of turn, switch the power and toughness of each creature.\nSpellmorph {U}{R} [i](You may cast this card face down as a 2/2 creature for {3}. Cast it any time for its spellmorph cost.)[/i]",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "UR",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "44026e24-e6ba-4acc-b961-f2b6dd3607b2": {
+            "uuid": "44026e24-e6ba-4acc-b961-f2b6dd3607b2",
+            "name": "Ultimate Offering",
+            "normalized_name": "ultimate offering",
+            "layout_family": "normal",
+            "identity_key": [
+                "ultimate offering",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "6e6012d6-a743-44a9-b243-9d6bdc57177f",
+                    "name": "Ultimate Offering"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{3}",
+                "type": "Enchantment",
+                "rules_text": "Pay 5 life: Untap target land.",
+                "special_text": "",
+                "pt": "",
+                "loyalty": "",
+                "color": "",
+                "color_identity": "C",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{3}",
+                    "type": "Enchantment",
+                    "rules_text": "Pay 5 life: Untap target land.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "",
+                    "color_identity": "C",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "80fd7b0f-0103-469b-a3c5-77f1138387c2": {
+            "uuid": "80fd7b0f-0103-469b-a3c5-77f1138387c2",
+            "name": "D. Human",
+            "normalized_name": "d. human",
+            "layout_family": "normal",
+            "identity_key": [
+                "d. human",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "3b1b96d1-71cc-4ff6-ad52-ded9fbb59463",
+                    "name": "D. Human"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{U}",
+                "type": "Creature — Human Merfolk",
+                "rules_text": "Other Merfolk you control have hexproof.",
+                "special_text": "",
+                "pt": "0/1",
+                "loyalty": "",
+                "color": "U",
+                "color_identity": "U",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{U}",
+                    "type": "Creature — Human Merfolk",
+                    "rules_text": "Other Merfolk you control have hexproof.",
+                    "special_text": "",
+                    "pt": "0/1",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "c95052aa-6bcd-4dae-b807-d32679e22e8b": {
+            "uuid": "c95052aa-6bcd-4dae-b807-d32679e22e8b",
+            "name": "The Inexperienced Spy",
+            "normalized_name": "the inexperienced spy",
+            "layout_family": "normal",
+            "identity_key": [
+                "the inexperienced spy",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "3975c1f5-0b69-41df-9c61-66b4f12cc09d",
+                    "name": "The Inexperienced Spy"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{U}",
+                "type": "Sorcery",
+                "rules_text": "Look at target player's hand.\nDraw a card.",
+                "special_text": "",
+                "pt": "",
+                "loyalty": "",
+                "color": "U",
+                "color_identity": "U",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{U}",
+                    "type": "Sorcery",
+                    "rules_text": "Look at target player's hand.\nDraw a card.",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "52299de9-3290-42ce-9c42-81250e1c65fa": {
+            "uuid": "52299de9-3290-42ce-9c42-81250e1c65fa",
+            "name": "Dark Titan of Terror",
+            "normalized_name": "dark titan of terror",
+            "layout_family": "normal",
+            "identity_key": [
+                "dark titan of terror",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "2f68aeab-567d-4497-9949-1b28eb1366ab",
+                    "name": "Dark Titan of Terror"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{3}{U}",
+                "type": "Enchantment Creature — Horror",
+                "rules_text": "Vigilance",
+                "special_text": "",
+                "pt": "3/3",
+                "loyalty": "",
+                "color": "U",
+                "color_identity": "U",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{3}{U}",
+                    "type": "Enchantment Creature — Horror",
+                    "rules_text": "Vigilance",
+                    "special_text": "",
+                    "pt": "3/3",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "4cbad37d-0322-4add-b521-54dcc3d1057f": {
+            "uuid": "4cbad37d-0322-4add-b521-54dcc3d1057f",
+            "name": "La Jinn the Mystical Genie of the Lamp",
+            "normalized_name": "la jinn the mystical genie of the lamp",
+            "layout_family": "normal",
+            "identity_key": [
+                "la jinn the mystical genie of the lamp",
+                "normal"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "af50a864-d418-4b7e-b250-d80f9a687b3f",
+                    "name": "La Jinn the Mystical Genie of the Lamp"
+                }
+            },
+            "canonical": {
+                "layout_family": "normal",
+                "cost": "{3}{G}",
+                "type": "Creature — Djinn",
+                "rules_text": "At the beginning of your upkeep, target non-Wall creature an opponent controls gains forestwalk until your next upkeep. [i](This creature can't be blocked as long as defending player controls a target non-Wall creature an opponent controls gains forest.)[/i]",
+                "special_text": "",
+                "pt": "",
+                "loyalty": "",
+                "color": "G",
+                "color_identity": "G",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "normal",
+                    "cost": "{3}{G}",
+                    "type": "Creature — Djinn",
+                    "rules_text": "At the beginning of your upkeep, target non-Wall creature an opponent controls gains forestwalk until your next upkeep. [i](This creature can't be blocked as long as defending player controls a target non-Wall creature an opponent controls gains forest.)[/i]",
+                    "special_text": "",
+                    "pt": "",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "431cbeda-9f48-4759-8dbe-228ae43925ff": {
+            "uuid": "431cbeda-9f48-4759-8dbe-228ae43925ff",
+            "name": "Seto Kaiba",
+            "normalized_name": "seto kaiba",
+            "layout_family": "planeswalker",
+            "identity_key": [
+                "seto kaiba",
+                "planeswalker"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "a4f2a525-06da-4124-ae83-a91a0c4ccc3b",
+                    "name": "Seto Kaiba"
+                }
+            },
+            "canonical": {
+                "layout_family": "planeswalker",
+                "cost": "{1}{U}{U}",
+                "type": "Legendary Planeswalker — Seto",
+                "rules_text": "[+2]: Each player mills 3 cards.\n[-5]: You gain of control target creature.\n[-8]: You get an emblem with “Counter each spell your opponents cast, unless they pay {1} for each card in your hand.”",
+                "special_text": "[+2]: Each player mills 3 cards.\n[-5]: You gain of control target creature.\n[-8]: You get an emblem with “Counter each spell your opponents cast, unless they pay {1} for each card in your hand.”",
+                "pt": "",
+                "loyalty": "2",
+                "color": "U",
+                "color_identity": "U",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "planeswalker",
+                    "cost": "{1}{U}{U}",
+                    "type": "Legendary Planeswalker — Seto",
+                    "rules_text": "[+2]: Each player mills 3 cards.\n[-5]: You gain of control target creature.\n[-8]: You get an emblem with “Counter each spell your opponents cast, unless they pay {1} for each card in your hand.”",
+                    "special_text": "[+2]: Each player mills 3 cards.\n[-5]: You gain of control target creature.\n[-8]: You get an emblem with “Counter each spell your opponents cast, unless they pay {1} for each card in your hand.”",
+                    "pt": "",
+                    "loyalty": "2",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "c9707b99-7059-40b3-a756-75be8de5dbc5": {
+            "uuid": "c9707b99-7059-40b3-a756-75be8de5dbc5",
+            "name": "Beast",
+            "normalized_name": "beast",
+            "layout_family": "token:token",
+            "identity_key": [
+                "beast",
+                "token:token"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "3ec74138-598c-4425-b2d5-f633e034f0e1",
+                    "name": "Beast"
+                }
+            },
+            "canonical": {
+                "layout_family": "token",
+                "cost": "",
+                "type": "Token Creature — Beast",
+                "rules_text": "Vigilance",
+                "special_text": "",
+                "pt": "2/2",
+                "loyalty": "",
+                "color": "G",
+                "color_identity": "G",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "token",
+                    "cost": "",
+                    "type": "Token Creature — Beast",
+                    "rules_text": "Vigilance",
+                    "special_text": "",
+                    "pt": "2/2",
+                    "loyalty": "",
+                    "color": "G",
+                    "color_identity": "G",
+                    "rules_text3": ""
+                }
+            },
+            "first_seen_set": "SDK",
+            "seen_in_sets": [
+                "SDK"
+            ]
+        },
+        "2fd81a61-8777-471b-8244-43a23ff945e8": {
+            "uuid": "2fd81a61-8777-471b-8244-43a23ff945e8",
+            "name": "Faerie",
+            "normalized_name": "faerie",
+            "layout_family": "token:token",
+            "identity_key": [
+                "faerie",
+                "token:token"
+            ],
+            "faces": {
+                "front": {
+                    "uuid": "380c9d72-4192-44c2-bb5f-d9a2cb44432e",
+                    "name": "Faerie"
+                }
+            },
+            "canonical": {
+                "layout_family": "token",
+                "cost": "",
+                "type": "Token Creature — Faerie",
+                "rules_text": "Flying",
+                "special_text": "",
+                "pt": "1/1",
+                "loyalty": "",
+                "color": "U",
+                "color_identity": "U",
+                "rules_text3": ""
+            },
+            "set_snapshots": {
+                "SDK": {
+                    "layout_family": "token",
+                    "cost": "",
+                    "type": "Token Creature — Faerie",
+                    "rules_text": "Flying",
+                    "special_text": "",
+                    "pt": "1/1",
+                    "loyalty": "",
+                    "color": "U",
+                    "color_identity": "U",
+                    "rules_text3": ""
+                }
             },
             "first_seen_set": "SDK",
             "seen_in_sets": [
